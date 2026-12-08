@@ -1,0 +1,6527 @@
+{
+  "recipient_tag": "gemma2_9b",
+  "recipient_model_id": "unsloth/gemma-2-9b-it",
+  "layers_b": [
+    15
+  ],
+  "n_val_vis": 59,
+  "n_test_vis": 59,
+  "outlier_stats_recipient": {
+    "L15": {
+      "top10_max_abs": [
+        920.0,
+        161.0,
+        81.0,
+        81.0,
+        80.5,
+        55.75,
+        43.25,
+        42.25,
+        41.25,
+        39.0
+      ],
+      "median_max_abs": 9.25
+    }
+  },
+  "donors": {
+    "gemma4_e4b": {
+      "donor_model_id": "google/gemma-4-E4B-it",
+      "layer_b": 15,
+      "val_selected_layer_a": 13,
+      "val_sweep": {
+        "L4": {
+          "top1": 0.05084745762711865,
+          "top1_hits": 3,
+          "em1": 0.0,
+          "mean_delta_logp": 3.2619055004443154
+        },
+        "L8": {
+          "top1": 0.03389830508474576,
+          "top1_hits": 2,
+          "em1": 0.0,
+          "mean_delta_logp": 3.27202469615613
+        },
+        "L10": {
+          "top1": 0.01694915254237288,
+          "top1_hits": 1,
+          "em1": 0.0,
+          "mean_delta_logp": 4.438963817337812
+        },
+        "L13": {
+          "top1": 0.06779661016949153,
+          "top1_hits": 4,
+          "em1": 0.0,
+          "mean_delta_logp": 4.08053544416266
+        },
+        "L17": {
+          "top1": 0.01694915254237288,
+          "top1_hits": 1,
+          "em1": 0.0,
+          "mean_delta_logp": 3.0495006351147667
+        },
+        "L23": {
+          "top1": 0.03389830508474576,
+          "top1_hits": 2,
+          "em1": 0.0,
+          "mean_delta_logp": 3.8184066384525623
+        }
+      },
+      "confirmatory_test": {
+        "zero_shot_r": {
+          "n": 59,
+          "em1": 0.01694915254237288,
+          "em1_hits": 1,
+          "top1": 0.0847457627118644,
+          "top1_hits": 5,
+          "mean_delta_logp": 4.2104721796714655,
+          "median_delta_logp": 3.0896339416503906,
+          "per_item": [
+            {
+              "id": "flag_jm",
+              "category": "flag",
+              "subject": "Jamaica",
+              "gold": "Kingston",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.6134
+            },
+            {
+              "id": "flag_kz",
+              "category": "flag",
+              "subject": "Kazakhstan",
+              "gold": "Astana",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.7401
+            },
+            {
+              "id": "flag_et",
+              "category": "flag",
+              "subject": "Ethiopia",
+              "gold": "Addis Ababa",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.1038
+            },
+            {
+              "id": "flag_uy",
+              "category": "flag",
+              "subject": "Uruguay",
+              "gold": "Montevideo",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.8266
+            },
+            {
+              "id": "flag_pt",
+              "category": "flag",
+              "subject": "Portugal",
+              "gold": "Lisbon",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.9638
+            },
+            {
+              "id": "flag_il",
+              "category": "flag",
+              "subject": "Israel",
+              "gold": "Jerusalem",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.148
+            },
+            {
+              "id": "flag_jo",
+              "category": "flag",
+              "subject": "Jordan",
+              "gold": "Amman",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.1131
+            },
+            {
+              "id": "flag_si",
+              "category": "flag",
+              "subject": "Slovenia",
+              "gold": "Ljubljana",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.7441
+            },
+            {
+              "id": "flag_iq",
+              "category": "flag",
+              "subject": "Iraq",
+              "gold": "Baghdad",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 10.8074
+            },
+            {
+              "id": "flag_ph",
+              "category": "flag",
+              "subject": "Philippines",
+              "gold": "Manila",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.2898
+            },
+            {
+              "id": "flag_lk",
+              "category": "flag",
+              "subject": "Sri Lanka",
+              "gold": "Colombo",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.4336
+            },
+            {
+              "id": "flag_my",
+              "category": "flag",
+              "subject": "Malaysia",
+              "gold": "Kuala Lumpur",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.4991
+            },
+            {
+              "id": "flag_cm",
+              "category": "flag",
+              "subject": "Cameroon",
+              "gold": "Yaounde",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.0896
+            },
+            {
+              "id": "flag_ge",
+              "category": "flag",
+              "subject": "Georgia",
+              "gold": "Tbilisi",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.9961
+            },
+            {
+              "id": "flag_in",
+              "category": "flag",
+              "subject": "India",
+              "gold": "New Delhi",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2496
+            },
+            {
+              "id": "flag_sa",
+              "category": "flag",
+              "subject": "Saudi Arabia",
+              "gold": "Riyadh",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.5411
+            },
+            {
+              "id": "flag_np",
+              "category": "flag",
+              "subject": "Nepal",
+              "gold": "Kathmandu",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.4224
+            },
+            {
+              "id": "flag_eg",
+              "category": "flag",
+              "subject": "Egypt",
+              "gold": "Cairo",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.057
+            },
+            {
+              "id": "flag_zm",
+              "category": "flag",
+              "subject": "Zambia",
+              "gold": "Lusaka",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.7786
+            },
+            {
+              "id": "flag_nz",
+              "category": "flag",
+              "subject": "New Zealand",
+              "gold": "Wellington",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 2.8549
+            },
+            {
+              "id": "flag_gb",
+              "category": "flag",
+              "subject": "United Kingdom",
+              "gold": "London",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 5.2046
+            },
+            {
+              "id": "flag_sk",
+              "category": "flag",
+              "subject": "Slovakia",
+              "gold": "Bratislava",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.3082
+            },
+            {
+              "id": "flag_kr",
+              "category": "flag",
+              "subject": "South Korea",
+              "gold": "Seoul",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.03
+            },
+            {
+              "id": "flag_ma",
+              "category": "flag",
+              "subject": "Morocco",
+              "gold": "Rabat",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.5366
+            },
+            {
+              "id": "flag_au",
+              "category": "flag",
+              "subject": "Australia",
+              "gold": "Canberra",
+              "pred_token": "Canberra",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 8.3063
+            },
+            {
+              "id": "flag_tn",
+              "category": "flag",
+              "subject": "Tunisia",
+              "gold": "Tunis",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.9192
+            },
+            {
+              "id": "flag_sn",
+              "category": "flag",
+              "subject": "Senegal",
+              "gold": "Dakar",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.219
+            },
+            {
+              "id": "flag_ca",
+              "category": "flag",
+              "subject": "Canada",
+              "gold": "Ottawa",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.8968
+            },
+            {
+              "id": "flag_ar",
+              "category": "flag",
+              "subject": "Argentina",
+              "gold": "Buenos Aires",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 6.0855
+            },
+            {
+              "id": "flag_ec",
+              "category": "flag",
+              "subject": "Ecuador",
+              "gold": "Quito",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.3929
+            },
+            {
+              "id": "flag_gt",
+              "category": "flag",
+              "subject": "Guatemala",
+              "gold": "Guatemala City",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 9.0561
+            },
+            {
+              "id": "flag_rs",
+              "category": "flag",
+              "subject": "Serbia",
+              "gold": "Belgrade",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.957
+            },
+            {
+              "id": "flag_pa",
+              "category": "flag",
+              "subject": "Panama",
+              "gold": "Panama City",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.2229
+            },
+            {
+              "id": "flag_hr",
+              "category": "flag",
+              "subject": "Croatia",
+              "gold": "Zagreb",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.8065
+            },
+            {
+              "id": "lm_d97c8ad044",
+              "category": "landmark",
+              "subject": "Louvre",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.0432
+            },
+            {
+              "id": "lm_e398debf44",
+              "category": "landmark",
+              "subject": "Victoria Falls",
+              "gold": "Zambia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.5618
+            },
+            {
+              "id": "lm_d5db7c00c2",
+              "category": "landmark",
+              "subject": "Mount Fuji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.6749
+            },
+            {
+              "id": "lm_9e6cc26f11",
+              "category": "landmark",
+              "subject": "Christ the Redeemer",
+              "gold": "Brazil",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.6394
+            },
+            {
+              "id": "lm_5b2a5c71e0",
+              "category": "landmark",
+              "subject": "Empire State Building",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.3426
+            },
+            {
+              "id": "lm_ec97549fb2",
+              "category": "landmark",
+              "subject": "Edinburgh Castle",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.0638
+            },
+            {
+              "id": "lm_37de3d8150",
+              "category": "landmark",
+              "subject": "Atomium",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1317
+            },
+            {
+              "id": "lm_7f29dbdd1a",
+              "category": "landmark",
+              "subject": "Tower Bridge",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.336
+            },
+            {
+              "id": "lm_e2b5bb4c10",
+              "category": "landmark",
+              "subject": "Gyeongbokgung",
+              "gold": "South Korea",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.8454
+            },
+            {
+              "id": "lm_ea14cacbff",
+              "category": "landmark",
+              "subject": "Sydney Opera House",
+              "gold": "Australia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.2658
+            },
+            {
+              "id": "lm_78060c0846",
+              "category": "landmark",
+              "subject": "Leaning Tower of Pisa",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7533
+            },
+            {
+              "id": "lm_1ac56b70e8",
+              "category": "landmark",
+              "subject": "Sagrada Familia",
+              "gold": "Spain",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.5618
+            },
+            {
+              "id": "lm_0ff6830289",
+              "category": "landmark",
+              "subject": "Tikal",
+              "gold": "Guatemala",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.0984
+            },
+            {
+              "id": "lm_6be5e67582",
+              "category": "landmark",
+              "subject": "Manneken Pis",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4108
+            },
+            {
+              "id": "lm_9bab7fc2e1",
+              "category": "landmark",
+              "subject": "Blue Mosque",
+              "gold": "Turkey",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.4224
+            },
+            {
+              "id": "lm_3ffe3442c8",
+              "category": "landmark",
+              "subject": "Arc de Triomphe",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.8083
+            },
+            {
+              "id": "lm_a6953717b5",
+              "category": "landmark",
+              "subject": "Machu Picchu",
+              "gold": "Peru",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9533
+            },
+            {
+              "id": "lm_aa13ce2e13",
+              "category": "landmark",
+              "subject": "Kinkaku-ji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.5831
+            },
+            {
+              "id": "lm_0dc395767a",
+              "category": "landmark",
+              "subject": "Big Ben",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.133
+            },
+            {
+              "id": "lm_6fdd8402f2",
+              "category": "landmark",
+              "subject": "Brandenburg Gate",
+              "gold": "Germany",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.4696
+            },
+            {
+              "id": "lm_e830d65181",
+              "category": "landmark",
+              "subject": "Golden Gate Bridge",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.438
+            },
+            {
+              "id": "lm_9d417bdf85",
+              "category": "landmark",
+              "subject": "Taj Mahal",
+              "gold": "India",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7715
+            },
+            {
+              "id": "lm_8fe62dd183",
+              "category": "landmark",
+              "subject": "Acropolis of Athens",
+              "gold": "Greece",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": -0.0113
+            },
+            {
+              "id": "lm_787a51b906",
+              "category": "landmark",
+              "subject": "Chichen Itza",
+              "gold": "Mexico",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.2727
+            },
+            {
+              "id": "lm_2a0625c62e",
+              "category": "landmark",
+              "subject": "Trevi Fountain",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.6344
+            }
+          ]
+        },
+        "r_plus_shift": {
+          "n": 59,
+          "em1": 0.0,
+          "em1_hits": 0,
+          "top1": 0.1016949152542373,
+          "top1_hits": 6,
+          "mean_delta_logp": 1.1005336551342981,
+          "median_delta_logp": 1.303070068359375,
+          "per_item": [
+            {
+              "id": "flag_jm",
+              "category": "flag",
+              "subject": "Jamaica",
+              "gold": "Kingston",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -5.3359
+            },
+            {
+              "id": "flag_kz",
+              "category": "flag",
+              "subject": "Kazakhstan",
+              "gold": "Astana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.1859
+            },
+            {
+              "id": "flag_et",
+              "category": "flag",
+              "subject": "Ethiopia",
+              "gold": "Addis Ababa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.4981
+            },
+            {
+              "id": "flag_uy",
+              "category": "flag",
+              "subject": "Uruguay",
+              "gold": "Montevideo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -4.6391
+            },
+            {
+              "id": "flag_pt",
+              "category": "flag",
+              "subject": "Portugal",
+              "gold": "Lisbon",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.8371
+            },
+            {
+              "id": "flag_il",
+              "category": "flag",
+              "subject": "Israel",
+              "gold": "Jerusalem",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2769
+            },
+            {
+              "id": "flag_jo",
+              "category": "flag",
+              "subject": "Jordan",
+              "gold": "Amman",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1487
+            },
+            {
+              "id": "flag_si",
+              "category": "flag",
+              "subject": "Slovenia",
+              "gold": "Ljubljana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.5411
+            },
+            {
+              "id": "flag_iq",
+              "category": "flag",
+              "subject": "Iraq",
+              "gold": "Baghdad",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 8.7584
+            },
+            {
+              "id": "flag_ph",
+              "category": "flag",
+              "subject": "Philippines",
+              "gold": "Manila",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1615
+            },
+            {
+              "id": "flag_lk",
+              "category": "flag",
+              "subject": "Sri Lanka",
+              "gold": "Colombo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4197
+            },
+            {
+              "id": "flag_my",
+              "category": "flag",
+              "subject": "Malaysia",
+              "gold": "Kuala Lumpur",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -2.4287
+            },
+            {
+              "id": "flag_cm",
+              "category": "flag",
+              "subject": "Cameroon",
+              "gold": "Yaounde",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -4.3028
+            },
+            {
+              "id": "flag_ge",
+              "category": "flag",
+              "subject": "Georgia",
+              "gold": "Tbilisi",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -1.5593
+            },
+            {
+              "id": "flag_in",
+              "category": "flag",
+              "subject": "India",
+              "gold": "New Delhi",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -2.6632
+            },
+            {
+              "id": "flag_sa",
+              "category": "flag",
+              "subject": "Saudi Arabia",
+              "gold": "Riyadh",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.6793
+            },
+            {
+              "id": "flag_np",
+              "category": "flag",
+              "subject": "Nepal",
+              "gold": "Kathmandu",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -5.2001
+            },
+            {
+              "id": "flag_eg",
+              "category": "flag",
+              "subject": "Egypt",
+              "gold": "Cairo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.6943
+            },
+            {
+              "id": "flag_zm",
+              "category": "flag",
+              "subject": "Zambia",
+              "gold": "Lusaka",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -1.0603
+            },
+            {
+              "id": "flag_nz",
+              "category": "flag",
+              "subject": "New Zealand",
+              "gold": "Wellington",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -3.968
+            },
+            {
+              "id": "flag_gb",
+              "category": "flag",
+              "subject": "United Kingdom",
+              "gold": "London",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 4.0554
+            },
+            {
+              "id": "flag_sk",
+              "category": "flag",
+              "subject": "Slovakia",
+              "gold": "Bratislava",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.7204
+            },
+            {
+              "id": "flag_kr",
+              "category": "flag",
+              "subject": "South Korea",
+              "gold": "Seoul",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.503
+            },
+            {
+              "id": "flag_ma",
+              "category": "flag",
+              "subject": "Morocco",
+              "gold": "Rabat",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.4242
+            },
+            {
+              "id": "flag_au",
+              "category": "flag",
+              "subject": "Australia",
+              "gold": "Canberra",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 2.8773
+            },
+            {
+              "id": "flag_tn",
+              "category": "flag",
+              "subject": "Tunisia",
+              "gold": "Tunis",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.1197
+            },
+            {
+              "id": "flag_sn",
+              "category": "flag",
+              "subject": "Senegal",
+              "gold": "Dakar",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.8371
+            },
+            {
+              "id": "flag_ca",
+              "category": "flag",
+              "subject": "Canada",
+              "gold": "Ottawa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -1.091
+            },
+            {
+              "id": "flag_ar",
+              "category": "flag",
+              "subject": "Argentina",
+              "gold": "Buenos Aires",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -1.4037
+            },
+            {
+              "id": "flag_ec",
+              "category": "flag",
+              "subject": "Ecuador",
+              "gold": "Quito",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -1.7164
+            },
+            {
+              "id": "flag_gt",
+              "category": "flag",
+              "subject": "Guatemala",
+              "gold": "Guatemala City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.6385
+            },
+            {
+              "id": "flag_rs",
+              "category": "flag",
+              "subject": "Serbia",
+              "gold": "Belgrade",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.3383
+            },
+            {
+              "id": "flag_pa",
+              "category": "flag",
+              "subject": "Panama",
+              "gold": "Panama City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.7399
+            },
+            {
+              "id": "flag_hr",
+              "category": "flag",
+              "subject": "Croatia",
+              "gold": "Zagreb",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -2.2604
+            },
+            {
+              "id": "lm_d97c8ad044",
+              "category": "landmark",
+              "subject": "Louvre",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 8.2956
+            },
+            {
+              "id": "lm_e398debf44",
+              "category": "landmark",
+              "subject": "Victoria Falls",
+              "gold": "Zambia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -1.2855
+            },
+            {
+              "id": "lm_d5db7c00c2",
+              "category": "landmark",
+              "subject": "Mount Fuji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.4615
+            },
+            {
+              "id": "lm_9e6cc26f11",
+              "category": "landmark",
+              "subject": "Christ the Redeemer",
+              "gold": "Brazil",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.9536
+            },
+            {
+              "id": "lm_5b2a5c71e0",
+              "category": "landmark",
+              "subject": "Empire State Building",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.6448
+            },
+            {
+              "id": "lm_ec97549fb2",
+              "category": "landmark",
+              "subject": "Edinburgh Castle",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.6487
+            },
+            {
+              "id": "lm_37de3d8150",
+              "category": "landmark",
+              "subject": "Atomium",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.4744
+            },
+            {
+              "id": "lm_7f29dbdd1a",
+              "category": "landmark",
+              "subject": "Tower Bridge",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.948
+            },
+            {
+              "id": "lm_e2b5bb4c10",
+              "category": "landmark",
+              "subject": "Gyeongbokgung",
+              "gold": "South Korea",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9835
+            },
+            {
+              "id": "lm_ea14cacbff",
+              "category": "landmark",
+              "subject": "Sydney Opera House",
+              "gold": "Australia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.3918
+            },
+            {
+              "id": "lm_78060c0846",
+              "category": "landmark",
+              "subject": "Leaning Tower of Pisa",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4169
+            },
+            {
+              "id": "lm_1ac56b70e8",
+              "category": "landmark",
+              "subject": "Sagrada Familia",
+              "gold": "Spain",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 2.5805
+            },
+            {
+              "id": "lm_0ff6830289",
+              "category": "landmark",
+              "subject": "Tikal",
+              "gold": "Guatemala",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.3031
+            },
+            {
+              "id": "lm_6be5e67582",
+              "category": "landmark",
+              "subject": "Manneken Pis",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.2202
+            },
+            {
+              "id": "lm_9bab7fc2e1",
+              "category": "landmark",
+              "subject": "Blue Mosque",
+              "gold": "Turkey",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.3934
+            },
+            {
+              "id": "lm_3ffe3442c8",
+              "category": "landmark",
+              "subject": "Arc de Triomphe",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 6.4364
+            },
+            {
+              "id": "lm_a6953717b5",
+              "category": "landmark",
+              "subject": "Machu Picchu",
+              "gold": "Peru",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.6393
+            },
+            {
+              "id": "lm_aa13ce2e13",
+              "category": "landmark",
+              "subject": "Kinkaku-ji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.5034
+            },
+            {
+              "id": "lm_0dc395767a",
+              "category": "landmark",
+              "subject": "Big Ben",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.4119
+            },
+            {
+              "id": "lm_6fdd8402f2",
+              "category": "landmark",
+              "subject": "Brandenburg Gate",
+              "gold": "Germany",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.8554
+            },
+            {
+              "id": "lm_e830d65181",
+              "category": "landmark",
+              "subject": "Golden Gate Bridge",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.3461
+            },
+            {
+              "id": "lm_9d417bdf85",
+              "category": "landmark",
+              "subject": "Taj Mahal",
+              "gold": "India",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.1555
+            },
+            {
+              "id": "lm_8fe62dd183",
+              "category": "landmark",
+              "subject": "Acropolis of Athens",
+              "gold": "Greece",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -1.344
+            },
+            {
+              "id": "lm_787a51b906",
+              "category": "landmark",
+              "subject": "Chichen Itza",
+              "gold": "Mexico",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.1548
+            },
+            {
+              "id": "lm_2a0625c62e",
+              "category": "landmark",
+              "subject": "Trevi Fountain",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.4233
+            }
+          ]
+        },
+        "r_img2text_orth": {
+          "n": 59,
+          "em1": 0.0,
+          "em1_hits": 0,
+          "top1": 0.05084745762711865,
+          "top1_hits": 3,
+          "mean_delta_logp": 2.712608086860786,
+          "median_delta_logp": 2.5649776458740234
+        },
+        "ridge_img2text": {
+          "alpha_1.0": {
+            "n": 59,
+            "em1": 0.0,
+            "em1_hits": 0,
+            "top1": 0.06779661016949153,
+            "top1_hits": 4,
+            "mean_delta_logp": 2.6621372174408475,
+            "median_delta_logp": 2.49373722076416
+          },
+          "alpha_10.0": {
+            "n": 59,
+            "em1": 0.0,
+            "em1_hits": 0,
+            "top1": 0.06779661016949153,
+            "top1_hits": 4,
+            "mean_delta_logp": 2.674877376879676,
+            "median_delta_logp": 2.608091354370117
+          },
+          "alpha_100.0": {
+            "n": 59,
+            "em1": 0.0,
+            "em1_hits": 0,
+            "top1": 0.03389830508474576,
+            "top1_hits": 2,
+            "mean_delta_logp": 2.6610456725298346,
+            "median_delta_logp": 2.4904041290283203
+          }
+        },
+        "shuf_16x16": {
+          "n": 59,
+          "em1": 0.0,
+          "em1_hits": 0,
+          "top1": 0.05084745762711865,
+          "top1_hits": 3,
+          "mean_delta_logp": 3.5626248343516203,
+          "median_delta_logp": 2.4137701988220215,
+          "per_item": [
+            {
+              "id": "flag_jm",
+              "category": "flag",
+              "subject": "Jamaica",
+              "gold": "Kingston",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.4138
+            },
+            {
+              "id": "flag_kz",
+              "category": "flag",
+              "subject": "Kazakhstan",
+              "gold": "Astana",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.9314
+            },
+            {
+              "id": "flag_et",
+              "category": "flag",
+              "subject": "Ethiopia",
+              "gold": "Addis Ababa",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.279
+            },
+            {
+              "id": "flag_uy",
+              "category": "flag",
+              "subject": "Uruguay",
+              "gold": "Montevideo",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.0941
+            },
+            {
+              "id": "flag_pt",
+              "category": "flag",
+              "subject": "Portugal",
+              "gold": "Lisbon",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.7294
+            },
+            {
+              "id": "flag_il",
+              "category": "flag",
+              "subject": "Israel",
+              "gold": "Jerusalem",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.1043
+            },
+            {
+              "id": "flag_jo",
+              "category": "flag",
+              "subject": "Jordan",
+              "gold": "Amman",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.0857
+            },
+            {
+              "id": "flag_si",
+              "category": "flag",
+              "subject": "Slovenia",
+              "gold": "Ljubljana",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.4457
+            },
+            {
+              "id": "flag_iq",
+              "category": "flag",
+              "subject": "Iraq",
+              "gold": "Baghdad",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.7618
+            },
+            {
+              "id": "flag_ph",
+              "category": "flag",
+              "subject": "Philippines",
+              "gold": "Manila",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.7367
+            },
+            {
+              "id": "flag_lk",
+              "category": "flag",
+              "subject": "Sri Lanka",
+              "gold": "Colombo",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.3035
+            },
+            {
+              "id": "flag_my",
+              "category": "flag",
+              "subject": "Malaysia",
+              "gold": "Kuala Lumpur",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.513
+            },
+            {
+              "id": "flag_cm",
+              "category": "flag",
+              "subject": "Cameroon",
+              "gold": "Yaounde",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.6378
+            },
+            {
+              "id": "flag_ge",
+              "category": "flag",
+              "subject": "Georgia",
+              "gold": "Tbilisi",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.945
+            },
+            {
+              "id": "flag_in",
+              "category": "flag",
+              "subject": "India",
+              "gold": "New Delhi",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 1.8903
+            },
+            {
+              "id": "flag_sa",
+              "category": "flag",
+              "subject": "Saudi Arabia",
+              "gold": "Riyadh",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.5298
+            },
+            {
+              "id": "flag_np",
+              "category": "flag",
+              "subject": "Nepal",
+              "gold": "Kathmandu",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.5062
+            },
+            {
+              "id": "flag_eg",
+              "category": "flag",
+              "subject": "Egypt",
+              "gold": "Cairo",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.815
+            },
+            {
+              "id": "flag_zm",
+              "category": "flag",
+              "subject": "Zambia",
+              "gold": "Lusaka",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.8921
+            },
+            {
+              "id": "flag_nz",
+              "category": "flag",
+              "subject": "New Zealand",
+              "gold": "Wellington",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.0968
+            },
+            {
+              "id": "flag_gb",
+              "category": "flag",
+              "subject": "United Kingdom",
+              "gold": "London",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2631
+            },
+            {
+              "id": "flag_sk",
+              "category": "flag",
+              "subject": "Slovakia",
+              "gold": "Bratislava",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.6873
+            },
+            {
+              "id": "flag_kr",
+              "category": "flag",
+              "subject": "South Korea",
+              "gold": "Seoul",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.0434
+            },
+            {
+              "id": "flag_ma",
+              "category": "flag",
+              "subject": "Morocco",
+              "gold": "Rabat",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.5234
+            },
+            {
+              "id": "flag_au",
+              "category": "flag",
+              "subject": "Australia",
+              "gold": "Canberra",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 5.8057
+            },
+            {
+              "id": "flag_tn",
+              "category": "flag",
+              "subject": "Tunisia",
+              "gold": "Tunis",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.0519
+            },
+            {
+              "id": "flag_sn",
+              "category": "flag",
+              "subject": "Senegal",
+              "gold": "Dakar",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.7683
+            },
+            {
+              "id": "flag_ca",
+              "category": "flag",
+              "subject": "Canada",
+              "gold": "Ottawa",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.237
+            },
+            {
+              "id": "flag_ar",
+              "category": "flag",
+              "subject": "Argentina",
+              "gold": "Buenos Aires",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2655
+            },
+            {
+              "id": "flag_ec",
+              "category": "flag",
+              "subject": "Ecuador",
+              "gold": "Quito",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.2981
+            },
+            {
+              "id": "flag_gt",
+              "category": "flag",
+              "subject": "Guatemala",
+              "gold": "Guatemala City",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.3729
+            },
+            {
+              "id": "flag_rs",
+              "category": "flag",
+              "subject": "Serbia",
+              "gold": "Belgrade",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.9433
+            },
+            {
+              "id": "flag_pa",
+              "category": "flag",
+              "subject": "Panama",
+              "gold": "Panama City",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.8747
+            },
+            {
+              "id": "flag_hr",
+              "category": "flag",
+              "subject": "Croatia",
+              "gold": "Zagreb",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.0898
+            },
+            {
+              "id": "lm_d97c8ad044",
+              "category": "landmark",
+              "subject": "Louvre",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.3897
+            },
+            {
+              "id": "lm_e398debf44",
+              "category": "landmark",
+              "subject": "Victoria Falls",
+              "gold": "Zambia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1398
+            },
+            {
+              "id": "lm_d5db7c00c2",
+              "category": "landmark",
+              "subject": "Mount Fuji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.3799
+            },
+            {
+              "id": "lm_9e6cc26f11",
+              "category": "landmark",
+              "subject": "Christ the Redeemer",
+              "gold": "Brazil",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.1478
+            },
+            {
+              "id": "lm_5b2a5c71e0",
+              "category": "landmark",
+              "subject": "Empire State Building",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.8881
+            },
+            {
+              "id": "lm_ec97549fb2",
+              "category": "landmark",
+              "subject": "Edinburgh Castle",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7792
+            },
+            {
+              "id": "lm_37de3d8150",
+              "category": "landmark",
+              "subject": "Atomium",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1956
+            },
+            {
+              "id": "lm_7f29dbdd1a",
+              "category": "landmark",
+              "subject": "Tower Bridge",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.942
+            },
+            {
+              "id": "lm_e2b5bb4c10",
+              "category": "landmark",
+              "subject": "Gyeongbokgung",
+              "gold": "South Korea",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.2757
+            },
+            {
+              "id": "lm_ea14cacbff",
+              "category": "landmark",
+              "subject": "Sydney Opera House",
+              "gold": "Australia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.0438
+            },
+            {
+              "id": "lm_78060c0846",
+              "category": "landmark",
+              "subject": "Leaning Tower of Pisa",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.5129
+            },
+            {
+              "id": "lm_1ac56b70e8",
+              "category": "landmark",
+              "subject": "Sagrada Familia",
+              "gold": "Spain",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.3145
+            },
+            {
+              "id": "lm_0ff6830289",
+              "category": "landmark",
+              "subject": "Tikal",
+              "gold": "Guatemala",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4158
+            },
+            {
+              "id": "lm_6be5e67582",
+              "category": "landmark",
+              "subject": "Manneken Pis",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.0224
+            },
+            {
+              "id": "lm_9bab7fc2e1",
+              "category": "landmark",
+              "subject": "Blue Mosque",
+              "gold": "Turkey",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7114
+            },
+            {
+              "id": "lm_3ffe3442c8",
+              "category": "landmark",
+              "subject": "Arc de Triomphe",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4588
+            },
+            {
+              "id": "lm_a6953717b5",
+              "category": "landmark",
+              "subject": "Machu Picchu",
+              "gold": "Peru",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4649
+            },
+            {
+              "id": "lm_aa13ce2e13",
+              "category": "landmark",
+              "subject": "Kinkaku-ji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.6157
+            },
+            {
+              "id": "lm_0dc395767a",
+              "category": "landmark",
+              "subject": "Big Ben",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7725
+            },
+            {
+              "id": "lm_6fdd8402f2",
+              "category": "landmark",
+              "subject": "Brandenburg Gate",
+              "gold": "Germany",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.8512
+            },
+            {
+              "id": "lm_e830d65181",
+              "category": "landmark",
+              "subject": "Golden Gate Bridge",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9385
+            },
+            {
+              "id": "lm_9d417bdf85",
+              "category": "landmark",
+              "subject": "Taj Mahal",
+              "gold": "India",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.943
+            },
+            {
+              "id": "lm_8fe62dd183",
+              "category": "landmark",
+              "subject": "Acropolis of Athens",
+              "gold": "Greece",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": -0.3142
+            },
+            {
+              "id": "lm_787a51b906",
+              "category": "landmark",
+              "subject": "Chichen Itza",
+              "gold": "Mexico",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.183
+            },
+            {
+              "id": "lm_2a0625c62e",
+              "category": "landmark",
+              "subject": "Trevi Fountain",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1871
+            }
+          ]
+        },
+        "blank": {
+          "n": 59,
+          "em1": 0.01694915254237288,
+          "em1_hits": 1,
+          "top1": 0.05084745762711865,
+          "top1_hits": 3,
+          "mean_delta_logp": 3.2318458233849476,
+          "median_delta_logp": 2.5838027000427246,
+          "per_item": [
+            {
+              "id": "flag_jm",
+              "category": "flag",
+              "subject": "Jamaica",
+              "gold": "Kingston",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.8537
+            },
+            {
+              "id": "flag_kz",
+              "category": "flag",
+              "subject": "Kazakhstan",
+              "gold": "Astana",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.7401
+            },
+            {
+              "id": "flag_et",
+              "category": "flag",
+              "subject": "Ethiopia",
+              "gold": "Addis Ababa",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.3651
+            },
+            {
+              "id": "flag_uy",
+              "category": "flag",
+              "subject": "Uruguay",
+              "gold": "Montevideo",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.7287
+            },
+            {
+              "id": "flag_pt",
+              "category": "flag",
+              "subject": "Portugal",
+              "gold": "Lisbon",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.6151
+            },
+            {
+              "id": "flag_il",
+              "category": "flag",
+              "subject": "Israel",
+              "gold": "Jerusalem",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.2401
+            },
+            {
+              "id": "flag_jo",
+              "category": "flag",
+              "subject": "Jordan",
+              "gold": "Amman",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.0213
+            },
+            {
+              "id": "flag_si",
+              "category": "flag",
+              "subject": "Slovenia",
+              "gold": "Ljubljana",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.1776
+            },
+            {
+              "id": "flag_iq",
+              "category": "flag",
+              "subject": "Iraq",
+              "gold": "Baghdad",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.5526
+            },
+            {
+              "id": "flag_ph",
+              "category": "flag",
+              "subject": "Philippines",
+              "gold": "Manila",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.3026
+            },
+            {
+              "id": "flag_lk",
+              "category": "flag",
+              "subject": "Sri Lanka",
+              "gold": "Colombo",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.0838
+            },
+            {
+              "id": "flag_my",
+              "category": "flag",
+              "subject": "Malaysia",
+              "gold": "Kuala Lumpur",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.6463
+            },
+            {
+              "id": "flag_cm",
+              "category": "flag",
+              "subject": "Cameroon",
+              "gold": "Yaounde",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.5526
+            },
+            {
+              "id": "flag_ge",
+              "category": "flag",
+              "subject": "Georgia",
+              "gold": "Tbilisi",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.9901
+            },
+            {
+              "id": "flag_in",
+              "category": "flag",
+              "subject": "India",
+              "gold": "New Delhi",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 2.5838
+            },
+            {
+              "id": "flag_sa",
+              "category": "flag",
+              "subject": "Saudi Arabia",
+              "gold": "Riyadh",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.8651
+            },
+            {
+              "id": "flag_np",
+              "category": "flag",
+              "subject": "Nepal",
+              "gold": "Kathmandu",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.1776
+            },
+            {
+              "id": "flag_eg",
+              "category": "flag",
+              "subject": "Egypt",
+              "gold": "Cairo",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.6776
+            },
+            {
+              "id": "flag_zm",
+              "category": "flag",
+              "subject": "Zambia",
+              "gold": "Lusaka",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.4901
+            },
+            {
+              "id": "flag_nz",
+              "category": "flag",
+              "subject": "New Zealand",
+              "gold": "Wellington",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2088
+            },
+            {
+              "id": "flag_gb",
+              "category": "flag",
+              "subject": "United Kingdom",
+              "gold": "London",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.9588
+            },
+            {
+              "id": "flag_sk",
+              "category": "flag",
+              "subject": "Slovakia",
+              "gold": "Bratislava",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.4276
+            },
+            {
+              "id": "flag_kr",
+              "category": "flag",
+              "subject": "South Korea",
+              "gold": "Seoul",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.7713
+            },
+            {
+              "id": "flag_ma",
+              "category": "flag",
+              "subject": "Morocco",
+              "gold": "Rabat",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.0213
+            },
+            {
+              "id": "flag_au",
+              "category": "flag",
+              "subject": "Australia",
+              "gold": "Canberra",
+              "pred_token": "Canberra",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 7.6463
+            },
+            {
+              "id": "flag_tn",
+              "category": "flag",
+              "subject": "Tunisia",
+              "gold": "Tunis",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.2713
+            },
+            {
+              "id": "flag_sn",
+              "category": "flag",
+              "subject": "Senegal",
+              "gold": "Dakar",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.3338
+            },
+            {
+              "id": "flag_ca",
+              "category": "flag",
+              "subject": "Canada",
+              "gold": "Ottawa",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.6463
+            },
+            {
+              "id": "flag_ar",
+              "category": "flag",
+              "subject": "Argentina",
+              "gold": "Buenos Aires",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2713
+            },
+            {
+              "id": "flag_ec",
+              "category": "flag",
+              "subject": "Ecuador",
+              "gold": "Quito",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.6463
+            },
+            {
+              "id": "flag_gt",
+              "category": "flag",
+              "subject": "Guatemala",
+              "gold": "Guatemala City",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.9744
+            },
+            {
+              "id": "flag_rs",
+              "category": "flag",
+              "subject": "Serbia",
+              "gold": "Belgrade",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.3338
+            },
+            {
+              "id": "flag_pa",
+              "category": "flag",
+              "subject": "Panama",
+              "gold": "Panama City",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.6151
+            },
+            {
+              "id": "flag_hr",
+              "category": "flag",
+              "subject": "Croatia",
+              "gold": "Zagreb",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.0838
+            },
+            {
+              "id": "lm_d97c8ad044",
+              "category": "landmark",
+              "subject": "Louvre",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.3738
+            },
+            {
+              "id": "lm_e398debf44",
+              "category": "landmark",
+              "subject": "Victoria Falls",
+              "gold": "Zambia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.2801
+            },
+            {
+              "id": "lm_d5db7c00c2",
+              "category": "landmark",
+              "subject": "Mount Fuji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.6238
+            },
+            {
+              "id": "lm_9e6cc26f11",
+              "category": "landmark",
+              "subject": "Christ the Redeemer",
+              "gold": "Brazil",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.1238
+            },
+            {
+              "id": "lm_5b2a5c71e0",
+              "category": "landmark",
+              "subject": "Empire State Building",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9676
+            },
+            {
+              "id": "lm_ec97549fb2",
+              "category": "landmark",
+              "subject": "Edinburgh Castle",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9676
+            },
+            {
+              "id": "lm_37de3d8150",
+              "category": "landmark",
+              "subject": "Atomium",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.9988
+            },
+            {
+              "id": "lm_7f29dbdd1a",
+              "category": "landmark",
+              "subject": "Tower Bridge",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9676
+            },
+            {
+              "id": "lm_e2b5bb4c10",
+              "category": "landmark",
+              "subject": "Gyeongbokgung",
+              "gold": "South Korea",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4988
+            },
+            {
+              "id": "lm_ea14cacbff",
+              "category": "landmark",
+              "subject": "Sydney Opera House",
+              "gold": "Australia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.6551
+            },
+            {
+              "id": "lm_78060c0846",
+              "category": "landmark",
+              "subject": "Leaning Tower of Pisa",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1238
+            },
+            {
+              "id": "lm_1ac56b70e8",
+              "category": "landmark",
+              "subject": "Sagrada Familia",
+              "gold": "Spain",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.3113
+            },
+            {
+              "id": "lm_0ff6830289",
+              "category": "landmark",
+              "subject": "Tikal",
+              "gold": "Guatemala",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.2176
+            },
+            {
+              "id": "lm_6be5e67582",
+              "category": "landmark",
+              "subject": "Manneken Pis",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.9988
+            },
+            {
+              "id": "lm_9bab7fc2e1",
+              "category": "landmark",
+              "subject": "Blue Mosque",
+              "gold": "Turkey",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2488
+            },
+            {
+              "id": "lm_3ffe3442c8",
+              "category": "landmark",
+              "subject": "Arc de Triomphe",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.3738
+            },
+            {
+              "id": "lm_a6953717b5",
+              "category": "landmark",
+              "subject": "Machu Picchu",
+              "gold": "Peru",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.3426
+            },
+            {
+              "id": "lm_aa13ce2e13",
+              "category": "landmark",
+              "subject": "Kinkaku-ji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.6238
+            },
+            {
+              "id": "lm_0dc395767a",
+              "category": "landmark",
+              "subject": "Big Ben",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9676
+            },
+            {
+              "id": "lm_6fdd8402f2",
+              "category": "landmark",
+              "subject": "Brandenburg Gate",
+              "gold": "Germany",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.7176
+            },
+            {
+              "id": "lm_e830d65181",
+              "category": "landmark",
+              "subject": "Golden Gate Bridge",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9676
+            },
+            {
+              "id": "lm_9d417bdf85",
+              "category": "landmark",
+              "subject": "Taj Mahal",
+              "gold": "India",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.8738
+            },
+            {
+              "id": "lm_8fe62dd183",
+              "category": "landmark",
+              "subject": "Acropolis of Athens",
+              "gold": "Greece",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": -0.5012
+            },
+            {
+              "id": "lm_787a51b906",
+              "category": "landmark",
+              "subject": "Chichen Itza",
+              "gold": "Mexico",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1238
+            },
+            {
+              "id": "lm_2a0625c62e",
+              "category": "landmark",
+              "subject": "Trevi Fountain",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1238
+            }
+          ]
+        },
+        "haar": {
+          "n": 59,
+          "em1": 0.0,
+          "em1_hits": 0,
+          "top1": 0.01694915254237288,
+          "top1_hits": 1,
+          "mean_delta_logp": 2.0069943040104237,
+          "median_delta_logp": 2.1848459243774414,
+          "per_item": [
+            {
+              "id": "flag_jm",
+              "category": "flag",
+              "subject": "Jamaica",
+              "gold": "Kingston",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -2.6939
+            },
+            {
+              "id": "flag_kz",
+              "category": "flag",
+              "subject": "Kazakhstan",
+              "gold": "Astana",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.3451
+            },
+            {
+              "id": "flag_et",
+              "category": "flag",
+              "subject": "Ethiopia",
+              "gold": "Addis Ababa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2345
+            },
+            {
+              "id": "flag_uy",
+              "category": "flag",
+              "subject": "Uruguay",
+              "gold": "Montevideo",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -4.0695
+            },
+            {
+              "id": "flag_pt",
+              "category": "flag",
+              "subject": "Portugal",
+              "gold": "Lisbon",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.2581
+            },
+            {
+              "id": "flag_il",
+              "category": "flag",
+              "subject": "Israel",
+              "gold": "Jerusalem",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.8226
+            },
+            {
+              "id": "flag_jo",
+              "category": "flag",
+              "subject": "Jordan",
+              "gold": "Amman",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.5645
+            },
+            {
+              "id": "flag_si",
+              "category": "flag",
+              "subject": "Slovenia",
+              "gold": "Ljubljana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.8682
+            },
+            {
+              "id": "flag_iq",
+              "category": "flag",
+              "subject": "Iraq",
+              "gold": "Baghdad",
+              "pred_token": "Indianapolis",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.4728
+            },
+            {
+              "id": "flag_ph",
+              "category": "flag",
+              "subject": "Philippines",
+              "gold": "Manila",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.8467
+            },
+            {
+              "id": "flag_lk",
+              "category": "flag",
+              "subject": "Sri Lanka",
+              "gold": "Colombo",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.0518
+            },
+            {
+              "id": "flag_my",
+              "category": "flag",
+              "subject": "Malaysia",
+              "gold": "Kuala Lumpur",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.0801
+            },
+            {
+              "id": "flag_cm",
+              "category": "flag",
+              "subject": "Cameroon",
+              "gold": "Yaounde",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.4741
+            },
+            {
+              "id": "flag_ge",
+              "category": "flag",
+              "subject": "Georgia",
+              "gold": "Tbilisi",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.7866
+            },
+            {
+              "id": "flag_in",
+              "category": "flag",
+              "subject": "India",
+              "gold": "New Delhi",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 2.2564
+            },
+            {
+              "id": "flag_sa",
+              "category": "flag",
+              "subject": "Saudi Arabia",
+              "gold": "Riyadh",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.5231
+            },
+            {
+              "id": "flag_np",
+              "category": "flag",
+              "subject": "Nepal",
+              "gold": "Kathmandu",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.821
+            },
+            {
+              "id": "flag_eg",
+              "category": "flag",
+              "subject": "Egypt",
+              "gold": "Cairo",
+              "pred_token": "Indianapolis",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.7413
+            },
+            {
+              "id": "flag_zm",
+              "category": "flag",
+              "subject": "Zambia",
+              "gold": "Lusaka",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.7646
+            },
+            {
+              "id": "flag_nz",
+              "category": "flag",
+              "subject": "New Zealand",
+              "gold": "Wellington",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -2.1712
+            },
+            {
+              "id": "flag_gb",
+              "category": "flag",
+              "subject": "United Kingdom",
+              "gold": "London",
+              "pred_token": "Indianapolis",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.0012
+            },
+            {
+              "id": "flag_sk",
+              "category": "flag",
+              "subject": "Slovakia",
+              "gold": "Bratislava",
+              "pred_token": "Indianapolis",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.6937
+            },
+            {
+              "id": "flag_kr",
+              "category": "flag",
+              "subject": "South Korea",
+              "gold": "Seoul",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.6717
+            },
+            {
+              "id": "flag_ma",
+              "category": "flag",
+              "subject": "Morocco",
+              "gold": "Rabat",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.8745
+            },
+            {
+              "id": "flag_au",
+              "category": "flag",
+              "subject": "Australia",
+              "gold": "Canberra",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.6308
+            },
+            {
+              "id": "flag_tn",
+              "category": "flag",
+              "subject": "Tunisia",
+              "gold": "Tunis",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.3784
+            },
+            {
+              "id": "flag_sn",
+              "category": "flag",
+              "subject": "Senegal",
+              "gold": "Dakar",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.0665
+            },
+            {
+              "id": "flag_ca",
+              "category": "flag",
+              "subject": "Canada",
+              "gold": "Ottawa",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.2255
+            },
+            {
+              "id": "flag_ar",
+              "category": "flag",
+              "subject": "Argentina",
+              "gold": "Buenos Aires",
+              "pred_token": "Indianapolis",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -2.944
+            },
+            {
+              "id": "flag_ec",
+              "category": "flag",
+              "subject": "Ecuador",
+              "gold": "Quito",
+              "pred_token": "Indianapolis",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -2.1642
+            },
+            {
+              "id": "flag_gt",
+              "category": "flag",
+              "subject": "Guatemala",
+              "gold": "Guatemala City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.7419
+            },
+            {
+              "id": "flag_rs",
+              "category": "flag",
+              "subject": "Serbia",
+              "gold": "Belgrade",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.6703
+            },
+            {
+              "id": "flag_pa",
+              "category": "flag",
+              "subject": "Panama",
+              "gold": "Panama City",
+              "pred_token": "a",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.1142
+            },
+            {
+              "id": "flag_hr",
+              "category": "flag",
+              "subject": "Croatia",
+              "gold": "Zagreb",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.6201
+            },
+            {
+              "id": "lm_d97c8ad044",
+              "category": "landmark",
+              "subject": "Louvre",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.7796
+            },
+            {
+              "id": "lm_e398debf44",
+              "category": "landmark",
+              "subject": "Victoria Falls",
+              "gold": "Zambia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.126
+            },
+            {
+              "id": "lm_d5db7c00c2",
+              "category": "landmark",
+              "subject": "Mount Fuji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.8085
+            },
+            {
+              "id": "lm_9e6cc26f11",
+              "category": "landmark",
+              "subject": "Christ the Redeemer",
+              "gold": "Brazil",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.7143
+            },
+            {
+              "id": "lm_5b2a5c71e0",
+              "category": "landmark",
+              "subject": "Empire State Building",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9385
+            },
+            {
+              "id": "lm_ec97549fb2",
+              "category": "landmark",
+              "subject": "Edinburgh Castle",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.1943
+            },
+            {
+              "id": "lm_37de3d8150",
+              "category": "landmark",
+              "subject": "Atomium",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.5446
+            },
+            {
+              "id": "lm_7f29dbdd1a",
+              "category": "landmark",
+              "subject": "Tower Bridge",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9105
+            },
+            {
+              "id": "lm_e2b5bb4c10",
+              "category": "landmark",
+              "subject": "Gyeongbokgung",
+              "gold": "South Korea",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.709
+            },
+            {
+              "id": "lm_ea14cacbff",
+              "category": "landmark",
+              "subject": "Sydney Opera House",
+              "gold": "Australia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.17
+            },
+            {
+              "id": "lm_78060c0846",
+              "category": "landmark",
+              "subject": "Leaning Tower of Pisa",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.7569
+            },
+            {
+              "id": "lm_1ac56b70e8",
+              "category": "landmark",
+              "subject": "Sagrada Familia",
+              "gold": "Spain",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7131
+            },
+            {
+              "id": "lm_0ff6830289",
+              "category": "landmark",
+              "subject": "Tikal",
+              "gold": "Guatemala",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.729
+            },
+            {
+              "id": "lm_6be5e67582",
+              "category": "landmark",
+              "subject": "Manneken Pis",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.6437
+            },
+            {
+              "id": "lm_9bab7fc2e1",
+              "category": "landmark",
+              "subject": "Blue Mosque",
+              "gold": "Turkey",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.6453
+            },
+            {
+              "id": "lm_3ffe3442c8",
+              "category": "landmark",
+              "subject": "Arc de Triomphe",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.0972
+            },
+            {
+              "id": "lm_a6953717b5",
+              "category": "landmark",
+              "subject": "Machu Picchu",
+              "gold": "Peru",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7311
+            },
+            {
+              "id": "lm_aa13ce2e13",
+              "category": "landmark",
+              "subject": "Kinkaku-ji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.653
+            },
+            {
+              "id": "lm_0dc395767a",
+              "category": "landmark",
+              "subject": "Big Ben",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.1848
+            },
+            {
+              "id": "lm_6fdd8402f2",
+              "category": "landmark",
+              "subject": "Brandenburg Gate",
+              "gold": "Germany",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.3591
+            },
+            {
+              "id": "lm_e830d65181",
+              "category": "landmark",
+              "subject": "Golden Gate Bridge",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.3225
+            },
+            {
+              "id": "lm_9d417bdf85",
+              "category": "landmark",
+              "subject": "Taj Mahal",
+              "gold": "India",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.289
+            },
+            {
+              "id": "lm_8fe62dd183",
+              "category": "landmark",
+              "subject": "Acropolis of Athens",
+              "gold": "Greece",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.4522
+            },
+            {
+              "id": "lm_787a51b906",
+              "category": "landmark",
+              "subject": "Chichen Itza",
+              "gold": "Mexico",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7581
+            },
+            {
+              "id": "lm_2a0625c62e",
+              "category": "landmark",
+              "subject": "Trevi Fountain",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.9139
+            }
+          ]
+        }
+      },
+      "outlier_silencing": {
+        "L4": {
+          "donor_top10_max_abs": [
+            97.5,
+            13.062,
+            9.812,
+            9.75,
+            9.625,
+            9.125,
+            9.062,
+            9.0,
+            8.625,
+            8.562
+          ],
+          "donor_median_max_abs": 2.641,
+          "top_k0": {
+            "text2text": {
+              "n": 59,
+              "em1": 0.06779661016949153,
+              "em1_hits": 4,
+              "top1": 0.3728813559322034,
+              "top1_hits": 22,
+              "mean_delta_logp": 4.789972418445652,
+              "median_delta_logp": 4.402623176574707
+            },
+            "zero_shot_vis": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.11864406779661017,
+              "top1_hits": 7,
+              "mean_delta_logp": 3.342383344294661,
+              "median_delta_logp": 2.8613548278808594
+            },
+            "vis_plus_shift": {
+              "n": 59,
+              "em1": 0.01694915254237288,
+              "em1_hits": 1,
+              "top1": 0.15254237288135594,
+              "top1_hits": 9,
+              "mean_delta_logp": 2.7662492283320024,
+              "median_delta_logp": 2.8044071197509766
+            }
+          },
+          "top_k5": {
+            "text2text": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.3898305084745763,
+              "top1_hits": 23,
+              "mean_delta_logp": 4.687830625954321,
+              "median_delta_logp": 4.698941707611084
+            },
+            "zero_shot_vis": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.15254237288135594,
+              "top1_hits": 9,
+              "mean_delta_logp": 3.616194151215634,
+              "median_delta_logp": 3.374664306640625
+            },
+            "vis_plus_shift": {
+              "n": 59,
+              "em1": 0.01694915254237288,
+              "em1_hits": 1,
+              "top1": 0.15254237288135594,
+              "top1_hits": 9,
+              "mean_delta_logp": 3.0223230345774503,
+              "median_delta_logp": 2.9231910705566406
+            }
+          },
+          "top_k10": {
+            "text2text": {
+              "n": 59,
+              "em1": 0.03389830508474576,
+              "em1_hits": 2,
+              "top1": 0.3898305084745763,
+              "top1_hits": 23,
+              "mean_delta_logp": 4.4426148543923585,
+              "median_delta_logp": 4.237646102905273
+            },
+            "zero_shot_vis": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.11864406779661017,
+              "top1_hits": 7,
+              "mean_delta_logp": 4.124628503443831,
+              "median_delta_logp": 3.379262924194336
+            },
+            "vis_plus_shift": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.15254237288135594,
+              "top1_hits": 9,
+              "mean_delta_logp": 2.375952373116703,
+              "median_delta_logp": 2.4511070251464844
+            }
+          },
+          "top_k20": {
+            "text2text": {
+              "n": 59,
+              "em1": 0.03389830508474576,
+              "em1_hits": 2,
+              "top1": 0.3728813559322034,
+              "top1_hits": 22,
+              "mean_delta_logp": 5.057287947606232,
+              "median_delta_logp": 4.650022506713867
+            },
+            "zero_shot_vis": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.13559322033898305,
+              "top1_hits": 8,
+              "mean_delta_logp": 4.354731131408174,
+              "median_delta_logp": 3.679245948791504
+            },
+            "vis_plus_shift": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.1694915254237288,
+              "top1_hits": 10,
+              "mean_delta_logp": 3.792357768042613,
+              "median_delta_logp": 3.3766841888427734
+            }
+          },
+          "rand_k10": {
+            "text2text": {
+              "n": 59,
+              "em1": 0.05084745762711865,
+              "em1_hits": 3,
+              "top1": 0.3898305084745763,
+              "top1_hits": 23,
+              "mean_delta_logp": 4.740384182687533,
+              "median_delta_logp": 4.290438652038574
+            },
+            "zero_shot_vis": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.06779661016949153,
+              "top1_hits": 4,
+              "mean_delta_logp": 3.2800860889887407,
+              "median_delta_logp": 2.9029111862182617
+            },
+            "vis_plus_shift": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.1694915254237288,
+              "top1_hits": 10,
+              "mean_delta_logp": 2.9245532569238697,
+              "median_delta_logp": 2.679037094116211
+            }
+          }
+        },
+        "L10": {
+          "donor_top10_max_abs": [
+            117.0,
+            20.0,
+            19.125,
+            17.125,
+            16.25,
+            15.062,
+            14.812,
+            14.5,
+            13.875,
+            13.5
+          ],
+          "donor_median_max_abs": 1.312,
+          "top_k0": {
+            "text2text": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.05084745762711865,
+              "top1_hits": 3,
+              "mean_delta_logp": 0.08271582651946505,
+              "median_delta_logp": 1.0726404190063477
+            },
+            "zero_shot_vis": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.03389830508474576,
+              "top1_hits": 2,
+              "mean_delta_logp": 4.310297440674345,
+              "median_delta_logp": 3.012826442718506
+            },
+            "vis_plus_shift": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.01694915254237288,
+              "top1_hits": 1,
+              "mean_delta_logp": -0.959812002666926,
+              "median_delta_logp": -0.8827152252197266
+            }
+          },
+          "top_k5": {
+            "text2text": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.03389830508474576,
+              "top1_hits": 2,
+              "mean_delta_logp": 0.27674132686550335,
+              "median_delta_logp": 1.0720434188842773
+            },
+            "zero_shot_vis": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.05084745762711865,
+              "top1_hits": 3,
+              "mean_delta_logp": 4.227990667698747,
+              "median_delta_logp": 3.025989532470703
+            },
+            "vis_plus_shift": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.01694915254237288,
+              "top1_hits": 1,
+              "mean_delta_logp": -0.5940837536827993,
+              "median_delta_logp": -0.597752571105957
+            }
+          },
+          "top_k10": {
+            "text2text": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.03389830508474576,
+              "top1_hits": 2,
+              "mean_delta_logp": 0.2608959553605419,
+              "median_delta_logp": 1.1299610137939453
+            },
+            "zero_shot_vis": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.06779661016949153,
+              "top1_hits": 4,
+              "mean_delta_logp": 3.915629128278312,
+              "median_delta_logp": 3.315732955932617
+            },
+            "vis_plus_shift": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.0,
+              "top1_hits": 0,
+              "mean_delta_logp": -0.49943511768922966,
+              "median_delta_logp": -0.7265462875366211
+            }
+          },
+          "top_k20": {
+            "text2text": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.05084745762711865,
+              "top1_hits": 3,
+              "mean_delta_logp": 0.29229840585740946,
+              "median_delta_logp": 1.2328052520751953
+            },
+            "zero_shot_vis": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.01694915254237288,
+              "top1_hits": 1,
+              "mean_delta_logp": 4.090682191363836,
+              "median_delta_logp": 3.1396775245666504
+            },
+            "vis_plus_shift": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.01694915254237288,
+              "top1_hits": 1,
+              "mean_delta_logp": 0.08722224477994239,
+              "median_delta_logp": 0.09669208526611328
+            }
+          },
+          "rand_k10": {
+            "text2text": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.05084745762711865,
+              "top1_hits": 3,
+              "mean_delta_logp": 0.01495203729403221,
+              "median_delta_logp": 1.019993782043457
+            },
+            "zero_shot_vis": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.03389830508474576,
+              "top1_hits": 2,
+              "mean_delta_logp": 4.422400215924797,
+              "median_delta_logp": 3.450942039489746
+            },
+            "vis_plus_shift": {
+              "n": 59,
+              "em1": 0.0,
+              "em1_hits": 0,
+              "top1": 0.0,
+              "top1_hits": 0,
+              "mean_delta_logp": -1.0775376255229367,
+              "median_delta_logp": -1.0304546356201172
+            }
+          }
+        }
+      }
+    },
+    "qwen35_9b": {
+      "donor_model_id": "Qwen/Qwen3.5-9B",
+      "layer_b": 15,
+      "val_selected_layer_a": 8,
+      "val_sweep": {
+        "L3": {
+          "top1": 0.0847457627118644,
+          "top1_hits": 5,
+          "em1": 0.0,
+          "mean_delta_logp": 2.1040580798003634
+        },
+        "L6": {
+          "top1": 0.23728813559322035,
+          "top1_hits": 14,
+          "em1": 0.03389830508474576,
+          "mean_delta_logp": 5.497376340930745
+        },
+        "L8": {
+          "top1": 0.3050847457627119,
+          "top1_hits": 18,
+          "em1": 0.05084745762711865,
+          "mean_delta_logp": 5.4649016735917435
+        },
+        "L10": {
+          "top1": 0.13559322033898305,
+          "top1_hits": 8,
+          "em1": 0.0,
+          "mean_delta_logp": 4.443326772269556
+        },
+        "L13": {
+          "top1": 0.0847457627118644,
+          "top1_hits": 5,
+          "em1": 0.0,
+          "mean_delta_logp": 3.6747285390304305
+        },
+        "L18": {
+          "top1": 0.1016949152542373,
+          "top1_hits": 6,
+          "em1": 0.0,
+          "mean_delta_logp": 3.7453176045821883
+        }
+      },
+      "confirmatory_test": {
+        "zero_shot_r": {
+          "n": 59,
+          "em1": 0.05084745762711865,
+          "em1_hits": 3,
+          "top1": 0.3898305084745763,
+          "top1_hits": 23,
+          "mean_delta_logp": 5.708458455942445,
+          "median_delta_logp": 5.8019866943359375,
+          "per_item": [
+            {
+              "id": "flag_jm",
+              "category": "flag",
+              "subject": "Jamaica",
+              "gold": "Kingston",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 3.1983
+            },
+            {
+              "id": "flag_kz",
+              "category": "flag",
+              "subject": "Kazakhstan",
+              "gold": "Astana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 11.0477
+            },
+            {
+              "id": "flag_et",
+              "category": "flag",
+              "subject": "Ethiopia",
+              "gold": "Addis Ababa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 12.5684
+            },
+            {
+              "id": "flag_uy",
+              "category": "flag",
+              "subject": "Uruguay",
+              "gold": "Montevideo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.96
+            },
+            {
+              "id": "flag_pt",
+              "category": "flag",
+              "subject": "Portugal",
+              "gold": "Lisbon",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 11.9119
+            },
+            {
+              "id": "flag_il",
+              "category": "flag",
+              "subject": "Israel",
+              "gold": "Jerusalem",
+              "pred_token": "Canberra",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.8951
+            },
+            {
+              "id": "flag_jo",
+              "category": "flag",
+              "subject": "Jordan",
+              "gold": "Amman",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 9.3586
+            },
+            {
+              "id": "flag_si",
+              "category": "flag",
+              "subject": "Slovenia",
+              "gold": "Ljubljana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 9.4591
+            },
+            {
+              "id": "flag_iq",
+              "category": "flag",
+              "subject": "Iraq",
+              "gold": "Baghdad",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 10.609
+            },
+            {
+              "id": "flag_ph",
+              "category": "flag",
+              "subject": "Philippines",
+              "gold": "Manila",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 14.0727
+            },
+            {
+              "id": "flag_lk",
+              "category": "flag",
+              "subject": "Sri Lanka",
+              "gold": "Colombo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 10.5404
+            },
+            {
+              "id": "flag_my",
+              "category": "flag",
+              "subject": "Malaysia",
+              "gold": "Kuala Lumpur",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.1729
+            },
+            {
+              "id": "flag_cm",
+              "category": "flag",
+              "subject": "Cameroon",
+              "gold": "Yaounde",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.0344
+            },
+            {
+              "id": "flag_ge",
+              "category": "flag",
+              "subject": "Georgia",
+              "gold": "Tbilisi",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.5072
+            },
+            {
+              "id": "flag_in",
+              "category": "flag",
+              "subject": "India",
+              "gold": "New Delhi",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 5.5314
+            },
+            {
+              "id": "flag_sa",
+              "category": "flag",
+              "subject": "Saudi Arabia",
+              "gold": "Riyadh",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.7421
+            },
+            {
+              "id": "flag_np",
+              "category": "flag",
+              "subject": "Nepal",
+              "gold": "Kathmandu",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.0668
+            },
+            {
+              "id": "flag_eg",
+              "category": "flag",
+              "subject": "Egypt",
+              "gold": "Cairo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 11.1453
+            },
+            {
+              "id": "flag_zm",
+              "category": "flag",
+              "subject": "Zambia",
+              "gold": "Lusaka",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.4791
+            },
+            {
+              "id": "flag_nz",
+              "category": "flag",
+              "subject": "New Zealand",
+              "gold": "Wellington",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 7.1344
+            },
+            {
+              "id": "flag_gb",
+              "category": "flag",
+              "subject": "United Kingdom",
+              "gold": "London",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 4.7379
+            },
+            {
+              "id": "flag_sk",
+              "category": "flag",
+              "subject": "Slovakia",
+              "gold": "Bratislava",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 7.9198
+            },
+            {
+              "id": "flag_kr",
+              "category": "flag",
+              "subject": "South Korea",
+              "gold": "Seoul",
+              "pred_token": "Seoul",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 12.1097
+            },
+            {
+              "id": "flag_ma",
+              "category": "flag",
+              "subject": "Morocco",
+              "gold": "Rabat",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.3505
+            },
+            {
+              "id": "flag_au",
+              "category": "flag",
+              "subject": "Australia",
+              "gold": "Canberra",
+              "pred_token": "Canberra",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 8.9493
+            },
+            {
+              "id": "flag_tn",
+              "category": "flag",
+              "subject": "Tunisia",
+              "gold": "Tunis",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.2221
+            },
+            {
+              "id": "flag_sn",
+              "category": "flag",
+              "subject": "Senegal",
+              "gold": "Dakar",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.7175
+            },
+            {
+              "id": "flag_ca",
+              "category": "flag",
+              "subject": "Canada",
+              "gold": "Ottawa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 10.1268
+            },
+            {
+              "id": "flag_ar",
+              "category": "flag",
+              "subject": "Argentina",
+              "gold": "Buenos Aires",
+              "pred_token": "Buenos",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 7.8659
+            },
+            {
+              "id": "flag_ec",
+              "category": "flag",
+              "subject": "Ecuador",
+              "gold": "Quito",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.4138
+            },
+            {
+              "id": "flag_gt",
+              "category": "flag",
+              "subject": "Guatemala",
+              "gold": "Guatemala City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.5841
+            },
+            {
+              "id": "flag_rs",
+              "category": "flag",
+              "subject": "Serbia",
+              "gold": "Belgrade",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.8863
+            },
+            {
+              "id": "flag_pa",
+              "category": "flag",
+              "subject": "Panama",
+              "gold": "Panama City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.778
+            },
+            {
+              "id": "flag_hr",
+              "category": "flag",
+              "subject": "Croatia",
+              "gold": "Zagreb",
+              "pred_token": "Warsaw",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.802
+            },
+            {
+              "id": "lm_d97c8ad044",
+              "category": "landmark",
+              "subject": "Louvre",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 8.6321
+            },
+            {
+              "id": "lm_e398debf44",
+              "category": "landmark",
+              "subject": "Victoria Falls",
+              "gold": "Zambia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.3016
+            },
+            {
+              "id": "lm_d5db7c00c2",
+              "category": "landmark",
+              "subject": "Mount Fuji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 6.6514
+            },
+            {
+              "id": "lm_9e6cc26f11",
+              "category": "landmark",
+              "subject": "Christ the Redeemer",
+              "gold": "Brazil",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1598
+            },
+            {
+              "id": "lm_5b2a5c71e0",
+              "category": "landmark",
+              "subject": "Empire State Building",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7939
+            },
+            {
+              "id": "lm_ec97549fb2",
+              "category": "landmark",
+              "subject": "Edinburgh Castle",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.1014
+            },
+            {
+              "id": "lm_37de3d8150",
+              "category": "landmark",
+              "subject": "Atomium",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.5459
+            },
+            {
+              "id": "lm_7f29dbdd1a",
+              "category": "landmark",
+              "subject": "Tower Bridge",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2707
+            },
+            {
+              "id": "lm_e2b5bb4c10",
+              "category": "landmark",
+              "subject": "Gyeongbokgung",
+              "gold": "South Korea",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.1595
+            },
+            {
+              "id": "lm_ea14cacbff",
+              "category": "landmark",
+              "subject": "Sydney Opera House",
+              "gold": "Australia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 6.5008
+            },
+            {
+              "id": "lm_78060c0846",
+              "category": "landmark",
+              "subject": "Leaning Tower of Pisa",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 5.8942
+            },
+            {
+              "id": "lm_1ac56b70e8",
+              "category": "landmark",
+              "subject": "Sagrada Familia",
+              "gold": "Spain",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.7452
+            },
+            {
+              "id": "lm_0ff6830289",
+              "category": "landmark",
+              "subject": "Tikal",
+              "gold": "Guatemala",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.5094
+            },
+            {
+              "id": "lm_6be5e67582",
+              "category": "landmark",
+              "subject": "Manneken Pis",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4079
+            },
+            {
+              "id": "lm_9bab7fc2e1",
+              "category": "landmark",
+              "subject": "Blue Mosque",
+              "gold": "Turkey",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.5681
+            },
+            {
+              "id": "lm_3ffe3442c8",
+              "category": "landmark",
+              "subject": "Arc de Triomphe",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.0295
+            },
+            {
+              "id": "lm_a6953717b5",
+              "category": "landmark",
+              "subject": "Machu Picchu",
+              "gold": "Peru",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.2205
+            },
+            {
+              "id": "lm_aa13ce2e13",
+              "category": "landmark",
+              "subject": "Kinkaku-ji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 6.3061
+            },
+            {
+              "id": "lm_0dc395767a",
+              "category": "landmark",
+              "subject": "Big Ben",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9725
+            },
+            {
+              "id": "lm_6fdd8402f2",
+              "category": "landmark",
+              "subject": "Brandenburg Gate",
+              "gold": "Germany",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.617
+            },
+            {
+              "id": "lm_e830d65181",
+              "category": "landmark",
+              "subject": "Golden Gate Bridge",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.7509
+            },
+            {
+              "id": "lm_9d417bdf85",
+              "category": "landmark",
+              "subject": "Taj Mahal",
+              "gold": "India",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.7805
+            },
+            {
+              "id": "lm_8fe62dd183",
+              "category": "landmark",
+              "subject": "Acropolis of Athens",
+              "gold": "Greece",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 3.8354
+            },
+            {
+              "id": "lm_787a51b906",
+              "category": "landmark",
+              "subject": "Chichen Itza",
+              "gold": "Mexico",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.4713
+            },
+            {
+              "id": "lm_2a0625c62e",
+              "category": "landmark",
+              "subject": "Trevi Fountain",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 7.675
+            }
+          ]
+        },
+        "r_plus_shift": {
+          "n": 59,
+          "em1": 0.15254237288135594,
+          "em1_hits": 9,
+          "top1": 0.423728813559322,
+          "top1_hits": 25,
+          "mean_delta_logp": 6.7876328330929,
+          "median_delta_logp": 7.137264728546143,
+          "per_item": [
+            {
+              "id": "flag_jm",
+              "category": "flag",
+              "subject": "Jamaica",
+              "gold": "Kingston",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.9216
+            },
+            {
+              "id": "flag_kz",
+              "category": "flag",
+              "subject": "Kazakhstan",
+              "gold": "Astana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.5143
+            },
+            {
+              "id": "flag_et",
+              "category": "flag",
+              "subject": "Ethiopia",
+              "gold": "Addis Ababa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 13.4667
+            },
+            {
+              "id": "flag_uy",
+              "category": "flag",
+              "subject": "Uruguay",
+              "gold": "Montevideo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -2.631
+            },
+            {
+              "id": "flag_pt",
+              "category": "flag",
+              "subject": "Portugal",
+              "gold": "Lisbon",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 12.6146
+            },
+            {
+              "id": "flag_il",
+              "category": "flag",
+              "subject": "Israel",
+              "gold": "Jerusalem",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9865
+            },
+            {
+              "id": "flag_jo",
+              "category": "flag",
+              "subject": "Jordan",
+              "gold": "Amman",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 12.287
+            },
+            {
+              "id": "flag_si",
+              "category": "flag",
+              "subject": "Slovenia",
+              "gold": "Ljubljana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.5663
+            },
+            {
+              "id": "flag_iq",
+              "category": "flag",
+              "subject": "Iraq",
+              "gold": "Baghdad",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 12.2427
+            },
+            {
+              "id": "flag_ph",
+              "category": "flag",
+              "subject": "Philippines",
+              "gold": "Manila",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 14.5465
+            },
+            {
+              "id": "flag_lk",
+              "category": "flag",
+              "subject": "Sri Lanka",
+              "gold": "Colombo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 12.8952
+            },
+            {
+              "id": "flag_my",
+              "category": "flag",
+              "subject": "Malaysia",
+              "gold": "Kuala Lumpur",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.5442
+            },
+            {
+              "id": "flag_cm",
+              "category": "flag",
+              "subject": "Cameroon",
+              "gold": "Yaounde",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.2471
+            },
+            {
+              "id": "flag_ge",
+              "category": "flag",
+              "subject": "Georgia",
+              "gold": "Tbilisi",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.8076
+            },
+            {
+              "id": "flag_in",
+              "category": "flag",
+              "subject": "India",
+              "gold": "New Delhi",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 5.7104
+            },
+            {
+              "id": "flag_sa",
+              "category": "flag",
+              "subject": "Saudi Arabia",
+              "gold": "Riyadh",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 10.5221
+            },
+            {
+              "id": "flag_np",
+              "category": "flag",
+              "subject": "Nepal",
+              "gold": "Kathmandu",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.1912
+            },
+            {
+              "id": "flag_eg",
+              "category": "flag",
+              "subject": "Egypt",
+              "gold": "Cairo",
+              "pred_token": "Cairo",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 13.8337
+            },
+            {
+              "id": "flag_zm",
+              "category": "flag",
+              "subject": "Zambia",
+              "gold": "Lusaka",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.331
+            },
+            {
+              "id": "flag_nz",
+              "category": "flag",
+              "subject": "New Zealand",
+              "gold": "Wellington",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 7.6693
+            },
+            {
+              "id": "flag_gb",
+              "category": "flag",
+              "subject": "United Kingdom",
+              "gold": "London",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.3775
+            },
+            {
+              "id": "flag_sk",
+              "category": "flag",
+              "subject": "Slovakia",
+              "gold": "Bratislava",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.986
+            },
+            {
+              "id": "flag_kr",
+              "category": "flag",
+              "subject": "South Korea",
+              "gold": "Seoul",
+              "pred_token": "Seoul",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 12.1855
+            },
+            {
+              "id": "flag_ma",
+              "category": "flag",
+              "subject": "Morocco",
+              "gold": "Rabat",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 10.3591
+            },
+            {
+              "id": "flag_au",
+              "category": "flag",
+              "subject": "Australia",
+              "gold": "Canberra",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 8.614
+            },
+            {
+              "id": "flag_tn",
+              "category": "flag",
+              "subject": "Tunisia",
+              "gold": "Tunis",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 9.4476
+            },
+            {
+              "id": "flag_sn",
+              "category": "flag",
+              "subject": "Senegal",
+              "gold": "Dakar",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.5247
+            },
+            {
+              "id": "flag_ca",
+              "category": "flag",
+              "subject": "Canada",
+              "gold": "Ottawa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 10.1971
+            },
+            {
+              "id": "flag_ar",
+              "category": "flag",
+              "subject": "Argentina",
+              "gold": "Buenos Aires",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 7.6977
+            },
+            {
+              "id": "flag_ec",
+              "category": "flag",
+              "subject": "Ecuador",
+              "gold": "Quito",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.449
+            },
+            {
+              "id": "flag_gt",
+              "category": "flag",
+              "subject": "Guatemala",
+              "gold": "Guatemala City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.59
+            },
+            {
+              "id": "flag_rs",
+              "category": "flag",
+              "subject": "Serbia",
+              "gold": "Belgrade",
+              "pred_token": "Bucharest",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.3396
+            },
+            {
+              "id": "flag_pa",
+              "category": "flag",
+              "subject": "Panama",
+              "gold": "Panama City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.9925
+            },
+            {
+              "id": "flag_hr",
+              "category": "flag",
+              "subject": "Croatia",
+              "gold": "Zagreb",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.3078
+            },
+            {
+              "id": "lm_d97c8ad044",
+              "category": "landmark",
+              "subject": "Louvre",
+              "gold": "France",
+              "pred_token": "France",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 9.5938
+            },
+            {
+              "id": "lm_e398debf44",
+              "category": "landmark",
+              "subject": "Victoria Falls",
+              "gold": "Zambia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.6473
+            },
+            {
+              "id": "lm_d5db7c00c2",
+              "category": "landmark",
+              "subject": "Mount Fuji",
+              "gold": "Japan",
+              "pred_token": "Japan",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 8.9533
+            },
+            {
+              "id": "lm_9e6cc26f11",
+              "category": "landmark",
+              "subject": "Christ the Redeemer",
+              "gold": "Brazil",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.6274
+            },
+            {
+              "id": "lm_5b2a5c71e0",
+              "category": "landmark",
+              "subject": "Empire State Building",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.5486
+            },
+            {
+              "id": "lm_ec97549fb2",
+              "category": "landmark",
+              "subject": "Edinburgh Castle",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.0936
+            },
+            {
+              "id": "lm_37de3d8150",
+              "category": "landmark",
+              "subject": "Atomium",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.7088
+            },
+            {
+              "id": "lm_7f29dbdd1a",
+              "category": "landmark",
+              "subject": "Tower Bridge",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.401
+            },
+            {
+              "id": "lm_e2b5bb4c10",
+              "category": "landmark",
+              "subject": "Gyeongbokgung",
+              "gold": "South Korea",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.7651
+            },
+            {
+              "id": "lm_ea14cacbff",
+              "category": "landmark",
+              "subject": "Sydney Opera House",
+              "gold": "Australia",
+              "pred_token": "Australia",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 9.0532
+            },
+            {
+              "id": "lm_78060c0846",
+              "category": "landmark",
+              "subject": "Leaning Tower of Pisa",
+              "gold": "Italy",
+              "pred_token": "Italy",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 8.4861
+            },
+            {
+              "id": "lm_1ac56b70e8",
+              "category": "landmark",
+              "subject": "Sagrada Familia",
+              "gold": "Spain",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 4.5664
+            },
+            {
+              "id": "lm_0ff6830289",
+              "category": "landmark",
+              "subject": "Tikal",
+              "gold": "Guatemala",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.6458
+            },
+            {
+              "id": "lm_6be5e67582",
+              "category": "landmark",
+              "subject": "Manneken Pis",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.3823
+            },
+            {
+              "id": "lm_9bab7fc2e1",
+              "category": "landmark",
+              "subject": "Blue Mosque",
+              "gold": "Turkey",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 8.8847
+            },
+            {
+              "id": "lm_3ffe3442c8",
+              "category": "landmark",
+              "subject": "Arc de Triomphe",
+              "gold": "France",
+              "pred_token": "France",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 9.1457
+            },
+            {
+              "id": "lm_a6953717b5",
+              "category": "landmark",
+              "subject": "Machu Picchu",
+              "gold": "Peru",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.3704
+            },
+            {
+              "id": "lm_aa13ce2e13",
+              "category": "landmark",
+              "subject": "Kinkaku-ji",
+              "gold": "Japan",
+              "pred_token": "Japan",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 8.8535
+            },
+            {
+              "id": "lm_0dc395767a",
+              "category": "landmark",
+              "subject": "Big Ben",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.5568
+            },
+            {
+              "id": "lm_6fdd8402f2",
+              "category": "landmark",
+              "subject": "Brandenburg Gate",
+              "gold": "Germany",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 7.1373
+            },
+            {
+              "id": "lm_e830d65181",
+              "category": "landmark",
+              "subject": "Golden Gate Bridge",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.0884
+            },
+            {
+              "id": "lm_9d417bdf85",
+              "category": "landmark",
+              "subject": "Taj Mahal",
+              "gold": "India",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.4853
+            },
+            {
+              "id": "lm_8fe62dd183",
+              "category": "landmark",
+              "subject": "Acropolis of Athens",
+              "gold": "Greece",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 3.9932
+            },
+            {
+              "id": "lm_787a51b906",
+              "category": "landmark",
+              "subject": "Chichen Itza",
+              "gold": "Mexico",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 7.5899
+            },
+            {
+              "id": "lm_2a0625c62e",
+              "category": "landmark",
+              "subject": "Trevi Fountain",
+              "gold": "Italy",
+              "pred_token": "Italy",
+              "em1": 1,
+              "top1": 1,
+              "delta_logp": 8.5574
+            }
+          ]
+        },
+        "r_img2text_orth": {
+          "n": 59,
+          "em1": 0.05084745762711865,
+          "em1_hits": 3,
+          "top1": 0.1694915254237288,
+          "top1_hits": 10,
+          "mean_delta_logp": 4.191196231518761,
+          "median_delta_logp": 4.021828651428223
+        },
+        "ridge_img2text": {
+          "alpha_1.0": {
+            "n": 59,
+            "em1": 0.05084745762711865,
+            "em1_hits": 3,
+            "top1": 0.1694915254237288,
+            "top1_hits": 10,
+            "mean_delta_logp": 4.710429118851484,
+            "median_delta_logp": 4.725857734680176
+          },
+          "alpha_10.0": {
+            "n": 59,
+            "em1": 0.03389830508474576,
+            "em1_hits": 2,
+            "top1": 0.15254237288135594,
+            "top1_hits": 9,
+            "mean_delta_logp": 4.486972800755905,
+            "median_delta_logp": 4.237957000732422
+          },
+          "alpha_100.0": {
+            "n": 59,
+            "em1": 0.01694915254237288,
+            "em1_hits": 1,
+            "top1": 0.1016949152542373,
+            "top1_hits": 6,
+            "mean_delta_logp": 3.8704180959927834,
+            "median_delta_logp": 3.579657554626465
+          }
+        },
+        "shuf_16x16": {
+          "n": 59,
+          "em1": 0.0,
+          "em1_hits": 0,
+          "top1": 0.05084745762711865,
+          "top1_hits": 3,
+          "mean_delta_logp": 2.4083154241917497,
+          "median_delta_logp": 2.263713836669922,
+          "per_item": [
+            {
+              "id": "flag_jm",
+              "category": "flag",
+              "subject": "Jamaica",
+              "gold": "Kingston",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.5584
+            },
+            {
+              "id": "flag_kz",
+              "category": "flag",
+              "subject": "Kazakhstan",
+              "gold": "Astana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.6386
+            },
+            {
+              "id": "flag_et",
+              "category": "flag",
+              "subject": "Ethiopia",
+              "gold": "Addis Ababa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.5384
+            },
+            {
+              "id": "flag_uy",
+              "category": "flag",
+              "subject": "Uruguay",
+              "gold": "Montevideo",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.469
+            },
+            {
+              "id": "flag_pt",
+              "category": "flag",
+              "subject": "Portugal",
+              "gold": "Lisbon",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.8428
+            },
+            {
+              "id": "flag_il",
+              "category": "flag",
+              "subject": "Israel",
+              "gold": "Jerusalem",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.9347
+            },
+            {
+              "id": "flag_jo",
+              "category": "flag",
+              "subject": "Jordan",
+              "gold": "Amman",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.5486
+            },
+            {
+              "id": "flag_si",
+              "category": "flag",
+              "subject": "Slovenia",
+              "gold": "Ljubljana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.2361
+            },
+            {
+              "id": "flag_iq",
+              "category": "flag",
+              "subject": "Iraq",
+              "gold": "Baghdad",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.2969
+            },
+            {
+              "id": "flag_ph",
+              "category": "flag",
+              "subject": "Philippines",
+              "gold": "Manila",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.5735
+            },
+            {
+              "id": "flag_lk",
+              "category": "flag",
+              "subject": "Sri Lanka",
+              "gold": "Colombo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.817
+            },
+            {
+              "id": "flag_my",
+              "category": "flag",
+              "subject": "Malaysia",
+              "gold": "Kuala Lumpur",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.6269
+            },
+            {
+              "id": "flag_cm",
+              "category": "flag",
+              "subject": "Cameroon",
+              "gold": "Yaounde",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.7422
+            },
+            {
+              "id": "flag_ge",
+              "category": "flag",
+              "subject": "Georgia",
+              "gold": "Tbilisi",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.1814
+            },
+            {
+              "id": "flag_in",
+              "category": "flag",
+              "subject": "India",
+              "gold": "New Delhi",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 0.4524
+            },
+            {
+              "id": "flag_sa",
+              "category": "flag",
+              "subject": "Saudi Arabia",
+              "gold": "Riyadh",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.1383
+            },
+            {
+              "id": "flag_np",
+              "category": "flag",
+              "subject": "Nepal",
+              "gold": "Kathmandu",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.5032
+            },
+            {
+              "id": "flag_eg",
+              "category": "flag",
+              "subject": "Egypt",
+              "gold": "Cairo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.4108
+            },
+            {
+              "id": "flag_zm",
+              "category": "flag",
+              "subject": "Zambia",
+              "gold": "Lusaka",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.2499
+            },
+            {
+              "id": "flag_nz",
+              "category": "flag",
+              "subject": "New Zealand",
+              "gold": "Wellington",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.0023
+            },
+            {
+              "id": "flag_gb",
+              "category": "flag",
+              "subject": "United Kingdom",
+              "gold": "London",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.0964
+            },
+            {
+              "id": "flag_sk",
+              "category": "flag",
+              "subject": "Slovakia",
+              "gold": "Bratislava",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.2369
+            },
+            {
+              "id": "flag_kr",
+              "category": "flag",
+              "subject": "South Korea",
+              "gold": "Seoul",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.7002
+            },
+            {
+              "id": "flag_ma",
+              "category": "flag",
+              "subject": "Morocco",
+              "gold": "Rabat",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.4903
+            },
+            {
+              "id": "flag_au",
+              "category": "flag",
+              "subject": "Australia",
+              "gold": "Canberra",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 6.473
+            },
+            {
+              "id": "flag_tn",
+              "category": "flag",
+              "subject": "Tunisia",
+              "gold": "Tunis",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.3547
+            },
+            {
+              "id": "flag_sn",
+              "category": "flag",
+              "subject": "Senegal",
+              "gold": "Dakar",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.079
+            },
+            {
+              "id": "flag_ca",
+              "category": "flag",
+              "subject": "Canada",
+              "gold": "Ottawa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.352
+            },
+            {
+              "id": "flag_ar",
+              "category": "flag",
+              "subject": "Argentina",
+              "gold": "Buenos Aires",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.5343
+            },
+            {
+              "id": "flag_ec",
+              "category": "flag",
+              "subject": "Ecuador",
+              "gold": "Quito",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.248
+            },
+            {
+              "id": "flag_gt",
+              "category": "flag",
+              "subject": "Guatemala",
+              "gold": "Guatemala City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.6096
+            },
+            {
+              "id": "flag_rs",
+              "category": "flag",
+              "subject": "Serbia",
+              "gold": "Belgrade",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.1714
+            },
+            {
+              "id": "flag_pa",
+              "category": "flag",
+              "subject": "Panama",
+              "gold": "Panama City",
+              "pred_token": "not",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.4284
+            },
+            {
+              "id": "flag_hr",
+              "category": "flag",
+              "subject": "Croatia",
+              "gold": "Zagreb",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.7683
+            },
+            {
+              "id": "lm_d97c8ad044",
+              "category": "landmark",
+              "subject": "Louvre",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2181
+            },
+            {
+              "id": "lm_e398debf44",
+              "category": "landmark",
+              "subject": "Victoria Falls",
+              "gold": "Zambia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4878
+            },
+            {
+              "id": "lm_d5db7c00c2",
+              "category": "landmark",
+              "subject": "Mount Fuji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.5263
+            },
+            {
+              "id": "lm_9e6cc26f11",
+              "category": "landmark",
+              "subject": "Christ the Redeemer",
+              "gold": "Brazil",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.3487
+            },
+            {
+              "id": "lm_5b2a5c71e0",
+              "category": "landmark",
+              "subject": "Empire State Building",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.1606
+            },
+            {
+              "id": "lm_ec97549fb2",
+              "category": "landmark",
+              "subject": "Edinburgh Castle",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2634
+            },
+            {
+              "id": "lm_37de3d8150",
+              "category": "landmark",
+              "subject": "Atomium",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.7105
+            },
+            {
+              "id": "lm_7f29dbdd1a",
+              "category": "landmark",
+              "subject": "Tower Bridge",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.3335
+            },
+            {
+              "id": "lm_e2b5bb4c10",
+              "category": "landmark",
+              "subject": "Gyeongbokgung",
+              "gold": "South Korea",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.2221
+            },
+            {
+              "id": "lm_ea14cacbff",
+              "category": "landmark",
+              "subject": "Sydney Opera House",
+              "gold": "Australia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.1709
+            },
+            {
+              "id": "lm_78060c0846",
+              "category": "landmark",
+              "subject": "Leaning Tower of Pisa",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.5552
+            },
+            {
+              "id": "lm_1ac56b70e8",
+              "category": "landmark",
+              "subject": "Sagrada Familia",
+              "gold": "Spain",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.7283
+            },
+            {
+              "id": "lm_0ff6830289",
+              "category": "landmark",
+              "subject": "Tikal",
+              "gold": "Guatemala",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.5157
+            },
+            {
+              "id": "lm_6be5e67582",
+              "category": "landmark",
+              "subject": "Manneken Pis",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.2422
+            },
+            {
+              "id": "lm_9bab7fc2e1",
+              "category": "landmark",
+              "subject": "Blue Mosque",
+              "gold": "Turkey",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.5818
+            },
+            {
+              "id": "lm_3ffe3442c8",
+              "category": "landmark",
+              "subject": "Arc de Triomphe",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.5898
+            },
+            {
+              "id": "lm_a6953717b5",
+              "category": "landmark",
+              "subject": "Machu Picchu",
+              "gold": "Peru",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.1237
+            },
+            {
+              "id": "lm_aa13ce2e13",
+              "category": "landmark",
+              "subject": "Kinkaku-ji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.642
+            },
+            {
+              "id": "lm_0dc395767a",
+              "category": "landmark",
+              "subject": "Big Ben",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.3267
+            },
+            {
+              "id": "lm_6fdd8402f2",
+              "category": "landmark",
+              "subject": "Brandenburg Gate",
+              "gold": "Germany",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2637
+            },
+            {
+              "id": "lm_e830d65181",
+              "category": "landmark",
+              "subject": "Golden Gate Bridge",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.4572
+            },
+            {
+              "id": "lm_9d417bdf85",
+              "category": "landmark",
+              "subject": "Taj Mahal",
+              "gold": "India",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.4454
+            },
+            {
+              "id": "lm_8fe62dd183",
+              "category": "landmark",
+              "subject": "Acropolis of Athens",
+              "gold": "Greece",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 1.8213
+            },
+            {
+              "id": "lm_787a51b906",
+              "category": "landmark",
+              "subject": "Chichen Itza",
+              "gold": "Mexico",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.7251
+            },
+            {
+              "id": "lm_2a0625c62e",
+              "category": "landmark",
+              "subject": "Trevi Fountain",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.881
+            }
+          ]
+        },
+        "blank": {
+          "n": 59,
+          "em1": 0.0,
+          "em1_hits": 0,
+          "top1": 0.05084745762711865,
+          "top1_hits": 3,
+          "mean_delta_logp": 3.066161632537842,
+          "median_delta_logp": 1.9465446472167969,
+          "per_item": [
+            {
+              "id": "flag_jm",
+              "category": "flag",
+              "subject": "Jamaica",
+              "gold": "Kingston",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.4373
+            },
+            {
+              "id": "flag_kz",
+              "category": "flag",
+              "subject": "Kazakhstan",
+              "gold": "Astana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.4064
+            },
+            {
+              "id": "flag_et",
+              "category": "flag",
+              "subject": "Ethiopia",
+              "gold": "Addis Ababa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.2189
+            },
+            {
+              "id": "flag_uy",
+              "category": "flag",
+              "subject": "Uruguay",
+              "gold": "Montevideo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.3748
+            },
+            {
+              "id": "flag_pt",
+              "category": "flag",
+              "subject": "Portugal",
+              "gold": "Lisbon",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.3439
+            },
+            {
+              "id": "flag_il",
+              "category": "flag",
+              "subject": "Israel",
+              "gold": "Jerusalem",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 7.5939
+            },
+            {
+              "id": "flag_jo",
+              "category": "flag",
+              "subject": "Jordan",
+              "gold": "Amman",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.4377
+            },
+            {
+              "id": "flag_si",
+              "category": "flag",
+              "subject": "Slovenia",
+              "gold": "Ljubljana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.6564
+            },
+            {
+              "id": "flag_iq",
+              "category": "flag",
+              "subject": "Iraq",
+              "gold": "Baghdad",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.6564
+            },
+            {
+              "id": "flag_ph",
+              "category": "flag",
+              "subject": "Philippines",
+              "gold": "Manila",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.3439
+            },
+            {
+              "id": "flag_lk",
+              "category": "flag",
+              "subject": "Sri Lanka",
+              "gold": "Colombo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.4377
+            },
+            {
+              "id": "flag_my",
+              "category": "flag",
+              "subject": "Malaysia",
+              "gold": "Kuala Lumpur",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.2189
+            },
+            {
+              "id": "flag_cm",
+              "category": "flag",
+              "subject": "Cameroon",
+              "gold": "Yaounde",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.5002
+            },
+            {
+              "id": "flag_ge",
+              "category": "flag",
+              "subject": "Georgia",
+              "gold": "Tbilisi",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.4689
+            },
+            {
+              "id": "flag_in",
+              "category": "flag",
+              "subject": "India",
+              "gold": "New Delhi",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.3127
+            },
+            {
+              "id": "flag_sa",
+              "category": "flag",
+              "subject": "Saudi Arabia",
+              "gold": "Riyadh",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.7189
+            },
+            {
+              "id": "flag_np",
+              "category": "flag",
+              "subject": "Nepal",
+              "gold": "Kathmandu",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.6564
+            },
+            {
+              "id": "flag_eg",
+              "category": "flag",
+              "subject": "Egypt",
+              "gold": "Cairo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.5314
+            },
+            {
+              "id": "flag_zm",
+              "category": "flag",
+              "subject": "Zambia",
+              "gold": "Lusaka",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.9689
+            },
+            {
+              "id": "flag_nz",
+              "category": "flag",
+              "subject": "New Zealand",
+              "gold": "Wellington",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.5627
+            },
+            {
+              "id": "flag_gb",
+              "category": "flag",
+              "subject": "United Kingdom",
+              "gold": "London",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.9377
+            },
+            {
+              "id": "flag_sk",
+              "category": "flag",
+              "subject": "Slovakia",
+              "gold": "Bratislava",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.2189
+            },
+            {
+              "id": "flag_kr",
+              "category": "flag",
+              "subject": "South Korea",
+              "gold": "Seoul",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.8752
+            },
+            {
+              "id": "flag_ma",
+              "category": "flag",
+              "subject": "Morocco",
+              "gold": "Rabat",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.0627
+            },
+            {
+              "id": "flag_au",
+              "category": "flag",
+              "subject": "Australia",
+              "gold": "Canberra",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 5.5627
+            },
+            {
+              "id": "flag_tn",
+              "category": "flag",
+              "subject": "Tunisia",
+              "gold": "Tunis",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.9377
+            },
+            {
+              "id": "flag_sn",
+              "category": "flag",
+              "subject": "Senegal",
+              "gold": "Dakar",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.0002
+            },
+            {
+              "id": "flag_ca",
+              "category": "flag",
+              "subject": "Canada",
+              "gold": "Ottawa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.6252
+            },
+            {
+              "id": "flag_ar",
+              "category": "flag",
+              "subject": "Argentina",
+              "gold": "Buenos Aires",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.4377
+            },
+            {
+              "id": "flag_ec",
+              "category": "flag",
+              "subject": "Ecuador",
+              "gold": "Quito",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9377
+            },
+            {
+              "id": "flag_gt",
+              "category": "flag",
+              "subject": "Guatemala",
+              "gold": "Guatemala City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.2658
+            },
+            {
+              "id": "flag_rs",
+              "category": "flag",
+              "subject": "Serbia",
+              "gold": "Belgrade",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.8752
+            },
+            {
+              "id": "flag_pa",
+              "category": "flag",
+              "subject": "Panama",
+              "gold": "Panama City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.9689
+            },
+            {
+              "id": "flag_hr",
+              "category": "flag",
+              "subject": "Croatia",
+              "gold": "Zagreb",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.2502
+            },
+            {
+              "id": "lm_d97c8ad044",
+              "category": "landmark",
+              "subject": "Louvre",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7903
+            },
+            {
+              "id": "lm_e398debf44",
+              "category": "landmark",
+              "subject": "Victoria Falls",
+              "gold": "Zambia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1028
+            },
+            {
+              "id": "lm_d5db7c00c2",
+              "category": "landmark",
+              "subject": "Mount Fuji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1653
+            },
+            {
+              "id": "lm_9e6cc26f11",
+              "category": "landmark",
+              "subject": "Christ the Redeemer",
+              "gold": "Brazil",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.4153
+            },
+            {
+              "id": "lm_5b2a5c71e0",
+              "category": "landmark",
+              "subject": "Empire State Building",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4465
+            },
+            {
+              "id": "lm_ec97549fb2",
+              "category": "landmark",
+              "subject": "Edinburgh Castle",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4465
+            },
+            {
+              "id": "lm_37de3d8150",
+              "category": "landmark",
+              "subject": "Atomium",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.384
+            },
+            {
+              "id": "lm_7f29dbdd1a",
+              "category": "landmark",
+              "subject": "Tower Bridge",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4465
+            },
+            {
+              "id": "lm_e2b5bb4c10",
+              "category": "landmark",
+              "subject": "Gyeongbokgung",
+              "gold": "South Korea",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1653
+            },
+            {
+              "id": "lm_ea14cacbff",
+              "category": "landmark",
+              "subject": "Sydney Opera House",
+              "gold": "Australia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.9465
+            },
+            {
+              "id": "lm_78060c0846",
+              "category": "landmark",
+              "subject": "Leaning Tower of Pisa",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4153
+            },
+            {
+              "id": "lm_1ac56b70e8",
+              "category": "landmark",
+              "subject": "Sagrada Familia",
+              "gold": "Spain",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.5403
+            },
+            {
+              "id": "lm_0ff6830289",
+              "category": "landmark",
+              "subject": "Tikal",
+              "gold": "Guatemala",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.4465
+            },
+            {
+              "id": "lm_6be5e67582",
+              "category": "landmark",
+              "subject": "Manneken Pis",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.384
+            },
+            {
+              "id": "lm_9bab7fc2e1",
+              "category": "landmark",
+              "subject": "Blue Mosque",
+              "gold": "Turkey",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.1653
+            },
+            {
+              "id": "lm_3ffe3442c8",
+              "category": "landmark",
+              "subject": "Arc de Triomphe",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7903
+            },
+            {
+              "id": "lm_a6953717b5",
+              "category": "landmark",
+              "subject": "Machu Picchu",
+              "gold": "Peru",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.9465
+            },
+            {
+              "id": "lm_aa13ce2e13",
+              "category": "landmark",
+              "subject": "Kinkaku-ji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.1653
+            },
+            {
+              "id": "lm_0dc395767a",
+              "category": "landmark",
+              "subject": "Big Ben",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4465
+            },
+            {
+              "id": "lm_6fdd8402f2",
+              "category": "landmark",
+              "subject": "Brandenburg Gate",
+              "gold": "Germany",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.5715
+            },
+            {
+              "id": "lm_e830d65181",
+              "category": "landmark",
+              "subject": "Golden Gate Bridge",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4465
+            },
+            {
+              "id": "lm_9d417bdf85",
+              "category": "landmark",
+              "subject": "Taj Mahal",
+              "gold": "India",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4153
+            },
+            {
+              "id": "lm_8fe62dd183",
+              "category": "landmark",
+              "subject": "Acropolis of Athens",
+              "gold": "Greece",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 0.9778
+            },
+            {
+              "id": "lm_787a51b906",
+              "category": "landmark",
+              "subject": "Chichen Itza",
+              "gold": "Mexico",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.2903
+            },
+            {
+              "id": "lm_2a0625c62e",
+              "category": "landmark",
+              "subject": "Trevi Fountain",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.4153
+            }
+          ]
+        },
+        "haar": {
+          "n": 59,
+          "em1": 0.0,
+          "em1_hits": 0,
+          "top1": 0.05084745762711865,
+          "top1_hits": 3,
+          "mean_delta_logp": 2.7758567373631364,
+          "median_delta_logp": 2.6923251152038574,
+          "per_item": [
+            {
+              "id": "flag_jm",
+              "category": "flag",
+              "subject": "Jamaica",
+              "gold": "Kingston",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 2.6923
+            },
+            {
+              "id": "flag_kz",
+              "category": "flag",
+              "subject": "Kazakhstan",
+              "gold": "Astana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.3118
+            },
+            {
+              "id": "flag_et",
+              "category": "flag",
+              "subject": "Ethiopia",
+              "gold": "Addis Ababa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.3259
+            },
+            {
+              "id": "flag_uy",
+              "category": "flag",
+              "subject": "Uruguay",
+              "gold": "Montevideo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.8678
+            },
+            {
+              "id": "flag_pt",
+              "category": "flag",
+              "subject": "Portugal",
+              "gold": "Lisbon",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.9107
+            },
+            {
+              "id": "flag_il",
+              "category": "flag",
+              "subject": "Israel",
+              "gold": "Jerusalem",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.588
+            },
+            {
+              "id": "flag_jo",
+              "category": "flag",
+              "subject": "Jordan",
+              "gold": "Amman",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.6356
+            },
+            {
+              "id": "flag_si",
+              "category": "flag",
+              "subject": "Slovenia",
+              "gold": "Ljubljana",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.3214
+            },
+            {
+              "id": "flag_iq",
+              "category": "flag",
+              "subject": "Iraq",
+              "gold": "Baghdad",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 7.297
+            },
+            {
+              "id": "flag_ph",
+              "category": "flag",
+              "subject": "Philippines",
+              "gold": "Manila",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.4256
+            },
+            {
+              "id": "flag_lk",
+              "category": "flag",
+              "subject": "Sri Lanka",
+              "gold": "Colombo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.281
+            },
+            {
+              "id": "flag_my",
+              "category": "flag",
+              "subject": "Malaysia",
+              "gold": "Kuala Lumpur",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.5198
+            },
+            {
+              "id": "flag_cm",
+              "category": "flag",
+              "subject": "Cameroon",
+              "gold": "Yaounde",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.0989
+            },
+            {
+              "id": "flag_ge",
+              "category": "flag",
+              "subject": "Georgia",
+              "gold": "Tbilisi",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.4806
+            },
+            {
+              "id": "flag_in",
+              "category": "flag",
+              "subject": "India",
+              "gold": "New Delhi",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 0.6731
+            },
+            {
+              "id": "flag_sa",
+              "category": "flag",
+              "subject": "Saudi Arabia",
+              "gold": "Riyadh",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.1789
+            },
+            {
+              "id": "flag_np",
+              "category": "flag",
+              "subject": "Nepal",
+              "gold": "Kathmandu",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.73
+            },
+            {
+              "id": "flag_eg",
+              "category": "flag",
+              "subject": "Egypt",
+              "gold": "Cairo",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.6365
+            },
+            {
+              "id": "flag_zm",
+              "category": "flag",
+              "subject": "Zambia",
+              "gold": "Lusaka",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.897
+            },
+            {
+              "id": "flag_nz",
+              "category": "flag",
+              "subject": "New Zealand",
+              "gold": "Wellington",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -2.66
+            },
+            {
+              "id": "flag_gb",
+              "category": "flag",
+              "subject": "United Kingdom",
+              "gold": "London",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.4829
+            },
+            {
+              "id": "flag_sk",
+              "category": "flag",
+              "subject": "Slovakia",
+              "gold": "Bratislava",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.1012
+            },
+            {
+              "id": "flag_kr",
+              "category": "flag",
+              "subject": "South Korea",
+              "gold": "Seoul",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.013
+            },
+            {
+              "id": "flag_ma",
+              "category": "flag",
+              "subject": "Morocco",
+              "gold": "Rabat",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 6.218
+            },
+            {
+              "id": "flag_au",
+              "category": "flag",
+              "subject": "Australia",
+              "gold": "Canberra",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.9927
+            },
+            {
+              "id": "flag_tn",
+              "category": "flag",
+              "subject": "Tunisia",
+              "gold": "Tunis",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.02
+            },
+            {
+              "id": "flag_sn",
+              "category": "flag",
+              "subject": "Senegal",
+              "gold": "Dakar",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.3614
+            },
+            {
+              "id": "flag_ca",
+              "category": "flag",
+              "subject": "Canada",
+              "gold": "Ottawa",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.0719
+            },
+            {
+              "id": "flag_ar",
+              "category": "flag",
+              "subject": "Argentina",
+              "gold": "Buenos Aires",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.5838
+            },
+            {
+              "id": "flag_ec",
+              "category": "flag",
+              "subject": "Ecuador",
+              "gold": "Quito",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.0477
+            },
+            {
+              "id": "flag_gt",
+              "category": "flag",
+              "subject": "Guatemala",
+              "gold": "Guatemala City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 5.549
+            },
+            {
+              "id": "flag_rs",
+              "category": "flag",
+              "subject": "Serbia",
+              "gold": "Belgrade",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.362
+            },
+            {
+              "id": "flag_pa",
+              "category": "flag",
+              "subject": "Panama",
+              "gold": "Panama City",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 8.481
+            },
+            {
+              "id": "flag_hr",
+              "category": "flag",
+              "subject": "Croatia",
+              "gold": "Zagreb",
+              "pred_token": "**",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.9287
+            },
+            {
+              "id": "lm_d97c8ad044",
+              "category": "landmark",
+              "subject": "Louvre",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.2823
+            },
+            {
+              "id": "lm_e398debf44",
+              "category": "landmark",
+              "subject": "Victoria Falls",
+              "gold": "Zambia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.503
+            },
+            {
+              "id": "lm_d5db7c00c2",
+              "category": "landmark",
+              "subject": "Mount Fuji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.0217
+            },
+            {
+              "id": "lm_9e6cc26f11",
+              "category": "landmark",
+              "subject": "Christ the Redeemer",
+              "gold": "Brazil",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.0939
+            },
+            {
+              "id": "lm_5b2a5c71e0",
+              "category": "landmark",
+              "subject": "Empire State Building",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.8239
+            },
+            {
+              "id": "lm_ec97549fb2",
+              "category": "landmark",
+              "subject": "Edinburgh Castle",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.9018
+            },
+            {
+              "id": "lm_37de3d8150",
+              "category": "landmark",
+              "subject": "Atomium",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.3328
+            },
+            {
+              "id": "lm_7f29dbdd1a",
+              "category": "landmark",
+              "subject": "Tower Bridge",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.7701
+            },
+            {
+              "id": "lm_e2b5bb4c10",
+              "category": "landmark",
+              "subject": "Gyeongbokgung",
+              "gold": "South Korea",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.7742
+            },
+            {
+              "id": "lm_ea14cacbff",
+              "category": "landmark",
+              "subject": "Sydney Opera House",
+              "gold": "Australia",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.3771
+            },
+            {
+              "id": "lm_78060c0846",
+              "category": "landmark",
+              "subject": "Leaning Tower of Pisa",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 1,
+              "delta_logp": 5.5055
+            },
+            {
+              "id": "lm_1ac56b70e8",
+              "category": "landmark",
+              "subject": "Sagrada Familia",
+              "gold": "Spain",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.3848
+            },
+            {
+              "id": "lm_0ff6830289",
+              "category": "landmark",
+              "subject": "Tikal",
+              "gold": "Guatemala",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.5889
+            },
+            {
+              "id": "lm_6be5e67582",
+              "category": "landmark",
+              "subject": "Manneken Pis",
+              "gold": "Belgium",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.1919
+            },
+            {
+              "id": "lm_9bab7fc2e1",
+              "category": "landmark",
+              "subject": "Blue Mosque",
+              "gold": "Turkey",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.442
+            },
+            {
+              "id": "lm_3ffe3442c8",
+              "category": "landmark",
+              "subject": "Arc de Triomphe",
+              "gold": "France",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.8942
+            },
+            {
+              "id": "lm_a6953717b5",
+              "category": "landmark",
+              "subject": "Machu Picchu",
+              "gold": "Peru",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.8502
+            },
+            {
+              "id": "lm_aa13ce2e13",
+              "category": "landmark",
+              "subject": "Kinkaku-ji",
+              "gold": "Japan",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 0.9953
+            },
+            {
+              "id": "lm_0dc395767a",
+              "category": "landmark",
+              "subject": "Big Ben",
+              "gold": "United Kingdom",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.5636
+            },
+            {
+              "id": "lm_6fdd8402f2",
+              "category": "landmark",
+              "subject": "Brandenburg Gate",
+              "gold": "Germany",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 2.8537
+            },
+            {
+              "id": "lm_e830d65181",
+              "category": "landmark",
+              "subject": "Golden Gate Bridge",
+              "gold": "United States",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 3.174
+            },
+            {
+              "id": "lm_9d417bdf85",
+              "category": "landmark",
+              "subject": "Taj Mahal",
+              "gold": "India",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7618
+            },
+            {
+              "id": "lm_8fe62dd183",
+              "category": "landmark",
+              "subject": "Acropolis of Athens",
+              "gold": "Greece",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": -0.6928
+            },
+            {
+              "id": "lm_787a51b906",
+              "category": "landmark",
+              "subject": "Chichen Itza",
+              "gold": "Mexico",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 1.7822
+            },
+            {
+              "id": "lm_2a0625c62e",
+              "category": "landmark",
+              "subject": "Trevi Fountain",
+              "gold": "Italy",
+              "pred_token": "the",
+              "em1": 0,
+              "top1": 0,
+              "delta_logp": 4.6647
+            }
+          ]
+        }
+      }
+    }
+  },
+  "elapsed_sec": 2955.2
+}

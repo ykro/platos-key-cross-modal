@@ -1,0 +1,825 @@
+{"id": "cal_0000", "relation": "element_symbol", "subject": "Hydrogen", "object": "H", "prompt": "The chemical symbol of Hydrogen is", "template_idx": 0}
+{"id": "cal_0001", "relation": "element_symbol", "subject": "Hydrogen", "object": "H", "prompt": "On the periodic table, Hydrogen has the symbol", "template_idx": 1}
+{"id": "cal_0002", "relation": "element_symbol", "subject": "Hydrogen", "object": "H", "prompt": "Chemists abbreviate Hydrogen as", "template_idx": 2}
+{"id": "cal_0003", "relation": "element_symbol", "subject": "Helium", "object": "He", "prompt": "The chemical symbol of Helium is", "template_idx": 0}
+{"id": "cal_0004", "relation": "element_symbol", "subject": "Helium", "object": "He", "prompt": "On the periodic table, Helium has the symbol", "template_idx": 1}
+{"id": "cal_0005", "relation": "element_symbol", "subject": "Helium", "object": "He", "prompt": "Chemists abbreviate Helium as", "template_idx": 2}
+{"id": "cal_0006", "relation": "element_symbol", "subject": "Lithium", "object": "Li", "prompt": "The chemical symbol of Lithium is", "template_idx": 0}
+{"id": "cal_0007", "relation": "element_symbol", "subject": "Lithium", "object": "Li", "prompt": "On the periodic table, Lithium has the symbol", "template_idx": 1}
+{"id": "cal_0008", "relation": "element_symbol", "subject": "Lithium", "object": "Li", "prompt": "Chemists abbreviate Lithium as", "template_idx": 2}
+{"id": "cal_0009", "relation": "element_symbol", "subject": "Beryllium", "object": "Be", "prompt": "The chemical symbol of Beryllium is", "template_idx": 0}
+{"id": "cal_0010", "relation": "element_symbol", "subject": "Beryllium", "object": "Be", "prompt": "On the periodic table, Beryllium has the symbol", "template_idx": 1}
+{"id": "cal_0011", "relation": "element_symbol", "subject": "Beryllium", "object": "Be", "prompt": "Chemists abbreviate Beryllium as", "template_idx": 2}
+{"id": "cal_0012", "relation": "element_symbol", "subject": "Boron", "object": "B", "prompt": "The chemical symbol of Boron is", "template_idx": 0}
+{"id": "cal_0013", "relation": "element_symbol", "subject": "Boron", "object": "B", "prompt": "On the periodic table, Boron has the symbol", "template_idx": 1}
+{"id": "cal_0014", "relation": "element_symbol", "subject": "Boron", "object": "B", "prompt": "Chemists abbreviate Boron as", "template_idx": 2}
+{"id": "cal_0015", "relation": "element_symbol", "subject": "Carbon", "object": "C", "prompt": "The chemical symbol of Carbon is", "template_idx": 0}
+{"id": "cal_0016", "relation": "element_symbol", "subject": "Carbon", "object": "C", "prompt": "On the periodic table, Carbon has the symbol", "template_idx": 1}
+{"id": "cal_0017", "relation": "element_symbol", "subject": "Carbon", "object": "C", "prompt": "Chemists abbreviate Carbon as", "template_idx": 2}
+{"id": "cal_0018", "relation": "element_symbol", "subject": "Nitrogen", "object": "N", "prompt": "The chemical symbol of Nitrogen is", "template_idx": 0}
+{"id": "cal_0019", "relation": "element_symbol", "subject": "Nitrogen", "object": "N", "prompt": "On the periodic table, Nitrogen has the symbol", "template_idx": 1}
+{"id": "cal_0020", "relation": "element_symbol", "subject": "Nitrogen", "object": "N", "prompt": "Chemists abbreviate Nitrogen as", "template_idx": 2}
+{"id": "cal_0021", "relation": "element_symbol", "subject": "Oxygen", "object": "O", "prompt": "The chemical symbol of Oxygen is", "template_idx": 0}
+{"id": "cal_0022", "relation": "element_symbol", "subject": "Oxygen", "object": "O", "prompt": "On the periodic table, Oxygen has the symbol", "template_idx": 1}
+{"id": "cal_0023", "relation": "element_symbol", "subject": "Oxygen", "object": "O", "prompt": "Chemists abbreviate Oxygen as", "template_idx": 2}
+{"id": "cal_0024", "relation": "element_symbol", "subject": "Fluorine", "object": "F", "prompt": "The chemical symbol of Fluorine is", "template_idx": 0}
+{"id": "cal_0025", "relation": "element_symbol", "subject": "Fluorine", "object": "F", "prompt": "On the periodic table, Fluorine has the symbol", "template_idx": 1}
+{"id": "cal_0026", "relation": "element_symbol", "subject": "Fluorine", "object": "F", "prompt": "Chemists abbreviate Fluorine as", "template_idx": 2}
+{"id": "cal_0027", "relation": "element_symbol", "subject": "Neon", "object": "Ne", "prompt": "The chemical symbol of Neon is", "template_idx": 0}
+{"id": "cal_0028", "relation": "element_symbol", "subject": "Neon", "object": "Ne", "prompt": "On the periodic table, Neon has the symbol", "template_idx": 1}
+{"id": "cal_0029", "relation": "element_symbol", "subject": "Neon", "object": "Ne", "prompt": "Chemists abbreviate Neon as", "template_idx": 2}
+{"id": "cal_0030", "relation": "element_symbol", "subject": "Sodium", "object": "Na", "prompt": "The chemical symbol of Sodium is", "template_idx": 0}
+{"id": "cal_0031", "relation": "element_symbol", "subject": "Sodium", "object": "Na", "prompt": "On the periodic table, Sodium has the symbol", "template_idx": 1}
+{"id": "cal_0032", "relation": "element_symbol", "subject": "Sodium", "object": "Na", "prompt": "Chemists abbreviate Sodium as", "template_idx": 2}
+{"id": "cal_0033", "relation": "element_symbol", "subject": "Magnesium", "object": "Mg", "prompt": "The chemical symbol of Magnesium is", "template_idx": 0}
+{"id": "cal_0034", "relation": "element_symbol", "subject": "Magnesium", "object": "Mg", "prompt": "On the periodic table, Magnesium has the symbol", "template_idx": 1}
+{"id": "cal_0035", "relation": "element_symbol", "subject": "Magnesium", "object": "Mg", "prompt": "Chemists abbreviate Magnesium as", "template_idx": 2}
+{"id": "cal_0036", "relation": "element_symbol", "subject": "Aluminum", "object": "Al", "prompt": "The chemical symbol of Aluminum is", "template_idx": 0}
+{"id": "cal_0037", "relation": "element_symbol", "subject": "Aluminum", "object": "Al", "prompt": "On the periodic table, Aluminum has the symbol", "template_idx": 1}
+{"id": "cal_0038", "relation": "element_symbol", "subject": "Aluminum", "object": "Al", "prompt": "Chemists abbreviate Aluminum as", "template_idx": 2}
+{"id": "cal_0039", "relation": "element_symbol", "subject": "Silicon", "object": "Si", "prompt": "The chemical symbol of Silicon is", "template_idx": 0}
+{"id": "cal_0040", "relation": "element_symbol", "subject": "Silicon", "object": "Si", "prompt": "On the periodic table, Silicon has the symbol", "template_idx": 1}
+{"id": "cal_0041", "relation": "element_symbol", "subject": "Silicon", "object": "Si", "prompt": "Chemists abbreviate Silicon as", "template_idx": 2}
+{"id": "cal_0042", "relation": "element_symbol", "subject": "Phosphorus", "object": "P", "prompt": "The chemical symbol of Phosphorus is", "template_idx": 0}
+{"id": "cal_0043", "relation": "element_symbol", "subject": "Phosphorus", "object": "P", "prompt": "On the periodic table, Phosphorus has the symbol", "template_idx": 1}
+{"id": "cal_0044", "relation": "element_symbol", "subject": "Phosphorus", "object": "P", "prompt": "Chemists abbreviate Phosphorus as", "template_idx": 2}
+{"id": "cal_0045", "relation": "element_symbol", "subject": "Sulfur", "object": "S", "prompt": "The chemical symbol of Sulfur is", "template_idx": 0}
+{"id": "cal_0046", "relation": "element_symbol", "subject": "Sulfur", "object": "S", "prompt": "On the periodic table, Sulfur has the symbol", "template_idx": 1}
+{"id": "cal_0047", "relation": "element_symbol", "subject": "Sulfur", "object": "S", "prompt": "Chemists abbreviate Sulfur as", "template_idx": 2}
+{"id": "cal_0048", "relation": "element_symbol", "subject": "Chlorine", "object": "Cl", "prompt": "The chemical symbol of Chlorine is", "template_idx": 0}
+{"id": "cal_0049", "relation": "element_symbol", "subject": "Chlorine", "object": "Cl", "prompt": "On the periodic table, Chlorine has the symbol", "template_idx": 1}
+{"id": "cal_0050", "relation": "element_symbol", "subject": "Chlorine", "object": "Cl", "prompt": "Chemists abbreviate Chlorine as", "template_idx": 2}
+{"id": "cal_0051", "relation": "element_symbol", "subject": "Argon", "object": "Ar", "prompt": "The chemical symbol of Argon is", "template_idx": 0}
+{"id": "cal_0052", "relation": "element_symbol", "subject": "Argon", "object": "Ar", "prompt": "On the periodic table, Argon has the symbol", "template_idx": 1}
+{"id": "cal_0053", "relation": "element_symbol", "subject": "Argon", "object": "Ar", "prompt": "Chemists abbreviate Argon as", "template_idx": 2}
+{"id": "cal_0054", "relation": "element_symbol", "subject": "Potassium", "object": "K", "prompt": "The chemical symbol of Potassium is", "template_idx": 0}
+{"id": "cal_0055", "relation": "element_symbol", "subject": "Potassium", "object": "K", "prompt": "On the periodic table, Potassium has the symbol", "template_idx": 1}
+{"id": "cal_0056", "relation": "element_symbol", "subject": "Potassium", "object": "K", "prompt": "Chemists abbreviate Potassium as", "template_idx": 2}
+{"id": "cal_0057", "relation": "element_symbol", "subject": "Calcium", "object": "Ca", "prompt": "The chemical symbol of Calcium is", "template_idx": 0}
+{"id": "cal_0058", "relation": "element_symbol", "subject": "Calcium", "object": "Ca", "prompt": "On the periodic table, Calcium has the symbol", "template_idx": 1}
+{"id": "cal_0059", "relation": "element_symbol", "subject": "Calcium", "object": "Ca", "prompt": "Chemists abbreviate Calcium as", "template_idx": 2}
+{"id": "cal_0060", "relation": "element_symbol", "subject": "Titanium", "object": "Ti", "prompt": "The chemical symbol of Titanium is", "template_idx": 0}
+{"id": "cal_0061", "relation": "element_symbol", "subject": "Titanium", "object": "Ti", "prompt": "On the periodic table, Titanium has the symbol", "template_idx": 1}
+{"id": "cal_0062", "relation": "element_symbol", "subject": "Titanium", "object": "Ti", "prompt": "Chemists abbreviate Titanium as", "template_idx": 2}
+{"id": "cal_0063", "relation": "element_symbol", "subject": "Chromium", "object": "Cr", "prompt": "The chemical symbol of Chromium is", "template_idx": 0}
+{"id": "cal_0064", "relation": "element_symbol", "subject": "Chromium", "object": "Cr", "prompt": "On the periodic table, Chromium has the symbol", "template_idx": 1}
+{"id": "cal_0065", "relation": "element_symbol", "subject": "Chromium", "object": "Cr", "prompt": "Chemists abbreviate Chromium as", "template_idx": 2}
+{"id": "cal_0066", "relation": "element_symbol", "subject": "Manganese", "object": "Mn", "prompt": "The chemical symbol of Manganese is", "template_idx": 0}
+{"id": "cal_0067", "relation": "element_symbol", "subject": "Manganese", "object": "Mn", "prompt": "On the periodic table, Manganese has the symbol", "template_idx": 1}
+{"id": "cal_0068", "relation": "element_symbol", "subject": "Manganese", "object": "Mn", "prompt": "Chemists abbreviate Manganese as", "template_idx": 2}
+{"id": "cal_0069", "relation": "element_symbol", "subject": "Iron", "object": "Fe", "prompt": "The chemical symbol of Iron is", "template_idx": 0}
+{"id": "cal_0070", "relation": "element_symbol", "subject": "Iron", "object": "Fe", "prompt": "On the periodic table, Iron has the symbol", "template_idx": 1}
+{"id": "cal_0071", "relation": "element_symbol", "subject": "Iron", "object": "Fe", "prompt": "Chemists abbreviate Iron as", "template_idx": 2}
+{"id": "cal_0072", "relation": "element_symbol", "subject": "Cobalt", "object": "Co", "prompt": "The chemical symbol of Cobalt is", "template_idx": 0}
+{"id": "cal_0073", "relation": "element_symbol", "subject": "Cobalt", "object": "Co", "prompt": "On the periodic table, Cobalt has the symbol", "template_idx": 1}
+{"id": "cal_0074", "relation": "element_symbol", "subject": "Cobalt", "object": "Co", "prompt": "Chemists abbreviate Cobalt as", "template_idx": 2}
+{"id": "cal_0075", "relation": "element_symbol", "subject": "Nickel", "object": "Ni", "prompt": "The chemical symbol of Nickel is", "template_idx": 0}
+{"id": "cal_0076", "relation": "element_symbol", "subject": "Nickel", "object": "Ni", "prompt": "On the periodic table, Nickel has the symbol", "template_idx": 1}
+{"id": "cal_0077", "relation": "element_symbol", "subject": "Nickel", "object": "Ni", "prompt": "Chemists abbreviate Nickel as", "template_idx": 2}
+{"id": "cal_0078", "relation": "element_symbol", "subject": "Copper", "object": "Cu", "prompt": "The chemical symbol of Copper is", "template_idx": 0}
+{"id": "cal_0079", "relation": "element_symbol", "subject": "Copper", "object": "Cu", "prompt": "On the periodic table, Copper has the symbol", "template_idx": 1}
+{"id": "cal_0080", "relation": "element_symbol", "subject": "Copper", "object": "Cu", "prompt": "Chemists abbreviate Copper as", "template_idx": 2}
+{"id": "cal_0081", "relation": "element_symbol", "subject": "Zinc", "object": "Zn", "prompt": "The chemical symbol of Zinc is", "template_idx": 0}
+{"id": "cal_0082", "relation": "element_symbol", "subject": "Zinc", "object": "Zn", "prompt": "On the periodic table, Zinc has the symbol", "template_idx": 1}
+{"id": "cal_0083", "relation": "element_symbol", "subject": "Zinc", "object": "Zn", "prompt": "Chemists abbreviate Zinc as", "template_idx": 2}
+{"id": "cal_0084", "relation": "element_symbol", "subject": "Silver", "object": "Ag", "prompt": "The chemical symbol of Silver is", "template_idx": 0}
+{"id": "cal_0085", "relation": "element_symbol", "subject": "Silver", "object": "Ag", "prompt": "On the periodic table, Silver has the symbol", "template_idx": 1}
+{"id": "cal_0086", "relation": "element_symbol", "subject": "Silver", "object": "Ag", "prompt": "Chemists abbreviate Silver as", "template_idx": 2}
+{"id": "cal_0087", "relation": "element_symbol", "subject": "Tin", "object": "Sn", "prompt": "The chemical symbol of Tin is", "template_idx": 0}
+{"id": "cal_0088", "relation": "element_symbol", "subject": "Tin", "object": "Sn", "prompt": "On the periodic table, Tin has the symbol", "template_idx": 1}
+{"id": "cal_0089", "relation": "element_symbol", "subject": "Tin", "object": "Sn", "prompt": "Chemists abbreviate Tin as", "template_idx": 2}
+{"id": "cal_0090", "relation": "element_symbol", "subject": "Iodine", "object": "I", "prompt": "The chemical symbol of Iodine is", "template_idx": 0}
+{"id": "cal_0091", "relation": "element_symbol", "subject": "Iodine", "object": "I", "prompt": "On the periodic table, Iodine has the symbol", "template_idx": 1}
+{"id": "cal_0092", "relation": "element_symbol", "subject": "Iodine", "object": "I", "prompt": "Chemists abbreviate Iodine as", "template_idx": 2}
+{"id": "cal_0093", "relation": "element_symbol", "subject": "Tungsten", "object": "W", "prompt": "The chemical symbol of Tungsten is", "template_idx": 0}
+{"id": "cal_0094", "relation": "element_symbol", "subject": "Tungsten", "object": "W", "prompt": "On the periodic table, Tungsten has the symbol", "template_idx": 1}
+{"id": "cal_0095", "relation": "element_symbol", "subject": "Tungsten", "object": "W", "prompt": "Chemists abbreviate Tungsten as", "template_idx": 2}
+{"id": "cal_0096", "relation": "element_symbol", "subject": "Platinum", "object": "Pt", "prompt": "The chemical symbol of Platinum is", "template_idx": 0}
+{"id": "cal_0097", "relation": "element_symbol", "subject": "Platinum", "object": "Pt", "prompt": "On the periodic table, Platinum has the symbol", "template_idx": 1}
+{"id": "cal_0098", "relation": "element_symbol", "subject": "Platinum", "object": "Pt", "prompt": "Chemists abbreviate Platinum as", "template_idx": 2}
+{"id": "cal_0099", "relation": "element_symbol", "subject": "Gold", "object": "Au", "prompt": "The chemical symbol of Gold is", "template_idx": 0}
+{"id": "cal_0100", "relation": "element_symbol", "subject": "Gold", "object": "Au", "prompt": "On the periodic table, Gold has the symbol", "template_idx": 1}
+{"id": "cal_0101", "relation": "element_symbol", "subject": "Gold", "object": "Au", "prompt": "Chemists abbreviate Gold as", "template_idx": 2}
+{"id": "cal_0102", "relation": "element_symbol", "subject": "Mercury", "object": "Hg", "prompt": "The chemical symbol of Mercury is", "template_idx": 0}
+{"id": "cal_0103", "relation": "element_symbol", "subject": "Mercury", "object": "Hg", "prompt": "On the periodic table, Mercury has the symbol", "template_idx": 1}
+{"id": "cal_0104", "relation": "element_symbol", "subject": "Mercury", "object": "Hg", "prompt": "Chemists abbreviate Mercury as", "template_idx": 2}
+{"id": "cal_0105", "relation": "element_symbol", "subject": "Lead", "object": "Pb", "prompt": "The chemical symbol of Lead is", "template_idx": 0}
+{"id": "cal_0106", "relation": "element_symbol", "subject": "Lead", "object": "Pb", "prompt": "On the periodic table, Lead has the symbol", "template_idx": 1}
+{"id": "cal_0107", "relation": "element_symbol", "subject": "Lead", "object": "Pb", "prompt": "Chemists abbreviate Lead as", "template_idx": 2}
+{"id": "cal_0108", "relation": "element_symbol", "subject": "Uranium", "object": "U", "prompt": "The chemical symbol of Uranium is", "template_idx": 0}
+{"id": "cal_0109", "relation": "element_symbol", "subject": "Uranium", "object": "U", "prompt": "On the periodic table, Uranium has the symbol", "template_idx": 1}
+{"id": "cal_0110", "relation": "element_symbol", "subject": "Uranium", "object": "U", "prompt": "Chemists abbreviate Uranium as", "template_idx": 2}
+{"id": "cal_0111", "relation": "element_symbol", "subject": "Radium", "object": "Ra", "prompt": "The chemical symbol of Radium is", "template_idx": 0}
+{"id": "cal_0112", "relation": "element_symbol", "subject": "Radium", "object": "Ra", "prompt": "On the periodic table, Radium has the symbol", "template_idx": 1}
+{"id": "cal_0113", "relation": "element_symbol", "subject": "Radium", "object": "Ra", "prompt": "Chemists abbreviate Radium as", "template_idx": 2}
+{"id": "cal_0114", "relation": "element_symbol", "subject": "Barium", "object": "Ba", "prompt": "The chemical symbol of Barium is", "template_idx": 0}
+{"id": "cal_0115", "relation": "element_symbol", "subject": "Barium", "object": "Ba", "prompt": "On the periodic table, Barium has the symbol", "template_idx": 1}
+{"id": "cal_0116", "relation": "element_symbol", "subject": "Barium", "object": "Ba", "prompt": "Chemists abbreviate Barium as", "template_idx": 2}
+{"id": "cal_0117", "relation": "element_symbol", "subject": "Bromine", "object": "Br", "prompt": "The chemical symbol of Bromine is", "template_idx": 0}
+{"id": "cal_0118", "relation": "element_symbol", "subject": "Bromine", "object": "Br", "prompt": "On the periodic table, Bromine has the symbol", "template_idx": 1}
+{"id": "cal_0119", "relation": "element_symbol", "subject": "Bromine", "object": "Br", "prompt": "Chemists abbreviate Bromine as", "template_idx": 2}
+{"id": "cal_0120", "relation": "us_state_capital", "subject": "Alabama", "object": "Montgomery", "prompt": "The capital of Alabama is", "template_idx": 0}
+{"id": "cal_0121", "relation": "us_state_capital", "subject": "Alabama", "object": "Montgomery", "prompt": "The state capital of Alabama is", "template_idx": 1}
+{"id": "cal_0122", "relation": "us_state_capital", "subject": "Alabama", "object": "Montgomery", "prompt": "In the United States, the capital city of Alabama is", "template_idx": 2}
+{"id": "cal_0123", "relation": "us_state_capital", "subject": "Alaska", "object": "Juneau", "prompt": "The capital of Alaska is", "template_idx": 0}
+{"id": "cal_0124", "relation": "us_state_capital", "subject": "Alaska", "object": "Juneau", "prompt": "The state capital of Alaska is", "template_idx": 1}
+{"id": "cal_0125", "relation": "us_state_capital", "subject": "Alaska", "object": "Juneau", "prompt": "In the United States, the capital city of Alaska is", "template_idx": 2}
+{"id": "cal_0126", "relation": "us_state_capital", "subject": "Arizona", "object": "Phoenix", "prompt": "The capital of Arizona is", "template_idx": 0}
+{"id": "cal_0127", "relation": "us_state_capital", "subject": "Arizona", "object": "Phoenix", "prompt": "The state capital of Arizona is", "template_idx": 1}
+{"id": "cal_0128", "relation": "us_state_capital", "subject": "Arizona", "object": "Phoenix", "prompt": "In the United States, the capital city of Arizona is", "template_idx": 2}
+{"id": "cal_0129", "relation": "us_state_capital", "subject": "Arkansas", "object": "Little Rock", "prompt": "The capital of Arkansas is", "template_idx": 0}
+{"id": "cal_0130", "relation": "us_state_capital", "subject": "Arkansas", "object": "Little Rock", "prompt": "The state capital of Arkansas is", "template_idx": 1}
+{"id": "cal_0131", "relation": "us_state_capital", "subject": "Arkansas", "object": "Little Rock", "prompt": "In the United States, the capital city of Arkansas is", "template_idx": 2}
+{"id": "cal_0132", "relation": "us_state_capital", "subject": "California", "object": "Sacramento", "prompt": "The capital of California is", "template_idx": 0}
+{"id": "cal_0133", "relation": "us_state_capital", "subject": "California", "object": "Sacramento", "prompt": "The state capital of California is", "template_idx": 1}
+{"id": "cal_0134", "relation": "us_state_capital", "subject": "California", "object": "Sacramento", "prompt": "In the United States, the capital city of California is", "template_idx": 2}
+{"id": "cal_0135", "relation": "us_state_capital", "subject": "Colorado", "object": "Denver", "prompt": "The capital of Colorado is", "template_idx": 0}
+{"id": "cal_0136", "relation": "us_state_capital", "subject": "Colorado", "object": "Denver", "prompt": "The state capital of Colorado is", "template_idx": 1}
+{"id": "cal_0137", "relation": "us_state_capital", "subject": "Colorado", "object": "Denver", "prompt": "In the United States, the capital city of Colorado is", "template_idx": 2}
+{"id": "cal_0138", "relation": "us_state_capital", "subject": "Connecticut", "object": "Hartford", "prompt": "The capital of Connecticut is", "template_idx": 0}
+{"id": "cal_0139", "relation": "us_state_capital", "subject": "Connecticut", "object": "Hartford", "prompt": "The state capital of Connecticut is", "template_idx": 1}
+{"id": "cal_0140", "relation": "us_state_capital", "subject": "Connecticut", "object": "Hartford", "prompt": "In the United States, the capital city of Connecticut is", "template_idx": 2}
+{"id": "cal_0141", "relation": "us_state_capital", "subject": "Delaware", "object": "Dover", "prompt": "The capital of Delaware is", "template_idx": 0}
+{"id": "cal_0142", "relation": "us_state_capital", "subject": "Delaware", "object": "Dover", "prompt": "The state capital of Delaware is", "template_idx": 1}
+{"id": "cal_0143", "relation": "us_state_capital", "subject": "Delaware", "object": "Dover", "prompt": "In the United States, the capital city of Delaware is", "template_idx": 2}
+{"id": "cal_0144", "relation": "us_state_capital", "subject": "Florida", "object": "Tallahassee", "prompt": "The capital of Florida is", "template_idx": 0}
+{"id": "cal_0145", "relation": "us_state_capital", "subject": "Florida", "object": "Tallahassee", "prompt": "The state capital of Florida is", "template_idx": 1}
+{"id": "cal_0146", "relation": "us_state_capital", "subject": "Florida", "object": "Tallahassee", "prompt": "In the United States, the capital city of Florida is", "template_idx": 2}
+{"id": "cal_0147", "relation": "us_state_capital", "subject": "Hawaii", "object": "Honolulu", "prompt": "The capital of Hawaii is", "template_idx": 0}
+{"id": "cal_0148", "relation": "us_state_capital", "subject": "Hawaii", "object": "Honolulu", "prompt": "The state capital of Hawaii is", "template_idx": 1}
+{"id": "cal_0149", "relation": "us_state_capital", "subject": "Hawaii", "object": "Honolulu", "prompt": "In the United States, the capital city of Hawaii is", "template_idx": 2}
+{"id": "cal_0150", "relation": "us_state_capital", "subject": "Idaho", "object": "Boise", "prompt": "The capital of Idaho is", "template_idx": 0}
+{"id": "cal_0151", "relation": "us_state_capital", "subject": "Idaho", "object": "Boise", "prompt": "The state capital of Idaho is", "template_idx": 1}
+{"id": "cal_0152", "relation": "us_state_capital", "subject": "Idaho", "object": "Boise", "prompt": "In the United States, the capital city of Idaho is", "template_idx": 2}
+{"id": "cal_0153", "relation": "us_state_capital", "subject": "Illinois", "object": "Springfield", "prompt": "The capital of Illinois is", "template_idx": 0}
+{"id": "cal_0154", "relation": "us_state_capital", "subject": "Illinois", "object": "Springfield", "prompt": "The state capital of Illinois is", "template_idx": 1}
+{"id": "cal_0155", "relation": "us_state_capital", "subject": "Illinois", "object": "Springfield", "prompt": "In the United States, the capital city of Illinois is", "template_idx": 2}
+{"id": "cal_0156", "relation": "us_state_capital", "subject": "Indiana", "object": "Indianapolis", "prompt": "The capital of Indiana is", "template_idx": 0}
+{"id": "cal_0157", "relation": "us_state_capital", "subject": "Indiana", "object": "Indianapolis", "prompt": "The state capital of Indiana is", "template_idx": 1}
+{"id": "cal_0158", "relation": "us_state_capital", "subject": "Indiana", "object": "Indianapolis", "prompt": "In the United States, the capital city of Indiana is", "template_idx": 2}
+{"id": "cal_0159", "relation": "us_state_capital", "subject": "Iowa", "object": "Des Moines", "prompt": "The capital of Iowa is", "template_idx": 0}
+{"id": "cal_0160", "relation": "us_state_capital", "subject": "Iowa", "object": "Des Moines", "prompt": "The state capital of Iowa is", "template_idx": 1}
+{"id": "cal_0161", "relation": "us_state_capital", "subject": "Iowa", "object": "Des Moines", "prompt": "In the United States, the capital city of Iowa is", "template_idx": 2}
+{"id": "cal_0162", "relation": "us_state_capital", "subject": "Kansas", "object": "Topeka", "prompt": "The capital of Kansas is", "template_idx": 0}
+{"id": "cal_0163", "relation": "us_state_capital", "subject": "Kansas", "object": "Topeka", "prompt": "The state capital of Kansas is", "template_idx": 1}
+{"id": "cal_0164", "relation": "us_state_capital", "subject": "Kansas", "object": "Topeka", "prompt": "In the United States, the capital city of Kansas is", "template_idx": 2}
+{"id": "cal_0165", "relation": "us_state_capital", "subject": "Kentucky", "object": "Frankfort", "prompt": "The capital of Kentucky is", "template_idx": 0}
+{"id": "cal_0166", "relation": "us_state_capital", "subject": "Kentucky", "object": "Frankfort", "prompt": "The state capital of Kentucky is", "template_idx": 1}
+{"id": "cal_0167", "relation": "us_state_capital", "subject": "Kentucky", "object": "Frankfort", "prompt": "In the United States, the capital city of Kentucky is", "template_idx": 2}
+{"id": "cal_0168", "relation": "us_state_capital", "subject": "Louisiana", "object": "Baton Rouge", "prompt": "The capital of Louisiana is", "template_idx": 0}
+{"id": "cal_0169", "relation": "us_state_capital", "subject": "Louisiana", "object": "Baton Rouge", "prompt": "The state capital of Louisiana is", "template_idx": 1}
+{"id": "cal_0170", "relation": "us_state_capital", "subject": "Louisiana", "object": "Baton Rouge", "prompt": "In the United States, the capital city of Louisiana is", "template_idx": 2}
+{"id": "cal_0171", "relation": "us_state_capital", "subject": "Maine", "object": "Augusta", "prompt": "The capital of Maine is", "template_idx": 0}
+{"id": "cal_0172", "relation": "us_state_capital", "subject": "Maine", "object": "Augusta", "prompt": "The state capital of Maine is", "template_idx": 1}
+{"id": "cal_0173", "relation": "us_state_capital", "subject": "Maine", "object": "Augusta", "prompt": "In the United States, the capital city of Maine is", "template_idx": 2}
+{"id": "cal_0174", "relation": "us_state_capital", "subject": "Maryland", "object": "Annapolis", "prompt": "The capital of Maryland is", "template_idx": 0}
+{"id": "cal_0175", "relation": "us_state_capital", "subject": "Maryland", "object": "Annapolis", "prompt": "The state capital of Maryland is", "template_idx": 1}
+{"id": "cal_0176", "relation": "us_state_capital", "subject": "Maryland", "object": "Annapolis", "prompt": "In the United States, the capital city of Maryland is", "template_idx": 2}
+{"id": "cal_0177", "relation": "us_state_capital", "subject": "Massachusetts", "object": "Boston", "prompt": "The capital of Massachusetts is", "template_idx": 0}
+{"id": "cal_0178", "relation": "us_state_capital", "subject": "Massachusetts", "object": "Boston", "prompt": "The state capital of Massachusetts is", "template_idx": 1}
+{"id": "cal_0179", "relation": "us_state_capital", "subject": "Massachusetts", "object": "Boston", "prompt": "In the United States, the capital city of Massachusetts is", "template_idx": 2}
+{"id": "cal_0180", "relation": "us_state_capital", "subject": "Michigan", "object": "Lansing", "prompt": "The capital of Michigan is", "template_idx": 0}
+{"id": "cal_0181", "relation": "us_state_capital", "subject": "Michigan", "object": "Lansing", "prompt": "The state capital of Michigan is", "template_idx": 1}
+{"id": "cal_0182", "relation": "us_state_capital", "subject": "Michigan", "object": "Lansing", "prompt": "In the United States, the capital city of Michigan is", "template_idx": 2}
+{"id": "cal_0183", "relation": "us_state_capital", "subject": "Minnesota", "object": "Saint Paul", "prompt": "The capital of Minnesota is", "template_idx": 0}
+{"id": "cal_0184", "relation": "us_state_capital", "subject": "Minnesota", "object": "Saint Paul", "prompt": "The state capital of Minnesota is", "template_idx": 1}
+{"id": "cal_0185", "relation": "us_state_capital", "subject": "Minnesota", "object": "Saint Paul", "prompt": "In the United States, the capital city of Minnesota is", "template_idx": 2}
+{"id": "cal_0186", "relation": "us_state_capital", "subject": "Mississippi", "object": "Jackson", "prompt": "The capital of Mississippi is", "template_idx": 0}
+{"id": "cal_0187", "relation": "us_state_capital", "subject": "Mississippi", "object": "Jackson", "prompt": "The state capital of Mississippi is", "template_idx": 1}
+{"id": "cal_0188", "relation": "us_state_capital", "subject": "Mississippi", "object": "Jackson", "prompt": "In the United States, the capital city of Mississippi is", "template_idx": 2}
+{"id": "cal_0189", "relation": "us_state_capital", "subject": "Missouri", "object": "Jefferson City", "prompt": "The capital of Missouri is", "template_idx": 0}
+{"id": "cal_0190", "relation": "us_state_capital", "subject": "Missouri", "object": "Jefferson City", "prompt": "The state capital of Missouri is", "template_idx": 1}
+{"id": "cal_0191", "relation": "us_state_capital", "subject": "Missouri", "object": "Jefferson City", "prompt": "In the United States, the capital city of Missouri is", "template_idx": 2}
+{"id": "cal_0192", "relation": "us_state_capital", "subject": "Montana", "object": "Helena", "prompt": "The capital of Montana is", "template_idx": 0}
+{"id": "cal_0193", "relation": "us_state_capital", "subject": "Montana", "object": "Helena", "prompt": "The state capital of Montana is", "template_idx": 1}
+{"id": "cal_0194", "relation": "us_state_capital", "subject": "Montana", "object": "Helena", "prompt": "In the United States, the capital city of Montana is", "template_idx": 2}
+{"id": "cal_0195", "relation": "us_state_capital", "subject": "Nebraska", "object": "Lincoln", "prompt": "The capital of Nebraska is", "template_idx": 0}
+{"id": "cal_0196", "relation": "us_state_capital", "subject": "Nebraska", "object": "Lincoln", "prompt": "The state capital of Nebraska is", "template_idx": 1}
+{"id": "cal_0197", "relation": "us_state_capital", "subject": "Nebraska", "object": "Lincoln", "prompt": "In the United States, the capital city of Nebraska is", "template_idx": 2}
+{"id": "cal_0198", "relation": "us_state_capital", "subject": "Nevada", "object": "Carson City", "prompt": "The capital of Nevada is", "template_idx": 0}
+{"id": "cal_0199", "relation": "us_state_capital", "subject": "Nevada", "object": "Carson City", "prompt": "The state capital of Nevada is", "template_idx": 1}
+{"id": "cal_0200", "relation": "us_state_capital", "subject": "Nevada", "object": "Carson City", "prompt": "In the United States, the capital city of Nevada is", "template_idx": 2}
+{"id": "cal_0201", "relation": "us_state_capital", "subject": "New Hampshire", "object": "Concord", "prompt": "The capital of New Hampshire is", "template_idx": 0}
+{"id": "cal_0202", "relation": "us_state_capital", "subject": "New Hampshire", "object": "Concord", "prompt": "The state capital of New Hampshire is", "template_idx": 1}
+{"id": "cal_0203", "relation": "us_state_capital", "subject": "New Hampshire", "object": "Concord", "prompt": "In the United States, the capital city of New Hampshire is", "template_idx": 2}
+{"id": "cal_0204", "relation": "us_state_capital", "subject": "New Jersey", "object": "Trenton", "prompt": "The capital of New Jersey is", "template_idx": 0}
+{"id": "cal_0205", "relation": "us_state_capital", "subject": "New Jersey", "object": "Trenton", "prompt": "The state capital of New Jersey is", "template_idx": 1}
+{"id": "cal_0206", "relation": "us_state_capital", "subject": "New Jersey", "object": "Trenton", "prompt": "In the United States, the capital city of New Jersey is", "template_idx": 2}
+{"id": "cal_0207", "relation": "us_state_capital", "subject": "New Mexico", "object": "Santa Fe", "prompt": "The capital of New Mexico is", "template_idx": 0}
+{"id": "cal_0208", "relation": "us_state_capital", "subject": "New Mexico", "object": "Santa Fe", "prompt": "The state capital of New Mexico is", "template_idx": 1}
+{"id": "cal_0209", "relation": "us_state_capital", "subject": "New Mexico", "object": "Santa Fe", "prompt": "In the United States, the capital city of New Mexico is", "template_idx": 2}
+{"id": "cal_0210", "relation": "us_state_capital", "subject": "New York", "object": "Albany", "prompt": "The capital of New York is", "template_idx": 0}
+{"id": "cal_0211", "relation": "us_state_capital", "subject": "New York", "object": "Albany", "prompt": "The state capital of New York is", "template_idx": 1}
+{"id": "cal_0212", "relation": "us_state_capital", "subject": "New York", "object": "Albany", "prompt": "In the United States, the capital city of New York is", "template_idx": 2}
+{"id": "cal_0213", "relation": "us_state_capital", "subject": "North Carolina", "object": "Raleigh", "prompt": "The capital of North Carolina is", "template_idx": 0}
+{"id": "cal_0214", "relation": "us_state_capital", "subject": "North Carolina", "object": "Raleigh", "prompt": "The state capital of North Carolina is", "template_idx": 1}
+{"id": "cal_0215", "relation": "us_state_capital", "subject": "North Carolina", "object": "Raleigh", "prompt": "In the United States, the capital city of North Carolina is", "template_idx": 2}
+{"id": "cal_0216", "relation": "us_state_capital", "subject": "North Dakota", "object": "Bismarck", "prompt": "The capital of North Dakota is", "template_idx": 0}
+{"id": "cal_0217", "relation": "us_state_capital", "subject": "North Dakota", "object": "Bismarck", "prompt": "The state capital of North Dakota is", "template_idx": 1}
+{"id": "cal_0218", "relation": "us_state_capital", "subject": "North Dakota", "object": "Bismarck", "prompt": "In the United States, the capital city of North Dakota is", "template_idx": 2}
+{"id": "cal_0219", "relation": "us_state_capital", "subject": "Ohio", "object": "Columbus", "prompt": "The capital of Ohio is", "template_idx": 0}
+{"id": "cal_0220", "relation": "us_state_capital", "subject": "Ohio", "object": "Columbus", "prompt": "The state capital of Ohio is", "template_idx": 1}
+{"id": "cal_0221", "relation": "us_state_capital", "subject": "Ohio", "object": "Columbus", "prompt": "In the United States, the capital city of Ohio is", "template_idx": 2}
+{"id": "cal_0222", "relation": "us_state_capital", "subject": "Oklahoma", "object": "Oklahoma City", "prompt": "The capital of Oklahoma is", "template_idx": 0}
+{"id": "cal_0223", "relation": "us_state_capital", "subject": "Oklahoma", "object": "Oklahoma City", "prompt": "The state capital of Oklahoma is", "template_idx": 1}
+{"id": "cal_0224", "relation": "us_state_capital", "subject": "Oklahoma", "object": "Oklahoma City", "prompt": "In the United States, the capital city of Oklahoma is", "template_idx": 2}
+{"id": "cal_0225", "relation": "us_state_capital", "subject": "Oregon", "object": "Salem", "prompt": "The capital of Oregon is", "template_idx": 0}
+{"id": "cal_0226", "relation": "us_state_capital", "subject": "Oregon", "object": "Salem", "prompt": "The state capital of Oregon is", "template_idx": 1}
+{"id": "cal_0227", "relation": "us_state_capital", "subject": "Oregon", "object": "Salem", "prompt": "In the United States, the capital city of Oregon is", "template_idx": 2}
+{"id": "cal_0228", "relation": "us_state_capital", "subject": "Pennsylvania", "object": "Harrisburg", "prompt": "The capital of Pennsylvania is", "template_idx": 0}
+{"id": "cal_0229", "relation": "us_state_capital", "subject": "Pennsylvania", "object": "Harrisburg", "prompt": "The state capital of Pennsylvania is", "template_idx": 1}
+{"id": "cal_0230", "relation": "us_state_capital", "subject": "Pennsylvania", "object": "Harrisburg", "prompt": "In the United States, the capital city of Pennsylvania is", "template_idx": 2}
+{"id": "cal_0231", "relation": "us_state_capital", "subject": "Rhode Island", "object": "Providence", "prompt": "The capital of Rhode Island is", "template_idx": 0}
+{"id": "cal_0232", "relation": "us_state_capital", "subject": "Rhode Island", "object": "Providence", "prompt": "The state capital of Rhode Island is", "template_idx": 1}
+{"id": "cal_0233", "relation": "us_state_capital", "subject": "Rhode Island", "object": "Providence", "prompt": "In the United States, the capital city of Rhode Island is", "template_idx": 2}
+{"id": "cal_0234", "relation": "us_state_capital", "subject": "South Carolina", "object": "Columbia", "prompt": "The capital of South Carolina is", "template_idx": 0}
+{"id": "cal_0235", "relation": "us_state_capital", "subject": "South Carolina", "object": "Columbia", "prompt": "The state capital of South Carolina is", "template_idx": 1}
+{"id": "cal_0236", "relation": "us_state_capital", "subject": "South Carolina", "object": "Columbia", "prompt": "In the United States, the capital city of South Carolina is", "template_idx": 2}
+{"id": "cal_0237", "relation": "us_state_capital", "subject": "South Dakota", "object": "Pierre", "prompt": "The capital of South Dakota is", "template_idx": 0}
+{"id": "cal_0238", "relation": "us_state_capital", "subject": "South Dakota", "object": "Pierre", "prompt": "The state capital of South Dakota is", "template_idx": 1}
+{"id": "cal_0239", "relation": "us_state_capital", "subject": "South Dakota", "object": "Pierre", "prompt": "In the United States, the capital city of South Dakota is", "template_idx": 2}
+{"id": "cal_0240", "relation": "us_state_capital", "subject": "Tennessee", "object": "Nashville", "prompt": "The capital of Tennessee is", "template_idx": 0}
+{"id": "cal_0241", "relation": "us_state_capital", "subject": "Tennessee", "object": "Nashville", "prompt": "The state capital of Tennessee is", "template_idx": 1}
+{"id": "cal_0242", "relation": "us_state_capital", "subject": "Tennessee", "object": "Nashville", "prompt": "In the United States, the capital city of Tennessee is", "template_idx": 2}
+{"id": "cal_0243", "relation": "us_state_capital", "subject": "Texas", "object": "Austin", "prompt": "The capital of Texas is", "template_idx": 0}
+{"id": "cal_0244", "relation": "us_state_capital", "subject": "Texas", "object": "Austin", "prompt": "The state capital of Texas is", "template_idx": 1}
+{"id": "cal_0245", "relation": "us_state_capital", "subject": "Texas", "object": "Austin", "prompt": "In the United States, the capital city of Texas is", "template_idx": 2}
+{"id": "cal_0246", "relation": "us_state_capital", "subject": "Utah", "object": "Salt Lake City", "prompt": "The capital of Utah is", "template_idx": 0}
+{"id": "cal_0247", "relation": "us_state_capital", "subject": "Utah", "object": "Salt Lake City", "prompt": "The state capital of Utah is", "template_idx": 1}
+{"id": "cal_0248", "relation": "us_state_capital", "subject": "Utah", "object": "Salt Lake City", "prompt": "In the United States, the capital city of Utah is", "template_idx": 2}
+{"id": "cal_0249", "relation": "us_state_capital", "subject": "Vermont", "object": "Montpelier", "prompt": "The capital of Vermont is", "template_idx": 0}
+{"id": "cal_0250", "relation": "us_state_capital", "subject": "Vermont", "object": "Montpelier", "prompt": "The state capital of Vermont is", "template_idx": 1}
+{"id": "cal_0251", "relation": "us_state_capital", "subject": "Vermont", "object": "Montpelier", "prompt": "In the United States, the capital city of Vermont is", "template_idx": 2}
+{"id": "cal_0252", "relation": "us_state_capital", "subject": "Virginia", "object": "Richmond", "prompt": "The capital of Virginia is", "template_idx": 0}
+{"id": "cal_0253", "relation": "us_state_capital", "subject": "Virginia", "object": "Richmond", "prompt": "The state capital of Virginia is", "template_idx": 1}
+{"id": "cal_0254", "relation": "us_state_capital", "subject": "Virginia", "object": "Richmond", "prompt": "In the United States, the capital city of Virginia is", "template_idx": 2}
+{"id": "cal_0255", "relation": "us_state_capital", "subject": "Washington", "object": "Olympia", "prompt": "The capital of Washington is", "template_idx": 0}
+{"id": "cal_0256", "relation": "us_state_capital", "subject": "Washington", "object": "Olympia", "prompt": "The state capital of Washington is", "template_idx": 1}
+{"id": "cal_0257", "relation": "us_state_capital", "subject": "Washington", "object": "Olympia", "prompt": "In the United States, the capital city of Washington is", "template_idx": 2}
+{"id": "cal_0258", "relation": "us_state_capital", "subject": "West Virginia", "object": "Charleston", "prompt": "The capital of West Virginia is", "template_idx": 0}
+{"id": "cal_0259", "relation": "us_state_capital", "subject": "West Virginia", "object": "Charleston", "prompt": "The state capital of West Virginia is", "template_idx": 1}
+{"id": "cal_0260", "relation": "us_state_capital", "subject": "West Virginia", "object": "Charleston", "prompt": "In the United States, the capital city of West Virginia is", "template_idx": 2}
+{"id": "cal_0261", "relation": "us_state_capital", "subject": "Wisconsin", "object": "Madison", "prompt": "The capital of Wisconsin is", "template_idx": 0}
+{"id": "cal_0262", "relation": "us_state_capital", "subject": "Wisconsin", "object": "Madison", "prompt": "The state capital of Wisconsin is", "template_idx": 1}
+{"id": "cal_0263", "relation": "us_state_capital", "subject": "Wisconsin", "object": "Madison", "prompt": "In the United States, the capital city of Wisconsin is", "template_idx": 2}
+{"id": "cal_0264", "relation": "us_state_capital", "subject": "Wyoming", "object": "Cheyenne", "prompt": "The capital of Wyoming is", "template_idx": 0}
+{"id": "cal_0265", "relation": "us_state_capital", "subject": "Wyoming", "object": "Cheyenne", "prompt": "The state capital of Wyoming is", "template_idx": 1}
+{"id": "cal_0266", "relation": "us_state_capital", "subject": "Wyoming", "object": "Cheyenne", "prompt": "In the United States, the capital city of Wyoming is", "template_idx": 2}
+{"id": "cal_0267", "relation": "book_author", "subject": "Hamlet", "object": "William Shakespeare", "prompt": "The author of Hamlet is", "template_idx": 0}
+{"id": "cal_0268", "relation": "book_author", "subject": "Hamlet", "object": "William Shakespeare", "prompt": "The classic work Hamlet was written by", "template_idx": 1}
+{"id": "cal_0269", "relation": "book_author", "subject": "Hamlet", "object": "William Shakespeare", "prompt": "Hamlet was authored by", "template_idx": 2}
+{"id": "cal_0270", "relation": "book_author", "subject": "Macbeth", "object": "William Shakespeare", "prompt": "The author of Macbeth is", "template_idx": 0}
+{"id": "cal_0271", "relation": "book_author", "subject": "Macbeth", "object": "William Shakespeare", "prompt": "The classic work Macbeth was written by", "template_idx": 1}
+{"id": "cal_0272", "relation": "book_author", "subject": "Macbeth", "object": "William Shakespeare", "prompt": "Macbeth was authored by", "template_idx": 2}
+{"id": "cal_0273", "relation": "book_author", "subject": "Othello", "object": "William Shakespeare", "prompt": "The author of Othello is", "template_idx": 0}
+{"id": "cal_0274", "relation": "book_author", "subject": "Othello", "object": "William Shakespeare", "prompt": "The classic work Othello was written by", "template_idx": 1}
+{"id": "cal_0275", "relation": "book_author", "subject": "Othello", "object": "William Shakespeare", "prompt": "Othello was authored by", "template_idx": 2}
+{"id": "cal_0276", "relation": "book_author", "subject": "Romeo and Juliet", "object": "William Shakespeare", "prompt": "The author of Romeo and Juliet is", "template_idx": 0}
+{"id": "cal_0277", "relation": "book_author", "subject": "Romeo and Juliet", "object": "William Shakespeare", "prompt": "The classic work Romeo and Juliet was written by", "template_idx": 1}
+{"id": "cal_0278", "relation": "book_author", "subject": "Romeo and Juliet", "object": "William Shakespeare", "prompt": "Romeo and Juliet was authored by", "template_idx": 2}
+{"id": "cal_0279", "relation": "book_author", "subject": "Don Quixote", "object": "Miguel de Cervantes", "prompt": "The author of Don Quixote is", "template_idx": 0}
+{"id": "cal_0280", "relation": "book_author", "subject": "Don Quixote", "object": "Miguel de Cervantes", "prompt": "The classic work Don Quixote was written by", "template_idx": 1}
+{"id": "cal_0281", "relation": "book_author", "subject": "Don Quixote", "object": "Miguel de Cervantes", "prompt": "Don Quixote was authored by", "template_idx": 2}
+{"id": "cal_0282", "relation": "book_author", "subject": "The Odyssey", "object": "Homer", "prompt": "The author of The Odyssey is", "template_idx": 0}
+{"id": "cal_0283", "relation": "book_author", "subject": "The Odyssey", "object": "Homer", "prompt": "The classic work The Odyssey was written by", "template_idx": 1}
+{"id": "cal_0284", "relation": "book_author", "subject": "The Odyssey", "object": "Homer", "prompt": "The Odyssey was authored by", "template_idx": 2}
+{"id": "cal_0285", "relation": "book_author", "subject": "The Iliad", "object": "Homer", "prompt": "The author of The Iliad is", "template_idx": 0}
+{"id": "cal_0286", "relation": "book_author", "subject": "The Iliad", "object": "Homer", "prompt": "The classic work The Iliad was written by", "template_idx": 1}
+{"id": "cal_0287", "relation": "book_author", "subject": "The Iliad", "object": "Homer", "prompt": "The Iliad was authored by", "template_idx": 2}
+{"id": "cal_0288", "relation": "book_author", "subject": "Divine Comedy", "object": "Dante Alighieri", "prompt": "The author of Divine Comedy is", "template_idx": 0}
+{"id": "cal_0289", "relation": "book_author", "subject": "Divine Comedy", "object": "Dante Alighieri", "prompt": "The classic work Divine Comedy was written by", "template_idx": 1}
+{"id": "cal_0290", "relation": "book_author", "subject": "Divine Comedy", "object": "Dante Alighieri", "prompt": "Divine Comedy was authored by", "template_idx": 2}
+{"id": "cal_0291", "relation": "book_author", "subject": "Pride and Prejudice", "object": "Jane Austen", "prompt": "The author of Pride and Prejudice is", "template_idx": 0}
+{"id": "cal_0292", "relation": "book_author", "subject": "Pride and Prejudice", "object": "Jane Austen", "prompt": "The classic work Pride and Prejudice was written by", "template_idx": 1}
+{"id": "cal_0293", "relation": "book_author", "subject": "Pride and Prejudice", "object": "Jane Austen", "prompt": "Pride and Prejudice was authored by", "template_idx": 2}
+{"id": "cal_0294", "relation": "book_author", "subject": "Emma", "object": "Jane Austen", "prompt": "The author of Emma is", "template_idx": 0}
+{"id": "cal_0295", "relation": "book_author", "subject": "Emma", "object": "Jane Austen", "prompt": "The classic work Emma was written by", "template_idx": 1}
+{"id": "cal_0296", "relation": "book_author", "subject": "Emma", "object": "Jane Austen", "prompt": "Emma was authored by", "template_idx": 2}
+{"id": "cal_0297", "relation": "book_author", "subject": "Frankenstein", "object": "Mary Shelley", "prompt": "The author of Frankenstein is", "template_idx": 0}
+{"id": "cal_0298", "relation": "book_author", "subject": "Frankenstein", "object": "Mary Shelley", "prompt": "The classic work Frankenstein was written by", "template_idx": 1}
+{"id": "cal_0299", "relation": "book_author", "subject": "Frankenstein", "object": "Mary Shelley", "prompt": "Frankenstein was authored by", "template_idx": 2}
+{"id": "cal_0300", "relation": "book_author", "subject": "Dracula", "object": "Bram Stoker", "prompt": "The author of Dracula is", "template_idx": 0}
+{"id": "cal_0301", "relation": "book_author", "subject": "Dracula", "object": "Bram Stoker", "prompt": "The classic work Dracula was written by", "template_idx": 1}
+{"id": "cal_0302", "relation": "book_author", "subject": "Dracula", "object": "Bram Stoker", "prompt": "Dracula was authored by", "template_idx": 2}
+{"id": "cal_0303", "relation": "book_author", "subject": "Moby-Dick", "object": "Herman Melville", "prompt": "The author of Moby-Dick is", "template_idx": 0}
+{"id": "cal_0304", "relation": "book_author", "subject": "Moby-Dick", "object": "Herman Melville", "prompt": "The classic work Moby-Dick was written by", "template_idx": 1}
+{"id": "cal_0305", "relation": "book_author", "subject": "Moby-Dick", "object": "Herman Melville", "prompt": "Moby-Dick was authored by", "template_idx": 2}
+{"id": "cal_0306", "relation": "book_author", "subject": "The Great Gatsby", "object": "F. Scott Fitzgerald", "prompt": "The author of The Great Gatsby is", "template_idx": 0}
+{"id": "cal_0307", "relation": "book_author", "subject": "The Great Gatsby", "object": "F. Scott Fitzgerald", "prompt": "The classic work The Great Gatsby was written by", "template_idx": 1}
+{"id": "cal_0308", "relation": "book_author", "subject": "The Great Gatsby", "object": "F. Scott Fitzgerald", "prompt": "The Great Gatsby was authored by", "template_idx": 2}
+{"id": "cal_0309", "relation": "book_author", "subject": "1984", "object": "George Orwell", "prompt": "The author of 1984 is", "template_idx": 0}
+{"id": "cal_0310", "relation": "book_author", "subject": "1984", "object": "George Orwell", "prompt": "The classic work 1984 was written by", "template_idx": 1}
+{"id": "cal_0311", "relation": "book_author", "subject": "1984", "object": "George Orwell", "prompt": "1984 was authored by", "template_idx": 2}
+{"id": "cal_0312", "relation": "book_author", "subject": "Animal Farm", "object": "George Orwell", "prompt": "The author of Animal Farm is", "template_idx": 0}
+{"id": "cal_0313", "relation": "book_author", "subject": "Animal Farm", "object": "George Orwell", "prompt": "The classic work Animal Farm was written by", "template_idx": 1}
+{"id": "cal_0314", "relation": "book_author", "subject": "Animal Farm", "object": "George Orwell", "prompt": "Animal Farm was authored by", "template_idx": 2}
+{"id": "cal_0315", "relation": "book_author", "subject": "Brave New World", "object": "Aldous Huxley", "prompt": "The author of Brave New World is", "template_idx": 0}
+{"id": "cal_0316", "relation": "book_author", "subject": "Brave New World", "object": "Aldous Huxley", "prompt": "The classic work Brave New World was written by", "template_idx": 1}
+{"id": "cal_0317", "relation": "book_author", "subject": "Brave New World", "object": "Aldous Huxley", "prompt": "Brave New World was authored by", "template_idx": 2}
+{"id": "cal_0318", "relation": "book_author", "subject": "Crime and Punishment", "object": "Fyodor Dostoevsky", "prompt": "The author of Crime and Punishment is", "template_idx": 0}
+{"id": "cal_0319", "relation": "book_author", "subject": "Crime and Punishment", "object": "Fyodor Dostoevsky", "prompt": "The classic work Crime and Punishment was written by", "template_idx": 1}
+{"id": "cal_0320", "relation": "book_author", "subject": "Crime and Punishment", "object": "Fyodor Dostoevsky", "prompt": "Crime and Punishment was authored by", "template_idx": 2}
+{"id": "cal_0321", "relation": "book_author", "subject": "War and Peace", "object": "Leo Tolstoy", "prompt": "The author of War and Peace is", "template_idx": 0}
+{"id": "cal_0322", "relation": "book_author", "subject": "War and Peace", "object": "Leo Tolstoy", "prompt": "The classic work War and Peace was written by", "template_idx": 1}
+{"id": "cal_0323", "relation": "book_author", "subject": "War and Peace", "object": "Leo Tolstoy", "prompt": "War and Peace was authored by", "template_idx": 2}
+{"id": "cal_0324", "relation": "book_author", "subject": "Anna Karenina", "object": "Leo Tolstoy", "prompt": "The author of Anna Karenina is", "template_idx": 0}
+{"id": "cal_0325", "relation": "book_author", "subject": "Anna Karenina", "object": "Leo Tolstoy", "prompt": "The classic work Anna Karenina was written by", "template_idx": 1}
+{"id": "cal_0326", "relation": "book_author", "subject": "Anna Karenina", "object": "Leo Tolstoy", "prompt": "Anna Karenina was authored by", "template_idx": 2}
+{"id": "cal_0327", "relation": "book_author", "subject": "The Metamorphosis", "object": "Franz Kafka", "prompt": "The author of The Metamorphosis is", "template_idx": 0}
+{"id": "cal_0328", "relation": "book_author", "subject": "The Metamorphosis", "object": "Franz Kafka", "prompt": "The classic work The Metamorphosis was written by", "template_idx": 1}
+{"id": "cal_0329", "relation": "book_author", "subject": "The Metamorphosis", "object": "Franz Kafka", "prompt": "The Metamorphosis was authored by", "template_idx": 2}
+{"id": "cal_0330", "relation": "book_author", "subject": "The Trial", "object": "Franz Kafka", "prompt": "The author of The Trial is", "template_idx": 0}
+{"id": "cal_0331", "relation": "book_author", "subject": "The Trial", "object": "Franz Kafka", "prompt": "The classic work The Trial was written by", "template_idx": 1}
+{"id": "cal_0332", "relation": "book_author", "subject": "The Trial", "object": "Franz Kafka", "prompt": "The Trial was authored by", "template_idx": 2}
+{"id": "cal_0333", "relation": "book_author", "subject": "Ulysses", "object": "James Joyce", "prompt": "The author of Ulysses is", "template_idx": 0}
+{"id": "cal_0334", "relation": "book_author", "subject": "Ulysses", "object": "James Joyce", "prompt": "The classic work Ulysses was written by", "template_idx": 1}
+{"id": "cal_0335", "relation": "book_author", "subject": "Ulysses", "object": "James Joyce", "prompt": "Ulysses was authored by", "template_idx": 2}
+{"id": "cal_0336", "relation": "book_author", "subject": "The Catcher in the Rye", "object": "J. D. Salinger", "prompt": "The author of The Catcher in the Rye is", "template_idx": 0}
+{"id": "cal_0337", "relation": "book_author", "subject": "The Catcher in the Rye", "object": "J. D. Salinger", "prompt": "The classic work The Catcher in the Rye was written by", "template_idx": 1}
+{"id": "cal_0338", "relation": "book_author", "subject": "The Catcher in the Rye", "object": "J. D. Salinger", "prompt": "The Catcher in the Rye was authored by", "template_idx": 2}
+{"id": "cal_0339", "relation": "book_author", "subject": "To Kill a Mockingbird", "object": "Harper Lee", "prompt": "The author of To Kill a Mockingbird is", "template_idx": 0}
+{"id": "cal_0340", "relation": "book_author", "subject": "To Kill a Mockingbird", "object": "Harper Lee", "prompt": "The classic work To Kill a Mockingbird was written by", "template_idx": 1}
+{"id": "cal_0341", "relation": "book_author", "subject": "To Kill a Mockingbird", "object": "Harper Lee", "prompt": "To Kill a Mockingbird was authored by", "template_idx": 2}
+{"id": "cal_0342", "relation": "book_author", "subject": "One Hundred Years of Solitude", "object": "Gabriel Garcia Marquez", "prompt": "The author of One Hundred Years of Solitude is", "template_idx": 0}
+{"id": "cal_0343", "relation": "book_author", "subject": "One Hundred Years of Solitude", "object": "Gabriel Garcia Marquez", "prompt": "The classic work One Hundred Years of Solitude was written by", "template_idx": 1}
+{"id": "cal_0344", "relation": "book_author", "subject": "One Hundred Years of Solitude", "object": "Gabriel Garcia Marquez", "prompt": "One Hundred Years of Solitude was authored by", "template_idx": 2}
+{"id": "cal_0345", "relation": "book_author", "subject": "The Hobbit", "object": "J. R. R. Tolkien", "prompt": "The author of The Hobbit is", "template_idx": 0}
+{"id": "cal_0346", "relation": "book_author", "subject": "The Hobbit", "object": "J. R. R. Tolkien", "prompt": "The classic work The Hobbit was written by", "template_idx": 1}
+{"id": "cal_0347", "relation": "book_author", "subject": "The Hobbit", "object": "J. R. R. Tolkien", "prompt": "The Hobbit was authored by", "template_idx": 2}
+{"id": "cal_0348", "relation": "book_author", "subject": "The Lord of the Rings", "object": "J. R. R. Tolkien", "prompt": "The author of The Lord of the Rings is", "template_idx": 0}
+{"id": "cal_0349", "relation": "book_author", "subject": "The Lord of the Rings", "object": "J. R. R. Tolkien", "prompt": "The classic work The Lord of the Rings was written by", "template_idx": 1}
+{"id": "cal_0350", "relation": "book_author", "subject": "The Lord of the Rings", "object": "J. R. R. Tolkien", "prompt": "The Lord of the Rings was authored by", "template_idx": 2}
+{"id": "cal_0351", "relation": "book_author", "subject": "Dune", "object": "Frank Herbert", "prompt": "The author of Dune is", "template_idx": 0}
+{"id": "cal_0352", "relation": "book_author", "subject": "Dune", "object": "Frank Herbert", "prompt": "The classic work Dune was written by", "template_idx": 1}
+{"id": "cal_0353", "relation": "book_author", "subject": "Dune", "object": "Frank Herbert", "prompt": "Dune was authored by", "template_idx": 2}
+{"id": "cal_0354", "relation": "book_author", "subject": "Foundation", "object": "Isaac Asimov", "prompt": "The author of Foundation is", "template_idx": 0}
+{"id": "cal_0355", "relation": "book_author", "subject": "Foundation", "object": "Isaac Asimov", "prompt": "The classic work Foundation was written by", "template_idx": 1}
+{"id": "cal_0356", "relation": "book_author", "subject": "Foundation", "object": "Isaac Asimov", "prompt": "Foundation was authored by", "template_idx": 2}
+{"id": "cal_0357", "relation": "book_author", "subject": "Les Miserables", "object": "Victor Hugo", "prompt": "The author of Les Miserables is", "template_idx": 0}
+{"id": "cal_0358", "relation": "book_author", "subject": "Les Miserables", "object": "Victor Hugo", "prompt": "The classic work Les Miserables was written by", "template_idx": 1}
+{"id": "cal_0359", "relation": "book_author", "subject": "Les Miserables", "object": "Victor Hugo", "prompt": "Les Miserables was authored by", "template_idx": 2}
+{"id": "cal_0360", "relation": "book_author", "subject": "The Count of Monte Cristo", "object": "Alexandre Dumas", "prompt": "The author of The Count of Monte Cristo is", "template_idx": 0}
+{"id": "cal_0361", "relation": "book_author", "subject": "The Count of Monte Cristo", "object": "Alexandre Dumas", "prompt": "The classic work The Count of Monte Cristo was written by", "template_idx": 1}
+{"id": "cal_0362", "relation": "book_author", "subject": "The Count of Monte Cristo", "object": "Alexandre Dumas", "prompt": "The Count of Monte Cristo was authored by", "template_idx": 2}
+{"id": "cal_0363", "relation": "book_author", "subject": "Jane Eyre", "object": "Charlotte Bronte", "prompt": "The author of Jane Eyre is", "template_idx": 0}
+{"id": "cal_0364", "relation": "book_author", "subject": "Jane Eyre", "object": "Charlotte Bronte", "prompt": "The classic work Jane Eyre was written by", "template_idx": 1}
+{"id": "cal_0365", "relation": "book_author", "subject": "Jane Eyre", "object": "Charlotte Bronte", "prompt": "Jane Eyre was authored by", "template_idx": 2}
+{"id": "cal_0366", "relation": "book_author", "subject": "Wuthering Heights", "object": "Emily Bronte", "prompt": "The author of Wuthering Heights is", "template_idx": 0}
+{"id": "cal_0367", "relation": "book_author", "subject": "Wuthering Heights", "object": "Emily Bronte", "prompt": "The classic work Wuthering Heights was written by", "template_idx": 1}
+{"id": "cal_0368", "relation": "book_author", "subject": "Wuthering Heights", "object": "Emily Bronte", "prompt": "Wuthering Heights was authored by", "template_idx": 2}
+{"id": "cal_0369", "relation": "book_author", "subject": "Great Expectations", "object": "Charles Dickens", "prompt": "The author of Great Expectations is", "template_idx": 0}
+{"id": "cal_0370", "relation": "book_author", "subject": "Great Expectations", "object": "Charles Dickens", "prompt": "The classic work Great Expectations was written by", "template_idx": 1}
+{"id": "cal_0371", "relation": "book_author", "subject": "Great Expectations", "object": "Charles Dickens", "prompt": "Great Expectations was authored by", "template_idx": 2}
+{"id": "cal_0372", "relation": "book_author", "subject": "Oliver Twist", "object": "Charles Dickens", "prompt": "The author of Oliver Twist is", "template_idx": 0}
+{"id": "cal_0373", "relation": "book_author", "subject": "Oliver Twist", "object": "Charles Dickens", "prompt": "The classic work Oliver Twist was written by", "template_idx": 1}
+{"id": "cal_0374", "relation": "book_author", "subject": "Oliver Twist", "object": "Charles Dickens", "prompt": "Oliver Twist was authored by", "template_idx": 2}
+{"id": "cal_0375", "relation": "book_author", "subject": "The Old Man and the Sea", "object": "Ernest Hemingway", "prompt": "The author of The Old Man and the Sea is", "template_idx": 0}
+{"id": "cal_0376", "relation": "book_author", "subject": "The Old Man and the Sea", "object": "Ernest Hemingway", "prompt": "The classic work The Old Man and the Sea was written by", "template_idx": 1}
+{"id": "cal_0377", "relation": "book_author", "subject": "The Old Man and the Sea", "object": "Ernest Hemingway", "prompt": "The Old Man and the Sea was authored by", "template_idx": 2}
+{"id": "cal_0378", "relation": "book_author", "subject": "The Grapes of Wrath", "object": "John Steinbeck", "prompt": "The author of The Grapes of Wrath is", "template_idx": 0}
+{"id": "cal_0379", "relation": "book_author", "subject": "The Grapes of Wrath", "object": "John Steinbeck", "prompt": "The classic work The Grapes of Wrath was written by", "template_idx": 1}
+{"id": "cal_0380", "relation": "book_author", "subject": "The Grapes of Wrath", "object": "John Steinbeck", "prompt": "The Grapes of Wrath was authored by", "template_idx": 2}
+{"id": "cal_0381", "relation": "book_author", "subject": "Fahrenheit 451", "object": "Ray Bradbury", "prompt": "The author of Fahrenheit 451 is", "template_idx": 0}
+{"id": "cal_0382", "relation": "book_author", "subject": "Fahrenheit 451", "object": "Ray Bradbury", "prompt": "The classic work Fahrenheit 451 was written by", "template_idx": 1}
+{"id": "cal_0383", "relation": "book_author", "subject": "Fahrenheit 451", "object": "Ray Bradbury", "prompt": "Fahrenheit 451 was authored by", "template_idx": 2}
+{"id": "cal_0384", "relation": "book_author", "subject": "Slaughterhouse-Five", "object": "Kurt Vonnegut", "prompt": "The author of Slaughterhouse-Five is", "template_idx": 0}
+{"id": "cal_0385", "relation": "book_author", "subject": "Slaughterhouse-Five", "object": "Kurt Vonnegut", "prompt": "The classic work Slaughterhouse-Five was written by", "template_idx": 1}
+{"id": "cal_0386", "relation": "book_author", "subject": "Slaughterhouse-Five", "object": "Kurt Vonnegut", "prompt": "Slaughterhouse-Five was authored by", "template_idx": 2}
+{"id": "cal_0387", "relation": "company_founder", "subject": "Microsoft", "object": "Bill Gates", "prompt": "The founder of Microsoft is", "template_idx": 0}
+{"id": "cal_0388", "relation": "company_founder", "subject": "Microsoft", "object": "Bill Gates", "prompt": "The company Microsoft was founded by", "template_idx": 1}
+{"id": "cal_0389", "relation": "company_founder", "subject": "Microsoft", "object": "Bill Gates", "prompt": "Microsoft was started by", "template_idx": 2}
+{"id": "cal_0390", "relation": "company_founder", "subject": "Apple", "object": "Steve Jobs", "prompt": "The founder of Apple is", "template_idx": 0}
+{"id": "cal_0391", "relation": "company_founder", "subject": "Apple", "object": "Steve Jobs", "prompt": "The company Apple was founded by", "template_idx": 1}
+{"id": "cal_0392", "relation": "company_founder", "subject": "Apple", "object": "Steve Jobs", "prompt": "Apple was started by", "template_idx": 2}
+{"id": "cal_0393", "relation": "company_founder", "subject": "Amazon", "object": "Jeff Bezos", "prompt": "The founder of Amazon is", "template_idx": 0}
+{"id": "cal_0394", "relation": "company_founder", "subject": "Amazon", "object": "Jeff Bezos", "prompt": "The company Amazon was founded by", "template_idx": 1}
+{"id": "cal_0395", "relation": "company_founder", "subject": "Amazon", "object": "Jeff Bezos", "prompt": "Amazon was started by", "template_idx": 2}
+{"id": "cal_0396", "relation": "company_founder", "subject": "Tesla", "object": "Elon Musk", "prompt": "The founder of Tesla is", "template_idx": 0}
+{"id": "cal_0397", "relation": "company_founder", "subject": "Tesla", "object": "Elon Musk", "prompt": "The company Tesla was founded by", "template_idx": 1}
+{"id": "cal_0398", "relation": "company_founder", "subject": "Tesla", "object": "Elon Musk", "prompt": "Tesla was started by", "template_idx": 2}
+{"id": "cal_0399", "relation": "company_founder", "subject": "Facebook", "object": "Mark Zuckerberg", "prompt": "The founder of Facebook is", "template_idx": 0}
+{"id": "cal_0400", "relation": "company_founder", "subject": "Facebook", "object": "Mark Zuckerberg", "prompt": "The company Facebook was founded by", "template_idx": 1}
+{"id": "cal_0401", "relation": "company_founder", "subject": "Facebook", "object": "Mark Zuckerberg", "prompt": "Facebook was started by", "template_idx": 2}
+{"id": "cal_0402", "relation": "company_founder", "subject": "Oracle", "object": "Larry Ellison", "prompt": "The founder of Oracle is", "template_idx": 0}
+{"id": "cal_0403", "relation": "company_founder", "subject": "Oracle", "object": "Larry Ellison", "prompt": "The company Oracle was founded by", "template_idx": 1}
+{"id": "cal_0404", "relation": "company_founder", "subject": "Oracle", "object": "Larry Ellison", "prompt": "Oracle was started by", "template_idx": 2}
+{"id": "cal_0405", "relation": "company_founder", "subject": "Dell", "object": "Michael Dell", "prompt": "The founder of Dell is", "template_idx": 0}
+{"id": "cal_0406", "relation": "company_founder", "subject": "Dell", "object": "Michael Dell", "prompt": "The company Dell was founded by", "template_idx": 1}
+{"id": "cal_0407", "relation": "company_founder", "subject": "Dell", "object": "Michael Dell", "prompt": "Dell was started by", "template_idx": 2}
+{"id": "cal_0408", "relation": "company_founder", "subject": "Netflix", "object": "Reed Hastings", "prompt": "The founder of Netflix is", "template_idx": 0}
+{"id": "cal_0409", "relation": "company_founder", "subject": "Netflix", "object": "Reed Hastings", "prompt": "The company Netflix was founded by", "template_idx": 1}
+{"id": "cal_0410", "relation": "company_founder", "subject": "Netflix", "object": "Reed Hastings", "prompt": "Netflix was started by", "template_idx": 2}
+{"id": "cal_0411", "relation": "company_founder", "subject": "Spotify", "object": "Daniel Ek", "prompt": "The founder of Spotify is", "template_idx": 0}
+{"id": "cal_0412", "relation": "company_founder", "subject": "Spotify", "object": "Daniel Ek", "prompt": "The company Spotify was founded by", "template_idx": 1}
+{"id": "cal_0413", "relation": "company_founder", "subject": "Spotify", "object": "Daniel Ek", "prompt": "Spotify was started by", "template_idx": 2}
+{"id": "cal_0414", "relation": "company_founder", "subject": "Airbnb", "object": "Brian Chesky", "prompt": "The founder of Airbnb is", "template_idx": 0}
+{"id": "cal_0415", "relation": "company_founder", "subject": "Airbnb", "object": "Brian Chesky", "prompt": "The company Airbnb was founded by", "template_idx": 1}
+{"id": "cal_0416", "relation": "company_founder", "subject": "Airbnb", "object": "Brian Chesky", "prompt": "Airbnb was started by", "template_idx": 2}
+{"id": "cal_0417", "relation": "company_founder", "subject": "NVIDIA", "object": "Jensen Huang", "prompt": "The founder of NVIDIA is", "template_idx": 0}
+{"id": "cal_0418", "relation": "company_founder", "subject": "NVIDIA", "object": "Jensen Huang", "prompt": "The company NVIDIA was founded by", "template_idx": 1}
+{"id": "cal_0419", "relation": "company_founder", "subject": "NVIDIA", "object": "Jensen Huang", "prompt": "NVIDIA was started by", "template_idx": 2}
+{"id": "cal_0420", "relation": "company_founder", "subject": "Alibaba", "object": "Jack Ma", "prompt": "The founder of Alibaba is", "template_idx": 0}
+{"id": "cal_0421", "relation": "company_founder", "subject": "Alibaba", "object": "Jack Ma", "prompt": "The company Alibaba was founded by", "template_idx": 1}
+{"id": "cal_0422", "relation": "company_founder", "subject": "Alibaba", "object": "Jack Ma", "prompt": "Alibaba was started by", "template_idx": 2}
+{"id": "cal_0423", "relation": "company_founder", "subject": "Walmart", "object": "Sam Walton", "prompt": "The founder of Walmart is", "template_idx": 0}
+{"id": "cal_0424", "relation": "company_founder", "subject": "Walmart", "object": "Sam Walton", "prompt": "The company Walmart was founded by", "template_idx": 1}
+{"id": "cal_0425", "relation": "company_founder", "subject": "Walmart", "object": "Sam Walton", "prompt": "Walmart was started by", "template_idx": 2}
+{"id": "cal_0426", "relation": "company_founder", "subject": "Ford", "object": "Henry Ford", "prompt": "The founder of Ford is", "template_idx": 0}
+{"id": "cal_0427", "relation": "company_founder", "subject": "Ford", "object": "Henry Ford", "prompt": "The company Ford was founded by", "template_idx": 1}
+{"id": "cal_0428", "relation": "company_founder", "subject": "Ford", "object": "Henry Ford", "prompt": "Ford was started by", "template_idx": 2}
+{"id": "cal_0429", "relation": "company_founder", "subject": "Disney", "object": "Walt Disney", "prompt": "The founder of Disney is", "template_idx": 0}
+{"id": "cal_0430", "relation": "company_founder", "subject": "Disney", "object": "Walt Disney", "prompt": "The company Disney was founded by", "template_idx": 1}
+{"id": "cal_0431", "relation": "company_founder", "subject": "Disney", "object": "Walt Disney", "prompt": "Disney was started by", "template_idx": 2}
+{"id": "cal_0432", "relation": "company_founder", "subject": "IKEA", "object": "Ingvar Kamprad", "prompt": "The founder of IKEA is", "template_idx": 0}
+{"id": "cal_0433", "relation": "company_founder", "subject": "IKEA", "object": "Ingvar Kamprad", "prompt": "The company IKEA was founded by", "template_idx": 1}
+{"id": "cal_0434", "relation": "company_founder", "subject": "IKEA", "object": "Ingvar Kamprad", "prompt": "IKEA was started by", "template_idx": 2}
+{"id": "cal_0435", "relation": "company_founder", "subject": "Sony", "object": "Akio Morita", "prompt": "The founder of Sony is", "template_idx": 0}
+{"id": "cal_0436", "relation": "company_founder", "subject": "Sony", "object": "Akio Morita", "prompt": "The company Sony was founded by", "template_idx": 1}
+{"id": "cal_0437", "relation": "company_founder", "subject": "Sony", "object": "Akio Morita", "prompt": "Sony was started by", "template_idx": 2}
+{"id": "cal_0438", "relation": "company_founder", "subject": "Toyota", "object": "Kiichiro Toyoda", "prompt": "The founder of Toyota is", "template_idx": 0}
+{"id": "cal_0439", "relation": "company_founder", "subject": "Toyota", "object": "Kiichiro Toyoda", "prompt": "The company Toyota was founded by", "template_idx": 1}
+{"id": "cal_0440", "relation": "company_founder", "subject": "Toyota", "object": "Kiichiro Toyoda", "prompt": "Toyota was started by", "template_idx": 2}
+{"id": "cal_0441", "relation": "company_founder", "subject": "Samsung", "object": "Lee Byung-chul", "prompt": "The founder of Samsung is", "template_idx": 0}
+{"id": "cal_0442", "relation": "company_founder", "subject": "Samsung", "object": "Lee Byung-chul", "prompt": "The company Samsung was founded by", "template_idx": 1}
+{"id": "cal_0443", "relation": "company_founder", "subject": "Samsung", "object": "Lee Byung-chul", "prompt": "Samsung was started by", "template_idx": 2}
+{"id": "cal_0444", "relation": "company_founder", "subject": "Honda", "object": "Soichiro Honda", "prompt": "The founder of Honda is", "template_idx": 0}
+{"id": "cal_0445", "relation": "company_founder", "subject": "Honda", "object": "Soichiro Honda", "prompt": "The company Honda was founded by", "template_idx": 1}
+{"id": "cal_0446", "relation": "company_founder", "subject": "Honda", "object": "Soichiro Honda", "prompt": "Honda was started by", "template_idx": 2}
+{"id": "cal_0447", "relation": "company_founder", "subject": "Nintendo", "object": "Fusajiro Yamauchi", "prompt": "The founder of Nintendo is", "template_idx": 0}
+{"id": "cal_0448", "relation": "company_founder", "subject": "Nintendo", "object": "Fusajiro Yamauchi", "prompt": "The company Nintendo was founded by", "template_idx": 1}
+{"id": "cal_0449", "relation": "company_founder", "subject": "Nintendo", "object": "Fusajiro Yamauchi", "prompt": "Nintendo was started by", "template_idx": 2}
+{"id": "cal_0450", "relation": "company_founder", "subject": "Ferrari", "object": "Enzo Ferrari", "prompt": "The founder of Ferrari is", "template_idx": 0}
+{"id": "cal_0451", "relation": "company_founder", "subject": "Ferrari", "object": "Enzo Ferrari", "prompt": "The company Ferrari was founded by", "template_idx": 1}
+{"id": "cal_0452", "relation": "company_founder", "subject": "Ferrari", "object": "Enzo Ferrari", "prompt": "Ferrari was started by", "template_idx": 2}
+{"id": "cal_0453", "relation": "company_founder", "subject": "Porsche", "object": "Ferdinand Porsche", "prompt": "The founder of Porsche is", "template_idx": 0}
+{"id": "cal_0454", "relation": "company_founder", "subject": "Porsche", "object": "Ferdinand Porsche", "prompt": "The company Porsche was founded by", "template_idx": 1}
+{"id": "cal_0455", "relation": "company_founder", "subject": "Porsche", "object": "Ferdinand Porsche", "prompt": "Porsche was started by", "template_idx": 2}
+{"id": "cal_0456", "relation": "company_founder", "subject": "Adidas", "object": "Adi Dassler", "prompt": "The founder of Adidas is", "template_idx": 0}
+{"id": "cal_0457", "relation": "company_founder", "subject": "Adidas", "object": "Adi Dassler", "prompt": "The company Adidas was founded by", "template_idx": 1}
+{"id": "cal_0458", "relation": "company_founder", "subject": "Adidas", "object": "Adi Dassler", "prompt": "Adidas was started by", "template_idx": 2}
+{"id": "cal_0459", "relation": "company_founder", "subject": "Nike", "object": "Phil Knight", "prompt": "The founder of Nike is", "template_idx": 0}
+{"id": "cal_0460", "relation": "company_founder", "subject": "Nike", "object": "Phil Knight", "prompt": "The company Nike was founded by", "template_idx": 1}
+{"id": "cal_0461", "relation": "company_founder", "subject": "Nike", "object": "Phil Knight", "prompt": "Nike was started by", "template_idx": 2}
+{"id": "cal_0462", "relation": "company_founder", "subject": "Starbucks", "object": "Jerry Baldwin", "prompt": "The founder of Starbucks is", "template_idx": 0}
+{"id": "cal_0463", "relation": "company_founder", "subject": "Starbucks", "object": "Jerry Baldwin", "prompt": "The company Starbucks was founded by", "template_idx": 1}
+{"id": "cal_0464", "relation": "company_founder", "subject": "Starbucks", "object": "Jerry Baldwin", "prompt": "Starbucks was started by", "template_idx": 2}
+{"id": "cal_0465", "relation": "company_founder", "subject": "McDonald's", "object": "Ray Kroc", "prompt": "The founder of McDonald's is", "template_idx": 0}
+{"id": "cal_0466", "relation": "company_founder", "subject": "McDonald's", "object": "Ray Kroc", "prompt": "The company McDonald's was founded by", "template_idx": 1}
+{"id": "cal_0467", "relation": "company_founder", "subject": "McDonald's", "object": "Ray Kroc", "prompt": "McDonald's was started by", "template_idx": 2}
+{"id": "cal_0468", "relation": "company_founder", "subject": "Coca-Cola", "object": "John Pemberton", "prompt": "The founder of Coca-Cola is", "template_idx": 0}
+{"id": "cal_0469", "relation": "company_founder", "subject": "Coca-Cola", "object": "John Pemberton", "prompt": "The company Coca-Cola was founded by", "template_idx": 1}
+{"id": "cal_0470", "relation": "company_founder", "subject": "Coca-Cola", "object": "John Pemberton", "prompt": "Coca-Cola was started by", "template_idx": 2}
+{"id": "cal_0471", "relation": "company_founder", "subject": "Boeing", "object": "William Boeing", "prompt": "The founder of Boeing is", "template_idx": 0}
+{"id": "cal_0472", "relation": "company_founder", "subject": "Boeing", "object": "William Boeing", "prompt": "The company Boeing was founded by", "template_idx": 1}
+{"id": "cal_0473", "relation": "company_founder", "subject": "Boeing", "object": "William Boeing", "prompt": "Boeing was started by", "template_idx": 2}
+{"id": "cal_0474", "relation": "company_founder", "subject": "Intel", "object": "Robert Noyce", "prompt": "The founder of Intel is", "template_idx": 0}
+{"id": "cal_0475", "relation": "company_founder", "subject": "Intel", "object": "Robert Noyce", "prompt": "The company Intel was founded by", "template_idx": 1}
+{"id": "cal_0476", "relation": "company_founder", "subject": "Intel", "object": "Robert Noyce", "prompt": "Intel was started by", "template_idx": 2}
+{"id": "cal_0477", "relation": "company_founder", "subject": "SpaceX", "object": "Elon Musk", "prompt": "The founder of SpaceX is", "template_idx": 0}
+{"id": "cal_0478", "relation": "company_founder", "subject": "SpaceX", "object": "Elon Musk", "prompt": "The company SpaceX was founded by", "template_idx": 1}
+{"id": "cal_0479", "relation": "company_founder", "subject": "SpaceX", "object": "Elon Musk", "prompt": "SpaceX was started by", "template_idx": 2}
+{"id": "cal_0480", "relation": "company_founder", "subject": "Stripe", "object": "Patrick Collison", "prompt": "The founder of Stripe is", "template_idx": 0}
+{"id": "cal_0481", "relation": "company_founder", "subject": "Stripe", "object": "Patrick Collison", "prompt": "The company Stripe was founded by", "template_idx": 1}
+{"id": "cal_0482", "relation": "company_founder", "subject": "Stripe", "object": "Patrick Collison", "prompt": "Stripe was started by", "template_idx": 2}
+{"id": "cal_0483", "relation": "company_founder", "subject": "Shopify", "object": "Tobias Lutke", "prompt": "The founder of Shopify is", "template_idx": 0}
+{"id": "cal_0484", "relation": "company_founder", "subject": "Shopify", "object": "Tobias Lutke", "prompt": "The company Shopify was founded by", "template_idx": 1}
+{"id": "cal_0485", "relation": "company_founder", "subject": "Shopify", "object": "Tobias Lutke", "prompt": "Shopify was started by", "template_idx": 2}
+{"id": "cal_0486", "relation": "company_founder", "subject": "Zoom", "object": "Eric Yuan", "prompt": "The founder of Zoom is", "template_idx": 0}
+{"id": "cal_0487", "relation": "company_founder", "subject": "Zoom", "object": "Eric Yuan", "prompt": "The company Zoom was founded by", "template_idx": 1}
+{"id": "cal_0488", "relation": "company_founder", "subject": "Zoom", "object": "Eric Yuan", "prompt": "Zoom was started by", "template_idx": 2}
+{"id": "cal_0489", "relation": "company_founder", "subject": "Dropbox", "object": "Drew Houston", "prompt": "The founder of Dropbox is", "template_idx": 0}
+{"id": "cal_0490", "relation": "company_founder", "subject": "Dropbox", "object": "Drew Houston", "prompt": "The company Dropbox was founded by", "template_idx": 1}
+{"id": "cal_0491", "relation": "company_founder", "subject": "Dropbox", "object": "Drew Houston", "prompt": "Dropbox was started by", "template_idx": 2}
+{"id": "cal_0492", "relation": "company_founder", "subject": "LinkedIn", "object": "Reid Hoffman", "prompt": "The founder of LinkedIn is", "template_idx": 0}
+{"id": "cal_0493", "relation": "company_founder", "subject": "LinkedIn", "object": "Reid Hoffman", "prompt": "The company LinkedIn was founded by", "template_idx": 1}
+{"id": "cal_0494", "relation": "company_founder", "subject": "LinkedIn", "object": "Reid Hoffman", "prompt": "LinkedIn was started by", "template_idx": 2}
+{"id": "cal_0495", "relation": "company_founder", "subject": "Twitter", "object": "Jack Dorsey", "prompt": "The founder of Twitter is", "template_idx": 0}
+{"id": "cal_0496", "relation": "company_founder", "subject": "Twitter", "object": "Jack Dorsey", "prompt": "The company Twitter was founded by", "template_idx": 1}
+{"id": "cal_0497", "relation": "company_founder", "subject": "Twitter", "object": "Jack Dorsey", "prompt": "Twitter was started by", "template_idx": 2}
+{"id": "cal_0498", "relation": "company_founder", "subject": "Pinterest", "object": "Ben Silbermann", "prompt": "The founder of Pinterest is", "template_idx": 0}
+{"id": "cal_0499", "relation": "company_founder", "subject": "Pinterest", "object": "Ben Silbermann", "prompt": "The company Pinterest was founded by", "template_idx": 1}
+{"id": "cal_0500", "relation": "company_founder", "subject": "Pinterest", "object": "Ben Silbermann", "prompt": "Pinterest was started by", "template_idx": 2}
+{"id": "cal_0501", "relation": "company_founder", "subject": "Snapchat", "object": "Evan Spiegel", "prompt": "The founder of Snapchat is", "template_idx": 0}
+{"id": "cal_0502", "relation": "company_founder", "subject": "Snapchat", "object": "Evan Spiegel", "prompt": "The company Snapchat was founded by", "template_idx": 1}
+{"id": "cal_0503", "relation": "company_founder", "subject": "Snapchat", "object": "Evan Spiegel", "prompt": "Snapchat was started by", "template_idx": 2}
+{"id": "cal_0504", "relation": "company_founder", "subject": "Salesforce", "object": "Marc Benioff", "prompt": "The founder of Salesforce is", "template_idx": 0}
+{"id": "cal_0505", "relation": "company_founder", "subject": "Salesforce", "object": "Marc Benioff", "prompt": "The company Salesforce was founded by", "template_idx": 1}
+{"id": "cal_0506", "relation": "company_founder", "subject": "Salesforce", "object": "Marc Benioff", "prompt": "Salesforce was started by", "template_idx": 2}
+{"id": "cal_0507", "relation": "scientist_field", "subject": "Albert Einstein", "object": "physics", "prompt": "The main scientific field of Albert Einstein is", "template_idx": 0}
+{"id": "cal_0508", "relation": "scientist_field", "subject": "Albert Einstein", "object": "physics", "prompt": "The researcher Albert Einstein is famous for contributions to", "template_idx": 1}
+{"id": "cal_0509", "relation": "scientist_field", "subject": "Isaac Newton", "object": "physics", "prompt": "The main scientific field of Isaac Newton is", "template_idx": 0}
+{"id": "cal_0510", "relation": "scientist_field", "subject": "Isaac Newton", "object": "physics", "prompt": "The researcher Isaac Newton is famous for contributions to", "template_idx": 1}
+{"id": "cal_0511", "relation": "scientist_field", "subject": "Marie Curie", "object": "chemistry", "prompt": "The main scientific field of Marie Curie is", "template_idx": 0}
+{"id": "cal_0512", "relation": "scientist_field", "subject": "Marie Curie", "object": "chemistry", "prompt": "The researcher Marie Curie is famous for contributions to", "template_idx": 1}
+{"id": "cal_0513", "relation": "scientist_field", "subject": "Charles Darwin", "object": "biology", "prompt": "The main scientific field of Charles Darwin is", "template_idx": 0}
+{"id": "cal_0514", "relation": "scientist_field", "subject": "Charles Darwin", "object": "biology", "prompt": "The researcher Charles Darwin is famous for contributions to", "template_idx": 1}
+{"id": "cal_0515", "relation": "scientist_field", "subject": "Nikola Tesla", "object": "engineering", "prompt": "The main scientific field of Nikola Tesla is", "template_idx": 0}
+{"id": "cal_0516", "relation": "scientist_field", "subject": "Nikola Tesla", "object": "engineering", "prompt": "The researcher Nikola Tesla is famous for contributions to", "template_idx": 1}
+{"id": "cal_0517", "relation": "scientist_field", "subject": "Alan Turing", "object": "computer science", "prompt": "The main scientific field of Alan Turing is", "template_idx": 0}
+{"id": "cal_0518", "relation": "scientist_field", "subject": "Alan Turing", "object": "computer science", "prompt": "The researcher Alan Turing is famous for contributions to", "template_idx": 1}
+{"id": "cal_0519", "relation": "scientist_field", "subject": "Ada Lovelace", "object": "computer science", "prompt": "The main scientific field of Ada Lovelace is", "template_idx": 0}
+{"id": "cal_0520", "relation": "scientist_field", "subject": "Ada Lovelace", "object": "computer science", "prompt": "The researcher Ada Lovelace is famous for contributions to", "template_idx": 1}
+{"id": "cal_0521", "relation": "scientist_field", "subject": "Galileo Galilei", "object": "astronomy", "prompt": "The main scientific field of Galileo Galilei is", "template_idx": 0}
+{"id": "cal_0522", "relation": "scientist_field", "subject": "Galileo Galilei", "object": "astronomy", "prompt": "The researcher Galileo Galilei is famous for contributions to", "template_idx": 1}
+{"id": "cal_0523", "relation": "scientist_field", "subject": "Johannes Kepler", "object": "astronomy", "prompt": "The main scientific field of Johannes Kepler is", "template_idx": 0}
+{"id": "cal_0524", "relation": "scientist_field", "subject": "Johannes Kepler", "object": "astronomy", "prompt": "The researcher Johannes Kepler is famous for contributions to", "template_idx": 1}
+{"id": "cal_0525", "relation": "scientist_field", "subject": "Gregor Mendel", "object": "genetics", "prompt": "The main scientific field of Gregor Mendel is", "template_idx": 0}
+{"id": "cal_0526", "relation": "scientist_field", "subject": "Gregor Mendel", "object": "genetics", "prompt": "The researcher Gregor Mendel is famous for contributions to", "template_idx": 1}
+{"id": "cal_0527", "relation": "scientist_field", "subject": "Louis Pasteur", "object": "microbiology", "prompt": "The main scientific field of Louis Pasteur is", "template_idx": 0}
+{"id": "cal_0528", "relation": "scientist_field", "subject": "Louis Pasteur", "object": "microbiology", "prompt": "The researcher Louis Pasteur is famous for contributions to", "template_idx": 1}
+{"id": "cal_0529", "relation": "scientist_field", "subject": "Alexander Fleming", "object": "microbiology", "prompt": "The main scientific field of Alexander Fleming is", "template_idx": 0}
+{"id": "cal_0530", "relation": "scientist_field", "subject": "Alexander Fleming", "object": "microbiology", "prompt": "The researcher Alexander Fleming is famous for contributions to", "template_idx": 1}
+{"id": "cal_0531", "relation": "scientist_field", "subject": "Rosalind Franklin", "object": "chemistry", "prompt": "The main scientific field of Rosalind Franklin is", "template_idx": 0}
+{"id": "cal_0532", "relation": "scientist_field", "subject": "Rosalind Franklin", "object": "chemistry", "prompt": "The researcher Rosalind Franklin is famous for contributions to", "template_idx": 1}
+{"id": "cal_0533", "relation": "scientist_field", "subject": "Richard Feynman", "object": "physics", "prompt": "The main scientific field of Richard Feynman is", "template_idx": 0}
+{"id": "cal_0534", "relation": "scientist_field", "subject": "Richard Feynman", "object": "physics", "prompt": "The researcher Richard Feynman is famous for contributions to", "template_idx": 1}
+{"id": "cal_0535", "relation": "scientist_field", "subject": "Niels Bohr", "object": "physics", "prompt": "The main scientific field of Niels Bohr is", "template_idx": 0}
+{"id": "cal_0536", "relation": "scientist_field", "subject": "Niels Bohr", "object": "physics", "prompt": "The researcher Niels Bohr is famous for contributions to", "template_idx": 1}
+{"id": "cal_0537", "relation": "scientist_field", "subject": "Max Planck", "object": "physics", "prompt": "The main scientific field of Max Planck is", "template_idx": 0}
+{"id": "cal_0538", "relation": "scientist_field", "subject": "Max Planck", "object": "physics", "prompt": "The researcher Max Planck is famous for contributions to", "template_idx": 1}
+{"id": "cal_0539", "relation": "scientist_field", "subject": "Werner Heisenberg", "object": "physics", "prompt": "The main scientific field of Werner Heisenberg is", "template_idx": 0}
+{"id": "cal_0540", "relation": "scientist_field", "subject": "Werner Heisenberg", "object": "physics", "prompt": "The researcher Werner Heisenberg is famous for contributions to", "template_idx": 1}
+{"id": "cal_0541", "relation": "scientist_field", "subject": "Erwin Schrodinger", "object": "physics", "prompt": "The main scientific field of Erwin Schrodinger is", "template_idx": 0}
+{"id": "cal_0542", "relation": "scientist_field", "subject": "Erwin Schrodinger", "object": "physics", "prompt": "The researcher Erwin Schrodinger is famous for contributions to", "template_idx": 1}
+{"id": "cal_0543", "relation": "scientist_field", "subject": "Michael Faraday", "object": "physics", "prompt": "The main scientific field of Michael Faraday is", "template_idx": 0}
+{"id": "cal_0544", "relation": "scientist_field", "subject": "Michael Faraday", "object": "physics", "prompt": "The researcher Michael Faraday is famous for contributions to", "template_idx": 1}
+{"id": "cal_0545", "relation": "scientist_field", "subject": "James Clerk Maxwell", "object": "physics", "prompt": "The main scientific field of James Clerk Maxwell is", "template_idx": 0}
+{"id": "cal_0546", "relation": "scientist_field", "subject": "James Clerk Maxwell", "object": "physics", "prompt": "The researcher James Clerk Maxwell is famous for contributions to", "template_idx": 1}
+{"id": "cal_0547", "relation": "scientist_field", "subject": "Carl Gauss", "object": "mathematics", "prompt": "The main scientific field of Carl Gauss is", "template_idx": 0}
+{"id": "cal_0548", "relation": "scientist_field", "subject": "Carl Gauss", "object": "mathematics", "prompt": "The researcher Carl Gauss is famous for contributions to", "template_idx": 1}
+{"id": "cal_0549", "relation": "scientist_field", "subject": "Leonhard Euler", "object": "mathematics", "prompt": "The main scientific field of Leonhard Euler is", "template_idx": 0}
+{"id": "cal_0550", "relation": "scientist_field", "subject": "Leonhard Euler", "object": "mathematics", "prompt": "The researcher Leonhard Euler is famous for contributions to", "template_idx": 1}
+{"id": "cal_0551", "relation": "scientist_field", "subject": "Srinivasa Ramanujan", "object": "mathematics", "prompt": "The main scientific field of Srinivasa Ramanujan is", "template_idx": 0}
+{"id": "cal_0552", "relation": "scientist_field", "subject": "Srinivasa Ramanujan", "object": "mathematics", "prompt": "The researcher Srinivasa Ramanujan is famous for contributions to", "template_idx": 1}
+{"id": "cal_0553", "relation": "scientist_field", "subject": "Euclid", "object": "mathematics", "prompt": "The main scientific field of Euclid is", "template_idx": 0}
+{"id": "cal_0554", "relation": "scientist_field", "subject": "Euclid", "object": "mathematics", "prompt": "The researcher Euclid is famous for contributions to", "template_idx": 1}
+{"id": "cal_0555", "relation": "scientist_field", "subject": "Archimedes", "object": "mathematics", "prompt": "The main scientific field of Archimedes is", "template_idx": 0}
+{"id": "cal_0556", "relation": "scientist_field", "subject": "Archimedes", "object": "mathematics", "prompt": "The researcher Archimedes is famous for contributions to", "template_idx": 1}
+{"id": "cal_0557", "relation": "scientist_field", "subject": "Dmitri Mendeleev", "object": "chemistry", "prompt": "The main scientific field of Dmitri Mendeleev is", "template_idx": 0}
+{"id": "cal_0558", "relation": "scientist_field", "subject": "Dmitri Mendeleev", "object": "chemistry", "prompt": "The researcher Dmitri Mendeleev is famous for contributions to", "template_idx": 1}
+{"id": "cal_0559", "relation": "scientist_field", "subject": "Antoine Lavoisier", "object": "chemistry", "prompt": "The main scientific field of Antoine Lavoisier is", "template_idx": 0}
+{"id": "cal_0560", "relation": "scientist_field", "subject": "Antoine Lavoisier", "object": "chemistry", "prompt": "The researcher Antoine Lavoisier is famous for contributions to", "template_idx": 1}
+{"id": "cal_0561", "relation": "scientist_field", "subject": "Linus Pauling", "object": "chemistry", "prompt": "The main scientific field of Linus Pauling is", "template_idx": 0}
+{"id": "cal_0562", "relation": "scientist_field", "subject": "Linus Pauling", "object": "chemistry", "prompt": "The researcher Linus Pauling is famous for contributions to", "template_idx": 1}
+{"id": "cal_0563", "relation": "scientist_field", "subject": "Stephen Hawking", "object": "physics", "prompt": "The main scientific field of Stephen Hawking is", "template_idx": 0}
+{"id": "cal_0564", "relation": "scientist_field", "subject": "Stephen Hawking", "object": "physics", "prompt": "The researcher Stephen Hawking is famous for contributions to", "template_idx": 1}
+{"id": "cal_0565", "relation": "scientist_field", "subject": "Carl Sagan", "object": "astronomy", "prompt": "The main scientific field of Carl Sagan is", "template_idx": 0}
+{"id": "cal_0566", "relation": "scientist_field", "subject": "Carl Sagan", "object": "astronomy", "prompt": "The researcher Carl Sagan is famous for contributions to", "template_idx": 1}
+{"id": "cal_0567", "relation": "scientist_field", "subject": "Edwin Hubble", "object": "astronomy", "prompt": "The main scientific field of Edwin Hubble is", "template_idx": 0}
+{"id": "cal_0568", "relation": "scientist_field", "subject": "Edwin Hubble", "object": "astronomy", "prompt": "The researcher Edwin Hubble is famous for contributions to", "template_idx": 1}
+{"id": "cal_0569", "relation": "scientist_field", "subject": "Grace Hopper", "object": "computer science", "prompt": "The main scientific field of Grace Hopper is", "template_idx": 0}
+{"id": "cal_0570", "relation": "scientist_field", "subject": "Grace Hopper", "object": "computer science", "prompt": "The researcher Grace Hopper is famous for contributions to", "template_idx": 1}
+{"id": "cal_0571", "relation": "scientist_field", "subject": "Claude Shannon", "object": "information theory", "prompt": "The main scientific field of Claude Shannon is", "template_idx": 0}
+{"id": "cal_0572", "relation": "scientist_field", "subject": "Claude Shannon", "object": "information theory", "prompt": "The researcher Claude Shannon is famous for contributions to", "template_idx": 1}
+{"id": "cal_0573", "relation": "scientist_field", "subject": "John von Neumann", "object": "mathematics", "prompt": "The main scientific field of John von Neumann is", "template_idx": 0}
+{"id": "cal_0574", "relation": "scientist_field", "subject": "John von Neumann", "object": "mathematics", "prompt": "The researcher John von Neumann is famous for contributions to", "template_idx": 1}
+{"id": "cal_0575", "relation": "scientist_field", "subject": "Donald Knuth", "object": "computer science", "prompt": "The main scientific field of Donald Knuth is", "template_idx": 0}
+{"id": "cal_0576", "relation": "scientist_field", "subject": "Donald Knuth", "object": "computer science", "prompt": "The researcher Donald Knuth is famous for contributions to", "template_idx": 1}
+{"id": "cal_0577", "relation": "scientist_field", "subject": "Tim Berners-Lee", "object": "computer science", "prompt": "The main scientific field of Tim Berners-Lee is", "template_idx": 0}
+{"id": "cal_0578", "relation": "scientist_field", "subject": "Tim Berners-Lee", "object": "computer science", "prompt": "The researcher Tim Berners-Lee is famous for contributions to", "template_idx": 1}
+{"id": "cal_0579", "relation": "scientist_field", "subject": "Jane Goodall", "object": "primatology", "prompt": "The main scientific field of Jane Goodall is", "template_idx": 0}
+{"id": "cal_0580", "relation": "scientist_field", "subject": "Jane Goodall", "object": "primatology", "prompt": "The researcher Jane Goodall is famous for contributions to", "template_idx": 1}
+{"id": "cal_0581", "relation": "scientist_field", "subject": "Rachel Carson", "object": "ecology", "prompt": "The main scientific field of Rachel Carson is", "template_idx": 0}
+{"id": "cal_0582", "relation": "scientist_field", "subject": "Rachel Carson", "object": "ecology", "prompt": "The researcher Rachel Carson is famous for contributions to", "template_idx": 1}
+{"id": "cal_0583", "relation": "scientist_field", "subject": "Sigmund Freud", "object": "psychology", "prompt": "The main scientific field of Sigmund Freud is", "template_idx": 0}
+{"id": "cal_0584", "relation": "scientist_field", "subject": "Sigmund Freud", "object": "psychology", "prompt": "The researcher Sigmund Freud is famous for contributions to", "template_idx": 1}
+{"id": "cal_0585", "relation": "scientist_field", "subject": "Ivan Pavlov", "object": "physiology", "prompt": "The main scientific field of Ivan Pavlov is", "template_idx": 0}
+{"id": "cal_0586", "relation": "scientist_field", "subject": "Ivan Pavlov", "object": "physiology", "prompt": "The researcher Ivan Pavlov is famous for contributions to", "template_idx": 1}
+{"id": "cal_0587", "relation": "animal_class", "subject": "dolphin", "object": "mammal", "prompt": "Biologically, a dolphin is classified as a", "template_idx": 0}
+{"id": "cal_0588", "relation": "animal_class", "subject": "dolphin", "object": "mammal", "prompt": "In zoology, the dolphin belongs to the group", "template_idx": 1}
+{"id": "cal_0589", "relation": "animal_class", "subject": "whale", "object": "mammal", "prompt": "Biologically, a whale is classified as a", "template_idx": 0}
+{"id": "cal_0590", "relation": "animal_class", "subject": "whale", "object": "mammal", "prompt": "In zoology, the whale belongs to the group", "template_idx": 1}
+{"id": "cal_0591", "relation": "animal_class", "subject": "elephant", "object": "mammal", "prompt": "Biologically, a elephant is classified as a", "template_idx": 0}
+{"id": "cal_0592", "relation": "animal_class", "subject": "elephant", "object": "mammal", "prompt": "In zoology, the elephant belongs to the group", "template_idx": 1}
+{"id": "cal_0593", "relation": "animal_class", "subject": "kangaroo", "object": "mammal", "prompt": "Biologically, a kangaroo is classified as a", "template_idx": 0}
+{"id": "cal_0594", "relation": "animal_class", "subject": "kangaroo", "object": "mammal", "prompt": "In zoology, the kangaroo belongs to the group", "template_idx": 1}
+{"id": "cal_0595", "relation": "animal_class", "subject": "bat", "object": "mammal", "prompt": "Biologically, a bat is classified as a", "template_idx": 0}
+{"id": "cal_0596", "relation": "animal_class", "subject": "bat", "object": "mammal", "prompt": "In zoology, the bat belongs to the group", "template_idx": 1}
+{"id": "cal_0597", "relation": "animal_class", "subject": "tiger", "object": "mammal", "prompt": "Biologically, a tiger is classified as a", "template_idx": 0}
+{"id": "cal_0598", "relation": "animal_class", "subject": "tiger", "object": "mammal", "prompt": "In zoology, the tiger belongs to the group", "template_idx": 1}
+{"id": "cal_0599", "relation": "animal_class", "subject": "wolf", "object": "mammal", "prompt": "Biologically, a wolf is classified as a", "template_idx": 0}
+{"id": "cal_0600", "relation": "animal_class", "subject": "wolf", "object": "mammal", "prompt": "In zoology, the wolf belongs to the group", "template_idx": 1}
+{"id": "cal_0601", "relation": "animal_class", "subject": "giraffe", "object": "mammal", "prompt": "Biologically, a giraffe is classified as a", "template_idx": 0}
+{"id": "cal_0602", "relation": "animal_class", "subject": "giraffe", "object": "mammal", "prompt": "In zoology, the giraffe belongs to the group", "template_idx": 1}
+{"id": "cal_0603", "relation": "animal_class", "subject": "penguin", "object": "bird", "prompt": "Biologically, a penguin is classified as a", "template_idx": 0}
+{"id": "cal_0604", "relation": "animal_class", "subject": "penguin", "object": "bird", "prompt": "In zoology, the penguin belongs to the group", "template_idx": 1}
+{"id": "cal_0605", "relation": "animal_class", "subject": "eagle", "object": "bird", "prompt": "Biologically, a eagle is classified as a", "template_idx": 0}
+{"id": "cal_0606", "relation": "animal_class", "subject": "eagle", "object": "bird", "prompt": "In zoology, the eagle belongs to the group", "template_idx": 1}
+{"id": "cal_0607", "relation": "animal_class", "subject": "ostrich", "object": "bird", "prompt": "Biologically, a ostrich is classified as a", "template_idx": 0}
+{"id": "cal_0608", "relation": "animal_class", "subject": "ostrich", "object": "bird", "prompt": "In zoology, the ostrich belongs to the group", "template_idx": 1}
+{"id": "cal_0609", "relation": "animal_class", "subject": "flamingo", "object": "bird", "prompt": "Biologically, a flamingo is classified as a", "template_idx": 0}
+{"id": "cal_0610", "relation": "animal_class", "subject": "flamingo", "object": "bird", "prompt": "In zoology, the flamingo belongs to the group", "template_idx": 1}
+{"id": "cal_0611", "relation": "animal_class", "subject": "owl", "object": "bird", "prompt": "Biologically, a owl is classified as a", "template_idx": 0}
+{"id": "cal_0612", "relation": "animal_class", "subject": "owl", "object": "bird", "prompt": "In zoology, the owl belongs to the group", "template_idx": 1}
+{"id": "cal_0613", "relation": "animal_class", "subject": "parrot", "object": "bird", "prompt": "Biologically, a parrot is classified as a", "template_idx": 0}
+{"id": "cal_0614", "relation": "animal_class", "subject": "parrot", "object": "bird", "prompt": "In zoology, the parrot belongs to the group", "template_idx": 1}
+{"id": "cal_0615", "relation": "animal_class", "subject": "falcon", "object": "bird", "prompt": "Biologically, a falcon is classified as a", "template_idx": 0}
+{"id": "cal_0616", "relation": "animal_class", "subject": "falcon", "object": "bird", "prompt": "In zoology, the falcon belongs to the group", "template_idx": 1}
+{"id": "cal_0617", "relation": "animal_class", "subject": "swan", "object": "bird", "prompt": "Biologically, a swan is classified as a", "template_idx": 0}
+{"id": "cal_0618", "relation": "animal_class", "subject": "swan", "object": "bird", "prompt": "In zoology, the swan belongs to the group", "template_idx": 1}
+{"id": "cal_0619", "relation": "animal_class", "subject": "crocodile", "object": "reptile", "prompt": "Biologically, a crocodile is classified as a", "template_idx": 0}
+{"id": "cal_0620", "relation": "animal_class", "subject": "crocodile", "object": "reptile", "prompt": "In zoology, the crocodile belongs to the group", "template_idx": 1}
+{"id": "cal_0621", "relation": "animal_class", "subject": "cobra", "object": "reptile", "prompt": "Biologically, a cobra is classified as a", "template_idx": 0}
+{"id": "cal_0622", "relation": "animal_class", "subject": "cobra", "object": "reptile", "prompt": "In zoology, the cobra belongs to the group", "template_idx": 1}
+{"id": "cal_0623", "relation": "animal_class", "subject": "iguana", "object": "reptile", "prompt": "Biologically, a iguana is classified as a", "template_idx": 0}
+{"id": "cal_0624", "relation": "animal_class", "subject": "iguana", "object": "reptile", "prompt": "In zoology, the iguana belongs to the group", "template_idx": 1}
+{"id": "cal_0625", "relation": "animal_class", "subject": "tortoise", "object": "reptile", "prompt": "Biologically, a tortoise is classified as a", "template_idx": 0}
+{"id": "cal_0626", "relation": "animal_class", "subject": "tortoise", "object": "reptile", "prompt": "In zoology, the tortoise belongs to the group", "template_idx": 1}
+{"id": "cal_0627", "relation": "animal_class", "subject": "chameleon", "object": "reptile", "prompt": "Biologically, a chameleon is classified as a", "template_idx": 0}
+{"id": "cal_0628", "relation": "animal_class", "subject": "chameleon", "object": "reptile", "prompt": "In zoology, the chameleon belongs to the group", "template_idx": 1}
+{"id": "cal_0629", "relation": "animal_class", "subject": "python", "object": "reptile", "prompt": "Biologically, a python is classified as a", "template_idx": 0}
+{"id": "cal_0630", "relation": "animal_class", "subject": "python", "object": "reptile", "prompt": "In zoology, the python belongs to the group", "template_idx": 1}
+{"id": "cal_0631", "relation": "animal_class", "subject": "alligator", "object": "reptile", "prompt": "Biologically, a alligator is classified as a", "template_idx": 0}
+{"id": "cal_0632", "relation": "animal_class", "subject": "alligator", "object": "reptile", "prompt": "In zoology, the alligator belongs to the group", "template_idx": 1}
+{"id": "cal_0633", "relation": "animal_class", "subject": "gecko", "object": "reptile", "prompt": "Biologically, a gecko is classified as a", "template_idx": 0}
+{"id": "cal_0634", "relation": "animal_class", "subject": "gecko", "object": "reptile", "prompt": "In zoology, the gecko belongs to the group", "template_idx": 1}
+{"id": "cal_0635", "relation": "animal_class", "subject": "frog", "object": "amphibian", "prompt": "Biologically, a frog is classified as a", "template_idx": 0}
+{"id": "cal_0636", "relation": "animal_class", "subject": "frog", "object": "amphibian", "prompt": "In zoology, the frog belongs to the group", "template_idx": 1}
+{"id": "cal_0637", "relation": "animal_class", "subject": "salamander", "object": "amphibian", "prompt": "Biologically, a salamander is classified as a", "template_idx": 0}
+{"id": "cal_0638", "relation": "animal_class", "subject": "salamander", "object": "amphibian", "prompt": "In zoology, the salamander belongs to the group", "template_idx": 1}
+{"id": "cal_0639", "relation": "animal_class", "subject": "toad", "object": "amphibian", "prompt": "Biologically, a toad is classified as a", "template_idx": 0}
+{"id": "cal_0640", "relation": "animal_class", "subject": "toad", "object": "amphibian", "prompt": "In zoology, the toad belongs to the group", "template_idx": 1}
+{"id": "cal_0641", "relation": "animal_class", "subject": "newt", "object": "amphibian", "prompt": "Biologically, a newt is classified as a", "template_idx": 0}
+{"id": "cal_0642", "relation": "animal_class", "subject": "newt", "object": "amphibian", "prompt": "In zoology, the newt belongs to the group", "template_idx": 1}
+{"id": "cal_0643", "relation": "animal_class", "subject": "shark", "object": "fish", "prompt": "Biologically, a shark is classified as a", "template_idx": 0}
+{"id": "cal_0644", "relation": "animal_class", "subject": "shark", "object": "fish", "prompt": "In zoology, the shark belongs to the group", "template_idx": 1}
+{"id": "cal_0645", "relation": "animal_class", "subject": "salmon", "object": "fish", "prompt": "Biologically, a salmon is classified as a", "template_idx": 0}
+{"id": "cal_0646", "relation": "animal_class", "subject": "salmon", "object": "fish", "prompt": "In zoology, the salmon belongs to the group", "template_idx": 1}
+{"id": "cal_0647", "relation": "animal_class", "subject": "tuna", "object": "fish", "prompt": "Biologically, a tuna is classified as a", "template_idx": 0}
+{"id": "cal_0648", "relation": "animal_class", "subject": "tuna", "object": "fish", "prompt": "In zoology, the tuna belongs to the group", "template_idx": 1}
+{"id": "cal_0649", "relation": "animal_class", "subject": "goldfish", "object": "fish", "prompt": "Biologically, a goldfish is classified as a", "template_idx": 0}
+{"id": "cal_0650", "relation": "animal_class", "subject": "goldfish", "object": "fish", "prompt": "In zoology, the goldfish belongs to the group", "template_idx": 1}
+{"id": "cal_0651", "relation": "animal_class", "subject": "octopus", "object": "mollusk", "prompt": "Biologically, a octopus is classified as a", "template_idx": 0}
+{"id": "cal_0652", "relation": "animal_class", "subject": "octopus", "object": "mollusk", "prompt": "In zoology, the octopus belongs to the group", "template_idx": 1}
+{"id": "cal_0653", "relation": "animal_class", "subject": "squid", "object": "mollusk", "prompt": "Biologically, a squid is classified as a", "template_idx": 0}
+{"id": "cal_0654", "relation": "animal_class", "subject": "squid", "object": "mollusk", "prompt": "In zoology, the squid belongs to the group", "template_idx": 1}
+{"id": "cal_0655", "relation": "animal_class", "subject": "snail", "object": "mollusk", "prompt": "Biologically, a snail is classified as a", "template_idx": 0}
+{"id": "cal_0656", "relation": "animal_class", "subject": "snail", "object": "mollusk", "prompt": "In zoology, the snail belongs to the group", "template_idx": 1}
+{"id": "cal_0657", "relation": "animal_class", "subject": "clam", "object": "mollusk", "prompt": "Biologically, a clam is classified as a", "template_idx": 0}
+{"id": "cal_0658", "relation": "animal_class", "subject": "clam", "object": "mollusk", "prompt": "In zoology, the clam belongs to the group", "template_idx": 1}
+{"id": "cal_0659", "relation": "animal_class", "subject": "spider", "object": "arachnid", "prompt": "Biologically, a spider is classified as a", "template_idx": 0}
+{"id": "cal_0660", "relation": "animal_class", "subject": "spider", "object": "arachnid", "prompt": "In zoology, the spider belongs to the group", "template_idx": 1}
+{"id": "cal_0661", "relation": "animal_class", "subject": "scorpion", "object": "arachnid", "prompt": "Biologically, a scorpion is classified as a", "template_idx": 0}
+{"id": "cal_0662", "relation": "animal_class", "subject": "scorpion", "object": "arachnid", "prompt": "In zoology, the scorpion belongs to the group", "template_idx": 1}
+{"id": "cal_0663", "relation": "animal_class", "subject": "ant", "object": "insect", "prompt": "Biologically, a ant is classified as a", "template_idx": 0}
+{"id": "cal_0664", "relation": "animal_class", "subject": "ant", "object": "insect", "prompt": "In zoology, the ant belongs to the group", "template_idx": 1}
+{"id": "cal_0665", "relation": "animal_class", "subject": "butterfly", "object": "insect", "prompt": "Biologically, a butterfly is classified as a", "template_idx": 0}
+{"id": "cal_0666", "relation": "animal_class", "subject": "butterfly", "object": "insect", "prompt": "In zoology, the butterfly belongs to the group", "template_idx": 1}
+{"id": "cal_0667", "relation": "city_country", "subject": "Kyoto", "object": "Japan", "prompt": "The city of Kyoto is located in", "template_idx": 0}
+{"id": "cal_0668", "relation": "city_country", "subject": "Kyoto", "object": "Japan", "prompt": "Travelers visiting Kyoto are in", "template_idx": 1}
+{"id": "cal_0669", "relation": "city_country", "subject": "Osaka", "object": "Japan", "prompt": "The city of Osaka is located in", "template_idx": 0}
+{"id": "cal_0670", "relation": "city_country", "subject": "Osaka", "object": "Japan", "prompt": "Travelers visiting Osaka are in", "template_idx": 1}
+{"id": "cal_0671", "relation": "city_country", "subject": "Yokohama", "object": "Japan", "prompt": "The city of Yokohama is located in", "template_idx": 0}
+{"id": "cal_0672", "relation": "city_country", "subject": "Yokohama", "object": "Japan", "prompt": "Travelers visiting Yokohama are in", "template_idx": 1}
+{"id": "cal_0673", "relation": "city_country", "subject": "Sapporo", "object": "Japan", "prompt": "The city of Sapporo is located in", "template_idx": 0}
+{"id": "cal_0674", "relation": "city_country", "subject": "Sapporo", "object": "Japan", "prompt": "Travelers visiting Sapporo are in", "template_idx": 1}
+{"id": "cal_0675", "relation": "city_country", "subject": "Lyon", "object": "France", "prompt": "The city of Lyon is located in", "template_idx": 0}
+{"id": "cal_0676", "relation": "city_country", "subject": "Lyon", "object": "France", "prompt": "Travelers visiting Lyon are in", "template_idx": 1}
+{"id": "cal_0677", "relation": "city_country", "subject": "Marseille", "object": "France", "prompt": "The city of Marseille is located in", "template_idx": 0}
+{"id": "cal_0678", "relation": "city_country", "subject": "Marseille", "object": "France", "prompt": "Travelers visiting Marseille are in", "template_idx": 1}
+{"id": "cal_0679", "relation": "city_country", "subject": "Toulouse", "object": "France", "prompt": "The city of Toulouse is located in", "template_idx": 0}
+{"id": "cal_0680", "relation": "city_country", "subject": "Toulouse", "object": "France", "prompt": "Travelers visiting Toulouse are in", "template_idx": 1}
+{"id": "cal_0681", "relation": "city_country", "subject": "Nice", "object": "France", "prompt": "The city of Nice is located in", "template_idx": 0}
+{"id": "cal_0682", "relation": "city_country", "subject": "Nice", "object": "France", "prompt": "Travelers visiting Nice are in", "template_idx": 1}
+{"id": "cal_0683", "relation": "city_country", "subject": "Munich", "object": "Germany", "prompt": "The city of Munich is located in", "template_idx": 0}
+{"id": "cal_0684", "relation": "city_country", "subject": "Munich", "object": "Germany", "prompt": "Travelers visiting Munich are in", "template_idx": 1}
+{"id": "cal_0685", "relation": "city_country", "subject": "Hamburg", "object": "Germany", "prompt": "The city of Hamburg is located in", "template_idx": 0}
+{"id": "cal_0686", "relation": "city_country", "subject": "Hamburg", "object": "Germany", "prompt": "Travelers visiting Hamburg are in", "template_idx": 1}
+{"id": "cal_0687", "relation": "city_country", "subject": "Frankfurt", "object": "Germany", "prompt": "The city of Frankfurt is located in", "template_idx": 0}
+{"id": "cal_0688", "relation": "city_country", "subject": "Frankfurt", "object": "Germany", "prompt": "Travelers visiting Frankfurt are in", "template_idx": 1}
+{"id": "cal_0689", "relation": "city_country", "subject": "Stuttgart", "object": "Germany", "prompt": "The city of Stuttgart is located in", "template_idx": 0}
+{"id": "cal_0690", "relation": "city_country", "subject": "Stuttgart", "object": "Germany", "prompt": "Travelers visiting Stuttgart are in", "template_idx": 1}
+{"id": "cal_0691", "relation": "city_country", "subject": "Milan", "object": "Italy", "prompt": "The city of Milan is located in", "template_idx": 0}
+{"id": "cal_0692", "relation": "city_country", "subject": "Milan", "object": "Italy", "prompt": "Travelers visiting Milan are in", "template_idx": 1}
+{"id": "cal_0693", "relation": "city_country", "subject": "Venice", "object": "Italy", "prompt": "The city of Venice is located in", "template_idx": 0}
+{"id": "cal_0694", "relation": "city_country", "subject": "Venice", "object": "Italy", "prompt": "Travelers visiting Venice are in", "template_idx": 1}
+{"id": "cal_0695", "relation": "city_country", "subject": "Florence", "object": "Italy", "prompt": "The city of Florence is located in", "template_idx": 0}
+{"id": "cal_0696", "relation": "city_country", "subject": "Florence", "object": "Italy", "prompt": "Travelers visiting Florence are in", "template_idx": 1}
+{"id": "cal_0697", "relation": "city_country", "subject": "Naples", "object": "Italy", "prompt": "The city of Naples is located in", "template_idx": 0}
+{"id": "cal_0698", "relation": "city_country", "subject": "Naples", "object": "Italy", "prompt": "Travelers visiting Naples are in", "template_idx": 1}
+{"id": "cal_0699", "relation": "city_country", "subject": "Seville", "object": "Spain", "prompt": "The city of Seville is located in", "template_idx": 0}
+{"id": "cal_0700", "relation": "city_country", "subject": "Seville", "object": "Spain", "prompt": "Travelers visiting Seville are in", "template_idx": 1}
+{"id": "cal_0701", "relation": "city_country", "subject": "Valencia", "object": "Spain", "prompt": "The city of Valencia is located in", "template_idx": 0}
+{"id": "cal_0702", "relation": "city_country", "subject": "Valencia", "object": "Spain", "prompt": "Travelers visiting Valencia are in", "template_idx": 1}
+{"id": "cal_0703", "relation": "city_country", "subject": "Bilbao", "object": "Spain", "prompt": "The city of Bilbao is located in", "template_idx": 0}
+{"id": "cal_0704", "relation": "city_country", "subject": "Bilbao", "object": "Spain", "prompt": "Travelers visiting Bilbao are in", "template_idx": 1}
+{"id": "cal_0705", "relation": "city_country", "subject": "Malaga", "object": "Spain", "prompt": "The city of Malaga is located in", "template_idx": 0}
+{"id": "cal_0706", "relation": "city_country", "subject": "Malaga", "object": "Spain", "prompt": "Travelers visiting Malaga are in", "template_idx": 1}
+{"id": "cal_0707", "relation": "city_country", "subject": "Manchester", "object": "United Kingdom", "prompt": "The city of Manchester is located in", "template_idx": 0}
+{"id": "cal_0708", "relation": "city_country", "subject": "Manchester", "object": "United Kingdom", "prompt": "Travelers visiting Manchester are in", "template_idx": 1}
+{"id": "cal_0709", "relation": "city_country", "subject": "Liverpool", "object": "United Kingdom", "prompt": "The city of Liverpool is located in", "template_idx": 0}
+{"id": "cal_0710", "relation": "city_country", "subject": "Liverpool", "object": "United Kingdom", "prompt": "Travelers visiting Liverpool are in", "template_idx": 1}
+{"id": "cal_0711", "relation": "city_country", "subject": "Glasgow", "object": "United Kingdom", "prompt": "The city of Glasgow is located in", "template_idx": 0}
+{"id": "cal_0712", "relation": "city_country", "subject": "Glasgow", "object": "United Kingdom", "prompt": "Travelers visiting Glasgow are in", "template_idx": 1}
+{"id": "cal_0713", "relation": "city_country", "subject": "Oxford", "object": "United Kingdom", "prompt": "The city of Oxford is located in", "template_idx": 0}
+{"id": "cal_0714", "relation": "city_country", "subject": "Oxford", "object": "United Kingdom", "prompt": "Travelers visiting Oxford are in", "template_idx": 1}
+{"id": "cal_0715", "relation": "city_country", "subject": "Montreal", "object": "Canada", "prompt": "The city of Montreal is located in", "template_idx": 0}
+{"id": "cal_0716", "relation": "city_country", "subject": "Montreal", "object": "Canada", "prompt": "Travelers visiting Montreal are in", "template_idx": 1}
+{"id": "cal_0717", "relation": "city_country", "subject": "Vancouver", "object": "Canada", "prompt": "The city of Vancouver is located in", "template_idx": 0}
+{"id": "cal_0718", "relation": "city_country", "subject": "Vancouver", "object": "Canada", "prompt": "Travelers visiting Vancouver are in", "template_idx": 1}
+{"id": "cal_0719", "relation": "city_country", "subject": "Calgary", "object": "Canada", "prompt": "The city of Calgary is located in", "template_idx": 0}
+{"id": "cal_0720", "relation": "city_country", "subject": "Calgary", "object": "Canada", "prompt": "Travelers visiting Calgary are in", "template_idx": 1}
+{"id": "cal_0721", "relation": "city_country", "subject": "Winnipeg", "object": "Canada", "prompt": "The city of Winnipeg is located in", "template_idx": 0}
+{"id": "cal_0722", "relation": "city_country", "subject": "Winnipeg", "object": "Canada", "prompt": "Travelers visiting Winnipeg are in", "template_idx": 1}
+{"id": "cal_0723", "relation": "city_country", "subject": "Melbourne", "object": "Australia", "prompt": "The city of Melbourne is located in", "template_idx": 0}
+{"id": "cal_0724", "relation": "city_country", "subject": "Melbourne", "object": "Australia", "prompt": "Travelers visiting Melbourne are in", "template_idx": 1}
+{"id": "cal_0725", "relation": "city_country", "subject": "Brisbane", "object": "Australia", "prompt": "The city of Brisbane is located in", "template_idx": 0}
+{"id": "cal_0726", "relation": "city_country", "subject": "Brisbane", "object": "Australia", "prompt": "Travelers visiting Brisbane are in", "template_idx": 1}
+{"id": "cal_0727", "relation": "city_country", "subject": "Perth", "object": "Australia", "prompt": "The city of Perth is located in", "template_idx": 0}
+{"id": "cal_0728", "relation": "city_country", "subject": "Perth", "object": "Australia", "prompt": "Travelers visiting Perth are in", "template_idx": 1}
+{"id": "cal_0729", "relation": "city_country", "subject": "Adelaide", "object": "Australia", "prompt": "The city of Adelaide is located in", "template_idx": 0}
+{"id": "cal_0730", "relation": "city_country", "subject": "Adelaide", "object": "Australia", "prompt": "Travelers visiting Adelaide are in", "template_idx": 1}
+{"id": "cal_0731", "relation": "city_country", "subject": "Mumbai", "object": "India", "prompt": "The city of Mumbai is located in", "template_idx": 0}
+{"id": "cal_0732", "relation": "city_country", "subject": "Mumbai", "object": "India", "prompt": "Travelers visiting Mumbai are in", "template_idx": 1}
+{"id": "cal_0733", "relation": "city_country", "subject": "Bangalore", "object": "India", "prompt": "The city of Bangalore is located in", "template_idx": 0}
+{"id": "cal_0734", "relation": "city_country", "subject": "Bangalore", "object": "India", "prompt": "Travelers visiting Bangalore are in", "template_idx": 1}
+{"id": "cal_0735", "relation": "city_country", "subject": "Kolkata", "object": "India", "prompt": "The city of Kolkata is located in", "template_idx": 0}
+{"id": "cal_0736", "relation": "city_country", "subject": "Kolkata", "object": "India", "prompt": "Travelers visiting Kolkata are in", "template_idx": 1}
+{"id": "cal_0737", "relation": "city_country", "subject": "Chennai", "object": "India", "prompt": "The city of Chennai is located in", "template_idx": 0}
+{"id": "cal_0738", "relation": "city_country", "subject": "Chennai", "object": "India", "prompt": "Travelers visiting Chennai are in", "template_idx": 1}
+{"id": "cal_0739", "relation": "city_country", "subject": "Shanghai", "object": "China", "prompt": "The city of Shanghai is located in", "template_idx": 0}
+{"id": "cal_0740", "relation": "city_country", "subject": "Shanghai", "object": "China", "prompt": "Travelers visiting Shanghai are in", "template_idx": 1}
+{"id": "cal_0741", "relation": "city_country", "subject": "Shenzhen", "object": "China", "prompt": "The city of Shenzhen is located in", "template_idx": 0}
+{"id": "cal_0742", "relation": "city_country", "subject": "Shenzhen", "object": "China", "prompt": "Travelers visiting Shenzhen are in", "template_idx": 1}
+{"id": "cal_0743", "relation": "city_country", "subject": "Guangzhou", "object": "China", "prompt": "The city of Guangzhou is located in", "template_idx": 0}
+{"id": "cal_0744", "relation": "city_country", "subject": "Guangzhou", "object": "China", "prompt": "Travelers visiting Guangzhou are in", "template_idx": 1}
+{"id": "cal_0745", "relation": "city_country", "subject": "Chengdu", "object": "China", "prompt": "The city of Chengdu is located in", "template_idx": 0}
+{"id": "cal_0746", "relation": "city_country", "subject": "Chengdu", "object": "China", "prompt": "Travelers visiting Chengdu are in", "template_idx": 1}
+{"id": "cal_0747", "relation": "city_country", "subject": "Busan", "object": "South Korea", "prompt": "The city of Busan is located in", "template_idx": 0}
+{"id": "cal_0748", "relation": "city_country", "subject": "Busan", "object": "South Korea", "prompt": "Travelers visiting Busan are in", "template_idx": 1}
+{"id": "cal_0749", "relation": "city_country", "subject": "Incheon", "object": "South Korea", "prompt": "The city of Incheon is located in", "template_idx": 0}
+{"id": "cal_0750", "relation": "city_country", "subject": "Incheon", "object": "South Korea", "prompt": "Travelers visiting Incheon are in", "template_idx": 1}
+{"id": "cal_0751", "relation": "city_country", "subject": "Daegu", "object": "South Korea", "prompt": "The city of Daegu is located in", "template_idx": 0}
+{"id": "cal_0752", "relation": "city_country", "subject": "Daegu", "object": "South Korea", "prompt": "Travelers visiting Daegu are in", "template_idx": 1}
+{"id": "cal_0753", "relation": "city_country", "subject": "Guadalajara", "object": "Mexico", "prompt": "The city of Guadalajara is located in", "template_idx": 0}
+{"id": "cal_0754", "relation": "city_country", "subject": "Guadalajara", "object": "Mexico", "prompt": "Travelers visiting Guadalajara are in", "template_idx": 1}
+{"id": "cal_0755", "relation": "city_country", "subject": "Monterrey", "object": "Mexico", "prompt": "The city of Monterrey is located in", "template_idx": 0}
+{"id": "cal_0756", "relation": "city_country", "subject": "Monterrey", "object": "Mexico", "prompt": "Travelers visiting Monterrey are in", "template_idx": 1}
+{"id": "cal_0757", "relation": "city_country", "subject": "Puebla", "object": "Mexico", "prompt": "The city of Puebla is located in", "template_idx": 0}
+{"id": "cal_0758", "relation": "city_country", "subject": "Puebla", "object": "Mexico", "prompt": "Travelers visiting Puebla are in", "template_idx": 1}
+{"id": "cal_0759", "relation": "city_country", "subject": "Medellin", "object": "Colombia", "prompt": "The city of Medellin is located in", "template_idx": 0}
+{"id": "cal_0760", "relation": "city_country", "subject": "Medellin", "object": "Colombia", "prompt": "Travelers visiting Medellin are in", "template_idx": 1}
+{"id": "cal_0761", "relation": "city_country", "subject": "Cali", "object": "Colombia", "prompt": "The city of Cali is located in", "template_idx": 0}
+{"id": "cal_0762", "relation": "city_country", "subject": "Cali", "object": "Colombia", "prompt": "Travelers visiting Cali are in", "template_idx": 1}
+{"id": "cal_0763", "relation": "city_country", "subject": "Cartagena", "object": "Colombia", "prompt": "The city of Cartagena is located in", "template_idx": 0}
+{"id": "cal_0764", "relation": "city_country", "subject": "Cartagena", "object": "Colombia", "prompt": "Travelers visiting Cartagena are in", "template_idx": 1}
+{"id": "cal_0765", "relation": "city_country", "subject": "Cordoba", "object": "Argentina", "prompt": "The city of Cordoba is located in", "template_idx": 0}
+{"id": "cal_0766", "relation": "city_country", "subject": "Cordoba", "object": "Argentina", "prompt": "Travelers visiting Cordoba are in", "template_idx": 1}
+{"id": "cal_0767", "relation": "city_country", "subject": "Rosario", "object": "Argentina", "prompt": "The city of Rosario is located in", "template_idx": 0}
+{"id": "cal_0768", "relation": "city_country", "subject": "Rosario", "object": "Argentina", "prompt": "Travelers visiting Rosario are in", "template_idx": 1}
+{"id": "cal_0769", "relation": "city_country", "subject": "Mendoza", "object": "Argentina", "prompt": "The city of Mendoza is located in", "template_idx": 0}
+{"id": "cal_0770", "relation": "city_country", "subject": "Mendoza", "object": "Argentina", "prompt": "Travelers visiting Mendoza are in", "template_idx": 1}
+{"id": "cal_0771", "relation": "city_country", "subject": "Alexandria", "object": "Egypt", "prompt": "The city of Alexandria is located in", "template_idx": 0}
+{"id": "cal_0772", "relation": "city_country", "subject": "Alexandria", "object": "Egypt", "prompt": "Travelers visiting Alexandria are in", "template_idx": 1}
+{"id": "cal_0773", "relation": "city_country", "subject": "Luxor", "object": "Egypt", "prompt": "The city of Luxor is located in", "template_idx": 0}
+{"id": "cal_0774", "relation": "city_country", "subject": "Luxor", "object": "Egypt", "prompt": "Travelers visiting Luxor are in", "template_idx": 1}
+{"id": "cal_0775", "relation": "city_country", "subject": "Aswan", "object": "Egypt", "prompt": "The city of Aswan is located in", "template_idx": 0}
+{"id": "cal_0776", "relation": "city_country", "subject": "Aswan", "object": "Egypt", "prompt": "Travelers visiting Aswan are in", "template_idx": 1}
+{"id": "cal_0777", "relation": "city_country", "subject": "Zurich", "object": "Switzerland", "prompt": "The city of Zurich is located in", "template_idx": 0}
+{"id": "cal_0778", "relation": "city_country", "subject": "Zurich", "object": "Switzerland", "prompt": "Travelers visiting Zurich are in", "template_idx": 1}
+{"id": "cal_0779", "relation": "city_country", "subject": "Geneva", "object": "Switzerland", "prompt": "The city of Geneva is located in", "template_idx": 0}
+{"id": "cal_0780", "relation": "city_country", "subject": "Geneva", "object": "Switzerland", "prompt": "Travelers visiting Geneva are in", "template_idx": 1}
+{"id": "cal_0781", "relation": "city_country", "subject": "Basel", "object": "Switzerland", "prompt": "The city of Basel is located in", "template_idx": 0}
+{"id": "cal_0782", "relation": "city_country", "subject": "Basel", "object": "Switzerland", "prompt": "Travelers visiting Basel are in", "template_idx": 1}
+{"id": "cal_0783", "relation": "city_country", "subject": "Rotterdam", "object": "Netherlands", "prompt": "The city of Rotterdam is located in", "template_idx": 0}
+{"id": "cal_0784", "relation": "city_country", "subject": "Rotterdam", "object": "Netherlands", "prompt": "Travelers visiting Rotterdam are in", "template_idx": 1}
+{"id": "cal_0785", "relation": "city_country", "subject": "Utrecht", "object": "Netherlands", "prompt": "The city of Utrecht is located in", "template_idx": 0}
+{"id": "cal_0786", "relation": "city_country", "subject": "Utrecht", "object": "Netherlands", "prompt": "Travelers visiting Utrecht are in", "template_idx": 1}
+{"id": "cal_0787", "relation": "city_country", "subject": "Eindhoven", "object": "Netherlands", "prompt": "The city of Eindhoven is located in", "template_idx": 0}
+{"id": "cal_0788", "relation": "city_country", "subject": "Eindhoven", "object": "Netherlands", "prompt": "Travelers visiting Eindhoven are in", "template_idx": 1}
+{"id": "cal_0789", "relation": "city_country", "subject": "Porto", "object": "Portugal", "prompt": "The city of Porto is located in", "template_idx": 0}
+{"id": "cal_0790", "relation": "city_country", "subject": "Porto", "object": "Portugal", "prompt": "Travelers visiting Porto are in", "template_idx": 1}
+{"id": "cal_0791", "relation": "city_country", "subject": "Coimbra", "object": "Portugal", "prompt": "The city of Coimbra is located in", "template_idx": 0}
+{"id": "cal_0792", "relation": "city_country", "subject": "Coimbra", "object": "Portugal", "prompt": "Travelers visiting Coimbra are in", "template_idx": 1}
+{"id": "cal_0793", "relation": "city_country", "subject": "Faro", "object": "Portugal", "prompt": "The city of Faro is located in", "template_idx": 0}
+{"id": "cal_0794", "relation": "city_country", "subject": "Faro", "object": "Portugal", "prompt": "Travelers visiting Faro are in", "template_idx": 1}
+{"id": "cal_0795", "relation": "city_country", "subject": "Antwerp", "object": "Belgium", "prompt": "The city of Antwerp is located in", "template_idx": 0}
+{"id": "cal_0796", "relation": "city_country", "subject": "Antwerp", "object": "Belgium", "prompt": "Travelers visiting Antwerp are in", "template_idx": 1}
+{"id": "cal_0797", "relation": "city_country", "subject": "Ghent", "object": "Belgium", "prompt": "The city of Ghent is located in", "template_idx": 0}
+{"id": "cal_0798", "relation": "city_country", "subject": "Ghent", "object": "Belgium", "prompt": "Travelers visiting Ghent are in", "template_idx": 1}
+{"id": "cal_0799", "relation": "city_country", "subject": "Bruges", "object": "Belgium", "prompt": "The city of Bruges is located in", "template_idx": 0}
+{"id": "cal_0800", "relation": "city_country", "subject": "Bruges", "object": "Belgium", "prompt": "Travelers visiting Bruges are in", "template_idx": 1}
+{"id": "cal_0801", "relation": "city_country", "subject": "Krakow", "object": "Poland", "prompt": "The city of Krakow is located in", "template_idx": 0}
+{"id": "cal_0802", "relation": "city_country", "subject": "Krakow", "object": "Poland", "prompt": "Travelers visiting Krakow are in", "template_idx": 1}
+{"id": "cal_0803", "relation": "city_country", "subject": "Gdansk", "object": "Poland", "prompt": "The city of Gdansk is located in", "template_idx": 0}
+{"id": "cal_0804", "relation": "city_country", "subject": "Gdansk", "object": "Poland", "prompt": "Travelers visiting Gdansk are in", "template_idx": 1}
+{"id": "cal_0805", "relation": "city_country", "subject": "Wroclaw", "object": "Poland", "prompt": "The city of Wroclaw is located in", "template_idx": 0}
+{"id": "cal_0806", "relation": "city_country", "subject": "Wroclaw", "object": "Poland", "prompt": "Travelers visiting Wroclaw are in", "template_idx": 1}
+{"id": "cal_0807", "relation": "city_country", "subject": "Gothenburg", "object": "Sweden", "prompt": "The city of Gothenburg is located in", "template_idx": 0}
+{"id": "cal_0808", "relation": "city_country", "subject": "Gothenburg", "object": "Sweden", "prompt": "Travelers visiting Gothenburg are in", "template_idx": 1}
+{"id": "cal_0809", "relation": "city_country", "subject": "Malmo", "object": "Sweden", "prompt": "The city of Malmo is located in", "template_idx": 0}
+{"id": "cal_0810", "relation": "city_country", "subject": "Malmo", "object": "Sweden", "prompt": "Travelers visiting Malmo are in", "template_idx": 1}
+{"id": "cal_0811", "relation": "city_country", "subject": "Uppsala", "object": "Sweden", "prompt": "The city of Uppsala is located in", "template_idx": 0}
+{"id": "cal_0812", "relation": "city_country", "subject": "Uppsala", "object": "Sweden", "prompt": "Travelers visiting Uppsala are in", "template_idx": 1}
+{"id": "cal_0813", "relation": "city_country", "subject": "Bergen", "object": "Norway", "prompt": "The city of Bergen is located in", "template_idx": 0}
+{"id": "cal_0814", "relation": "city_country", "subject": "Bergen", "object": "Norway", "prompt": "Travelers visiting Bergen are in", "template_idx": 1}
+{"id": "cal_0815", "relation": "city_country", "subject": "Trondheim", "object": "Norway", "prompt": "The city of Trondheim is located in", "template_idx": 0}
+{"id": "cal_0816", "relation": "city_country", "subject": "Trondheim", "object": "Norway", "prompt": "Travelers visiting Trondheim are in", "template_idx": 1}
+{"id": "cal_0817", "relation": "city_country", "subject": "Stavanger", "object": "Norway", "prompt": "The city of Stavanger is located in", "template_idx": 0}
+{"id": "cal_0818", "relation": "city_country", "subject": "Stavanger", "object": "Norway", "prompt": "Travelers visiting Stavanger are in", "template_idx": 1}
+{"id": "cal_0819", "relation": "city_country", "subject": "Auckland", "object": "New Zealand", "prompt": "The city of Auckland is located in", "template_idx": 0}
+{"id": "cal_0820", "relation": "city_country", "subject": "Auckland", "object": "New Zealand", "prompt": "Travelers visiting Auckland are in", "template_idx": 1}
+{"id": "cal_0821", "relation": "city_country", "subject": "Christchurch", "object": "New Zealand", "prompt": "The city of Christchurch is located in", "template_idx": 0}
+{"id": "cal_0822", "relation": "city_country", "subject": "Christchurch", "object": "New Zealand", "prompt": "Travelers visiting Christchurch are in", "template_idx": 1}
+{"id": "cal_0823", "relation": "city_country", "subject": "Dunedin", "object": "New Zealand", "prompt": "The city of Dunedin is located in", "template_idx": 0}
+{"id": "cal_0824", "relation": "city_country", "subject": "Dunedin", "object": "New Zealand", "prompt": "Travelers visiting Dunedin are in", "template_idx": 1}

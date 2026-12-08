@@ -1,0 +1,725 @@
+{
+  "donor_tag": "qwen35_9b",
+  "model_id": "Qwen/Qwen3.5-9B",
+  "n_layers": 32,
+  "layer_idxs": [
+    3,
+    6,
+    8,
+    10,
+    13,
+    18
+  ],
+  "recognition_rate": 0.9576271186440678,
+  "elapsed_sec": 562.8,
+  "items": [
+    {
+      "id": "flag_zw",
+      "subject": "Zimbabwe",
+      "vlm_answer": "Zimbabwe",
+      "recognized": true
+    },
+    {
+      "id": "flag_kh",
+      "subject": "Cambodia",
+      "vlm_answer": "Cambodia",
+      "recognized": true
+    },
+    {
+      "id": "flag_jp",
+      "subject": "Japan",
+      "vlm_answer": "Japan",
+      "recognized": true
+    },
+    {
+      "id": "flag_ir",
+      "subject": "Iran",
+      "vlm_answer": "Iran",
+      "recognized": true
+    },
+    {
+      "id": "flag_lb",
+      "subject": "Lebanon",
+      "vlm_answer": "Lebanon",
+      "recognized": true
+    },
+    {
+      "id": "flag_cn",
+      "subject": "China",
+      "vlm_answer": "China",
+      "recognized": true
+    },
+    {
+      "id": "flag_bd",
+      "subject": "Bangladesh",
+      "vlm_answer": "Bangladesh",
+      "recognized": true
+    },
+    {
+      "id": "flag_cl",
+      "subject": "Chile",
+      "vlm_answer": "Chile",
+      "recognized": true
+    },
+    {
+      "id": "flag_cz",
+      "subject": "Czech Republic",
+      "vlm_answer": "Czech Republic",
+      "recognized": true
+    },
+    {
+      "id": "flag_gh",
+      "subject": "Ghana",
+      "vlm_answer": "Ghana",
+      "recognized": true
+    },
+    {
+      "id": "flag_mn",
+      "subject": "Mongolia",
+      "vlm_answer": "Mongolia",
+      "recognized": true
+    },
+    {
+      "id": "flag_cy",
+      "subject": "Cyprus",
+      "vlm_answer": "Cyprus",
+      "recognized": true
+    },
+    {
+      "id": "flag_sd",
+      "subject": "Sudan",
+      "vlm_answer": "Sudan",
+      "recognized": true
+    },
+    {
+      "id": "flag_tz",
+      "subject": "Tanzania",
+      "vlm_answer": "Tanzania",
+      "recognized": true
+    },
+    {
+      "id": "flag_uz",
+      "subject": "Uzbekistan",
+      "vlm_answer": "Uzbekistan",
+      "recognized": true
+    },
+    {
+      "id": "flag_pk",
+      "subject": "Pakistan",
+      "vlm_answer": "Pakistan",
+      "recognized": true
+    },
+    {
+      "id": "flag_ao",
+      "subject": "Angola",
+      "vlm_answer": "Angola",
+      "recognized": true
+    },
+    {
+      "id": "flag_br",
+      "subject": "Brazil",
+      "vlm_answer": "Brazil",
+      "recognized": true
+    },
+    {
+      "id": "flag_tr",
+      "subject": "Turkey",
+      "vlm_answer": "Turkey",
+      "recognized": true
+    },
+    {
+      "id": "flag_bo",
+      "subject": "Bolivia",
+      "vlm_answer": "Bolivia",
+      "recognized": true
+    },
+    {
+      "id": "flag_py",
+      "subject": "Paraguay",
+      "vlm_answer": "Paraguay",
+      "recognized": true
+    },
+    {
+      "id": "flag_kw",
+      "subject": "Kuwait",
+      "vlm_answer": "Kuwait",
+      "recognized": true
+    },
+    {
+      "id": "flag_om",
+      "subject": "Oman",
+      "vlm_answer": "Oman",
+      "recognized": true
+    },
+    {
+      "id": "flag_za",
+      "subject": "South Africa",
+      "vlm_answer": "South Africa",
+      "recognized": true
+    },
+    {
+      "id": "flag_az",
+      "subject": "Azerbaijan",
+      "vlm_answer": "Azerbaijan",
+      "recognized": true
+    },
+    {
+      "id": "flag_ke",
+      "subject": "Kenya",
+      "vlm_answer": "Kenya",
+      "recognized": true
+    },
+    {
+      "id": "flag_dz",
+      "subject": "Algeria",
+      "vlm_answer": "Algeria",
+      "recognized": true
+    },
+    {
+      "id": "flag_mx",
+      "subject": "Mexico",
+      "vlm_answer": "Mexico",
+      "recognized": true
+    },
+    {
+      "id": "flag_ug",
+      "subject": "Uganda",
+      "vlm_answer": "Uganda",
+      "recognized": true
+    },
+    {
+      "id": "flag_cr",
+      "subject": "Costa Rica",
+      "vlm_answer": "Costa Rica",
+      "recognized": true
+    },
+    {
+      "id": "flag_vn",
+      "subject": "Vietnam",
+      "vlm_answer": "Vietnam",
+      "recognized": true
+    },
+    {
+      "id": "flag_es",
+      "subject": "Spain",
+      "vlm_answer": "Spain",
+      "recognized": true
+    },
+    {
+      "id": "flag_cu",
+      "subject": "Cuba",
+      "vlm_answer": "Cuba",
+      "recognized": true
+    },
+    {
+      "id": "flag_ve",
+      "subject": "Venezuela",
+      "vlm_answer": "Venezuela",
+      "recognized": true
+    },
+    {
+      "id": "flag_jm",
+      "subject": "Jamaica",
+      "vlm_answer": "Jamaica",
+      "recognized": true
+    },
+    {
+      "id": "flag_kz",
+      "subject": "Kazakhstan",
+      "vlm_answer": "Kazakhstan",
+      "recognized": true
+    },
+    {
+      "id": "flag_et",
+      "subject": "Ethiopia",
+      "vlm_answer": "Ethiopia",
+      "recognized": true
+    },
+    {
+      "id": "flag_uy",
+      "subject": "Uruguay",
+      "vlm_answer": "Uruguay",
+      "recognized": true
+    },
+    {
+      "id": "flag_pt",
+      "subject": "Portugal",
+      "vlm_answer": "Portugal",
+      "recognized": true
+    },
+    {
+      "id": "flag_il",
+      "subject": "Israel",
+      "vlm_answer": "Israel",
+      "recognized": true
+    },
+    {
+      "id": "flag_jo",
+      "subject": "Jordan",
+      "vlm_answer": "Jordan",
+      "recognized": true
+    },
+    {
+      "id": "flag_si",
+      "subject": "Slovenia",
+      "vlm_answer": "Slovenia",
+      "recognized": true
+    },
+    {
+      "id": "flag_iq",
+      "subject": "Iraq",
+      "vlm_answer": "Iraq",
+      "recognized": true
+    },
+    {
+      "id": "flag_ph",
+      "subject": "Philippines",
+      "vlm_answer": "Philippines",
+      "recognized": true
+    },
+    {
+      "id": "flag_lk",
+      "subject": "Sri Lanka",
+      "vlm_answer": "Sri Lanka",
+      "recognized": true
+    },
+    {
+      "id": "flag_my",
+      "subject": "Malaysia",
+      "vlm_answer": "Malaysia",
+      "recognized": true
+    },
+    {
+      "id": "flag_cm",
+      "subject": "Cameroon",
+      "vlm_answer": "Cameroon",
+      "recognized": true
+    },
+    {
+      "id": "flag_ge",
+      "subject": "Georgia",
+      "vlm_answer": "Georgia",
+      "recognized": true
+    },
+    {
+      "id": "flag_in",
+      "subject": "India",
+      "vlm_answer": "India",
+      "recognized": true
+    },
+    {
+      "id": "flag_sa",
+      "subject": "Saudi Arabia",
+      "vlm_answer": "Saudi Arabia",
+      "recognized": true
+    },
+    {
+      "id": "flag_np",
+      "subject": "Nepal",
+      "vlm_answer": "Nepal",
+      "recognized": true
+    },
+    {
+      "id": "flag_eg",
+      "subject": "Egypt",
+      "vlm_answer": "Egypt",
+      "recognized": true
+    },
+    {
+      "id": "flag_zm",
+      "subject": "Zambia",
+      "vlm_answer": "Zambia",
+      "recognized": true
+    },
+    {
+      "id": "flag_nz",
+      "subject": "New Zealand",
+      "vlm_answer": "New Zealand",
+      "recognized": true
+    },
+    {
+      "id": "flag_gb",
+      "subject": "United Kingdom",
+      "vlm_answer": "United Kingdom",
+      "recognized": true
+    },
+    {
+      "id": "flag_sk",
+      "subject": "Slovakia",
+      "vlm_answer": "Croatia",
+      "recognized": false
+    },
+    {
+      "id": "flag_kr",
+      "subject": "South Korea",
+      "vlm_answer": "South Korea",
+      "recognized": true
+    },
+    {
+      "id": "flag_ma",
+      "subject": "Morocco",
+      "vlm_answer": "Morocco",
+      "recognized": true
+    },
+    {
+      "id": "flag_au",
+      "subject": "Australia",
+      "vlm_answer": "Australia",
+      "recognized": true
+    },
+    {
+      "id": "flag_tn",
+      "subject": "Tunisia",
+      "vlm_answer": "Tunisia",
+      "recognized": true
+    },
+    {
+      "id": "flag_sn",
+      "subject": "Senegal",
+      "vlm_answer": "Senegal",
+      "recognized": true
+    },
+    {
+      "id": "flag_ca",
+      "subject": "Canada",
+      "vlm_answer": "Canada",
+      "recognized": true
+    },
+    {
+      "id": "flag_ar",
+      "subject": "Argentina",
+      "vlm_answer": "Argentina",
+      "recognized": true
+    },
+    {
+      "id": "flag_ec",
+      "subject": "Ecuador",
+      "vlm_answer": "Ecuador",
+      "recognized": true
+    },
+    {
+      "id": "flag_gt",
+      "subject": "Guatemala",
+      "vlm_answer": "Guatemala",
+      "recognized": true
+    },
+    {
+      "id": "flag_rs",
+      "subject": "Serbia",
+      "vlm_answer": "Serbia",
+      "recognized": true
+    },
+    {
+      "id": "flag_pa",
+      "subject": "Panama",
+      "vlm_answer": "Panama",
+      "recognized": true
+    },
+    {
+      "id": "flag_hr",
+      "subject": "Croatia",
+      "vlm_answer": "Croatia",
+      "recognized": true
+    },
+    {
+      "id": "lm_9add6e1417",
+      "subject": "Cologne Cathedral",
+      "vlm_answer": "Cologne Cathedral",
+      "recognized": true
+    },
+    {
+      "id": "lm_1d058ab037",
+      "subject": "Burj Khalifa",
+      "vlm_answer": "Burj Khalifa",
+      "recognized": true
+    },
+    {
+      "id": "lm_a2289681db",
+      "subject": "Petra",
+      "vlm_answer": "Al-Khazneh, Petra",
+      "recognized": true
+    },
+    {
+      "id": "lm_a878ebf190",
+      "subject": "Great Wall of China",
+      "vlm_answer": "The Great Wall of China",
+      "recognized": true
+    },
+    {
+      "id": "lm_f87c18cd31",
+      "subject": "Parthenon",
+      "vlm_answer": "Parthenon",
+      "recognized": true
+    },
+    {
+      "id": "lm_94ee25efda",
+      "subject": "Mont-Saint-Michel",
+      "vlm_answer": "Mont Saint-Michel",
+      "recognized": false
+    },
+    {
+      "id": "lm_9feb29ff78",
+      "subject": "St. Peter's Basilica",
+      "vlm_answer": "St. Peter's Basilica",
+      "recognized": true
+    },
+    {
+      "id": "lm_c5829dff85",
+      "subject": "Alhambra",
+      "vlm_answer": "Alhambra",
+      "recognized": true
+    },
+    {
+      "id": "lm_06d986db00",
+      "subject": "Angkor Wat",
+      "vlm_answer": "Angkor Wat",
+      "recognized": true
+    },
+    {
+      "id": "lm_baaadf4e95",
+      "subject": "Colosseum",
+      "vlm_answer": "Colosseum",
+      "recognized": true
+    },
+    {
+      "id": "lm_5ff0b99194",
+      "subject": "Moai",
+      "vlm_answer": "Easter Island Moai Statues",
+      "recognized": true
+    },
+    {
+      "id": "lm_55f6600300",
+      "subject": "Stonehenge",
+      "vlm_answer": "Stonehenge",
+      "recognized": true
+    },
+    {
+      "id": "lm_01b60663d5",
+      "subject": "Great Pyramid of Giza",
+      "vlm_answer": "The Great Pyramid of Giza",
+      "recognized": true
+    },
+    {
+      "id": "lm_5c34d8378a",
+      "subject": "Eiffel Tower",
+      "vlm_answer": "Eiffel Tower",
+      "recognized": true
+    },
+    {
+      "id": "lm_b17e6e374b",
+      "subject": "Red Square",
+      "vlm_answer": "Red Square, Moscow",
+      "recognized": true
+    },
+    {
+      "id": "lm_248408519e",
+      "subject": "Petronas Towers",
+      "vlm_answer": "Petronas Twin Towers",
+      "recognized": false
+    },
+    {
+      "id": "lm_a1ec0b537d",
+      "subject": "Saint Basil's Cathedral",
+      "vlm_answer": "St. Basil's Cathedral",
+      "recognized": false
+    },
+    {
+      "id": "lm_4c96bad046",
+      "subject": "Teotihuacan",
+      "vlm_answer": "Pyramid of the Sun",
+      "recognized": false
+    },
+    {
+      "id": "lm_c55e373d3d",
+      "subject": "Statue of Liberty",
+      "vlm_answer": "Statue of Liberty",
+      "recognized": true
+    },
+    {
+      "id": "lm_0ce87f5b92",
+      "subject": "Forbidden City",
+      "vlm_answer": "Forbidden City",
+      "recognized": true
+    },
+    {
+      "id": "lm_2e7e3cd518",
+      "subject": "Table Mountain",
+      "vlm_answer": "Table Mountain",
+      "recognized": true
+    },
+    {
+      "id": "lm_50ef913992",
+      "subject": "CN Tower",
+      "vlm_answer": "CN Tower",
+      "recognized": true
+    },
+    {
+      "id": "lm_62aeb13637",
+      "subject": "Neuschwanstein Castle",
+      "vlm_answer": "Neuschwanstein Castle",
+      "recognized": true
+    },
+    {
+      "id": "lm_1968775ac2",
+      "subject": "Hagia Sophia",
+      "vlm_answer": "Hagia Sophia",
+      "recognized": true
+    },
+    {
+      "id": "lm_ba00d2825b",
+      "subject": "Niagara Falls",
+      "vlm_answer": "Niagara Falls",
+      "recognized": true
+    },
+    {
+      "id": "lm_d97c8ad044",
+      "subject": "Louvre",
+      "vlm_answer": "Louvre Pyramid",
+      "recognized": true
+    },
+    {
+      "id": "lm_e398debf44",
+      "subject": "Victoria Falls",
+      "vlm_answer": "Victoria Falls",
+      "recognized": true
+    },
+    {
+      "id": "lm_d5db7c00c2",
+      "subject": "Mount Fuji",
+      "vlm_answer": "Mount Fuji",
+      "recognized": true
+    },
+    {
+      "id": "lm_9e6cc26f11",
+      "subject": "Christ the Redeemer",
+      "vlm_answer": "Christ the Redeemer",
+      "recognized": true
+    },
+    {
+      "id": "lm_5b2a5c71e0",
+      "subject": "Empire State Building",
+      "vlm_answer": "Empire State Building",
+      "recognized": true
+    },
+    {
+      "id": "lm_ec97549fb2",
+      "subject": "Edinburgh Castle",
+      "vlm_answer": "Edinburgh Castle",
+      "recognized": true
+    },
+    {
+      "id": "lm_37de3d8150",
+      "subject": "Atomium",
+      "vlm_answer": "Atomium in Brussels",
+      "recognized": true
+    },
+    {
+      "id": "lm_7f29dbdd1a",
+      "subject": "Tower Bridge",
+      "vlm_answer": "Tower Bridge, London",
+      "recognized": true
+    },
+    {
+      "id": "lm_e2b5bb4c10",
+      "subject": "Gyeongbokgung",
+      "vlm_answer": "Gyeongbokgung Palace",
+      "recognized": true
+    },
+    {
+      "id": "lm_ea14cacbff",
+      "subject": "Sydney Opera House",
+      "vlm_answer": "Sydney Opera House",
+      "recognized": true
+    },
+    {
+      "id": "lm_78060c0846",
+      "subject": "Leaning Tower of Pisa",
+      "vlm_answer": "Leaning Tower of Pisa",
+      "recognized": true
+    },
+    {
+      "id": "lm_1ac56b70e8",
+      "subject": "Sagrada Familia",
+      "vlm_answer": "Sagrada Familia",
+      "recognized": true
+    },
+    {
+      "id": "lm_0ff6830289",
+      "subject": "Tikal",
+      "vlm_answer": "Tikal, Guatemala",
+      "recognized": true
+    },
+    {
+      "id": "lm_6be5e67582",
+      "subject": "Manneken Pis",
+      "vlm_answer": "Manneken Pis",
+      "recognized": true
+    },
+    {
+      "id": "lm_9bab7fc2e1",
+      "subject": "Blue Mosque",
+      "vlm_answer": "Blue Mosque",
+      "recognized": true
+    },
+    {
+      "id": "lm_3ffe3442c8",
+      "subject": "Arc de Triomphe",
+      "vlm_answer": "Arc de Triomphe",
+      "recognized": true
+    },
+    {
+      "id": "lm_a6953717b5",
+      "subject": "Machu Picchu",
+      "vlm_answer": "Machu Picchu",
+      "recognized": true
+    },
+    {
+      "id": "lm_aa13ce2e13",
+      "subject": "Kinkaku-ji",
+      "vlm_answer": "Kinkaku-ji Temple",
+      "recognized": true
+    },
+    {
+      "id": "lm_0dc395767a",
+      "subject": "Big Ben",
+      "vlm_answer": "Big Ben, London",
+      "recognized": true
+    },
+    {
+      "id": "lm_6fdd8402f2",
+      "subject": "Brandenburg Gate",
+      "vlm_answer": "Brandenburg Gate",
+      "recognized": true
+    },
+    {
+      "id": "lm_e830d65181",
+      "subject": "Golden Gate Bridge",
+      "vlm_answer": "Golden Gate Bridge",
+      "recognized": true
+    },
+    {
+      "id": "lm_9d417bdf85",
+      "subject": "Taj Mahal",
+      "vlm_answer": "Taj Mahal",
+      "recognized": true
+    },
+    {
+      "id": "lm_8fe62dd183",
+      "subject": "Acropolis of Athens",
+      "vlm_answer": "Acropolis of Athens",
+      "recognized": true
+    },
+    {
+      "id": "lm_787a51b906",
+      "subject": "Chichen Itza",
+      "vlm_answer": "El Castillo, Chichen Itza",
+      "recognized": true
+    },
+    {
+      "id": "lm_2a0625c62e",
+      "subject": "Trevi Fountain",
+      "vlm_answer": "Trevi Fountain",
+      "recognized": true
+    }
+  ]
+}

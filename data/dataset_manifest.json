@@ -1,0 +1,10 @@
+{
+  "n_cal_text": 825,
+  "n_cal_unique_subjects": 328,
+  "n_visual_total": 118,
+  "n_flags": 68,
+  "n_landmarks": 50,
+  "n_val_vis": 59,
+  "n_test_vis": 59,
+  "subject_overlap_count": 0
+}
